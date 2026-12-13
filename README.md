@@ -7,31 +7,31 @@
 | **조사 지점** | GJ(공지천), UA(의암댐), CP(청평댐), SB(삼봉리), P2(팔당댐) |
 | **대표 MAG 카탈로그** | 종 수준(`dRep -sa 0.95`) **848 MAG** (HQ 174, MQ 674) / 균주 수준(`-sa 0.99`) **1,075 MAG** |
 | **출판용 Figure** | Main Figure 1–4 (`PNG`, `PDF`, `SVG`) — [`figures/2023_hanriver/`](figures/2023_hanriver/) · [패널 해설](docs/06_figures.md) |
-| **해석 원칙** | 지점 간 *p*값은 반복측정(지점별 *n* = 8) 기반 **탐색적 참고치** · **인과 주장 배제** |
+| **참고** | 지점별 반복측정(*n* = 8) 자료이므로 지점 비교의 *p*값은 경향 확인용으로 참고하며, 상관관계만으로 원인을 단정하지 않음 |
 
 ---
 
 ## 1. 분석 진행 현황
 
-상태 표기: ✅ 완료 · 🔄 진행 중 · ⏳ 예정
+상태: ✅ 완료 · 🔄 진행 중 · ⏳ 예정
 
-| 분석 영역 | 상태 | 핵심 결과 요약 | 상세 문서 |
+| 분석 영역 | 상태 | 요약 | 상세 문서 |
 |---|---|---|---|
-| **Assembly · Binning QC** | ✅ 완료 | 단일 조립 N50 중앙값 609 bp, 공동 조립(`0402_01`) 792 bp · bowtie2 매핑 중앙값 80.0%(GJ 69.1%, 원인 미해결·한계 기술 후 조사 종료) | [02 MAG·dRep](docs/02_mag_drep.md) |
-| **SingleM 군집 분석** | ✅ 완료 | PERMANOVA Month *R*² = 0.421, Location *R*² = 0.284 (marginal) · `betadisper` 비유의 → 순수 조성 이동 | [01 SingleM](docs/01_singlem_community.md) |
-| **MAG · dRep · GTDB-Tk** | ✅ 완료 | `sa95` 848 MAG(HQ 174) · `r226` 분류: 기지 종 436, **r226 미등록 종 후보** 401, 새 속 후보 11 | [02 MAG·dRep](docs/02_mag_drep.md) |
-| **MAG 풍부도 (CoverM)** | ✅ 완료 | 848 MAG × 40시료 · 매핑률 44.2–70.1%(평균 55.5%) · GJ 중앙값 59.4% vs 타 지점 53.0–56.3% | [03 CoverM](docs/03_mag_abundance.md) |
-| **이취미 (2-MIB · Geosmin)** | ✅ 핵심 완료 | 2-MIB: *Pseudanabaena* `10GJ_single_01_bin_01.3` 완전 operon(생산자 후보) · Geosmin: 남세균 `geoA` 0건, AQU-03 `geoA`–`cnb` 생산 미확인 | [04 Odor Genes](docs/04_odor_genes.md) |
-| **AMR · MGE 스크리닝** | ✅ MAG 완료 / 🔄 plasmid 정량 | AMR 160 hit(114 MAG, 13.4%) · 고신뢰 13 MAG 중앙값 GJ 0.764% vs 0.193–0.364% · 미비닝 plasmid 6개 CoverM 진행 중 | [05 AMR·MGE](docs/05_amr_mge.md) |
-| **rRNA 교차검증** | ⏳ 예정 | PacBio full-length 16S 선행 자료 및 CoverM 행렬 확보 · Metaxa2 교차비교 예정 | [05 rRNA](docs/05_rRNA_crossval.md) |
-| **Phage (Virome)** | ⏳ 예정 | AMR contig 대상 plasmid·virus 분류 완료([05](docs/05_amr_mge.md)) · 전체 Virome 분석 예정 | [00 Background](docs/00_project_background.md) |
-| **황 · 질소 대사** | ⏳ 예정 | 2023년 한강 40시료 MAG · read 기반 대사 경로 분석 예정 | [00 Background](docs/00_project_background.md) |
+| **Assembly · Binning QC** | ✅ 완료 | single-sample assembly N50 중앙값 609 bp, co-assembly(`0402_01`) 792 bp. bowtie2 매핑 중앙값 80.0%(GJ 69.1%). GJ 매핑률이 낮은 원인은 미해결이라, 한계로 적어 두고 조사는 종료했다 | [02 MAG·dRep](docs/02_mag_drep.md) |
+| **SingleM 군집 분석** | ✅ 완료 | two-way marginal PERMANOVA에서 Month *R*² = 0.421, Location *R*² = 0.284. `betadisper`에서 그룹 간 분산 차이는 없고, 실제 군집 조성 변화로 해석된다 | [01 SingleM](docs/01_singlem_community.md) |
+| **MAG · dRep · GTDB-Tk** | ✅ 완료 | `sa95` 848 MAG(HQ 174). `r226` 분류: 기지 종 436, **r226 미등록 종 후보** 401, 새 속 후보 11 | [02 MAG·dRep](docs/02_mag_drep.md) |
+| **MAG 풍부도 (CoverM)** | ✅ 완료 | 848 MAG × 40시료. 매핑률 44.2–70.1%(평균 55.5%). GJ 중앙값 59.4%, 다른 지점 53.0–56.3% | [03 CoverM](docs/03_mag_abundance.md) |
+| **이취미 (2-MIB · Geosmin)** | ✅ 핵심 완료 | 2-MIB: *Pseudanabaena* `10GJ_single_01_bin_01.3`의 완전 operon(생산자 후보). Geosmin: 남세균 `geoA` 0건. AQU-03의 `geoA`–`cnb`는 생산 미확인 | [04 Odor Genes](docs/04_odor_genes.md) |
+| **AMR · MGE 스크리닝** | ✅ MAG 완료 / 🔄 plasmid 정량 | AMR 160 hit(114 MAG, 13.4%). `high-confidence AMR MAG` 13개의 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%. unbinned plasmid 6개의 CoverM 정량은 진행 중 | [05 AMR·MGE](docs/05_amr_mge.md) |
+| **rRNA 교차검증** | ⏳ 예정 | PacBio full-length 16S 선행 자료와 CoverM 행렬은 있다. Metaxa2와 비교하는 일은 예정이다 | [05 rRNA](docs/05_rRNA_crossval.md) |
+| **Phage (Virome)** | ⏳ 예정 | AMR contig의 plasmid·virus 분류는 끝났고([05](docs/05_amr_mge.md)), 전체 Virome 분석은 예정이다 | [00 Background](docs/00_project_background.md) |
+| **황 · 질소 대사** | ⏳ 예정 | 2023년 한강 40시료의 MAG와 read에서 대사 경로를 볼 예정이다 | [00 Background](docs/00_project_background.md) |
 
 ---
 
 ## 2. 분석 파이프라인
 
-> 기본분석 및 이취미 유전자 탐색 흐름. AMR·MGE 스크리닝은 별도([05 AMR·MGE](docs/05_amr_mge.md)), Phage 및 황·질소 대사는 후속 예정.
+> 기본 분석과 이취미 유전자를 찾는 흐름이다. AMR·MGE는 [05 AMR·MGE](docs/05_amr_mge.md)에 따로 정리했다. Phage와 황·질소 대사는 예정이다.
 
 ```mermaid
 flowchart TD
@@ -53,99 +53,104 @@ flowchart TD
 
 ---
 
-## 3. 핵심 결과 보고
+## 3. 주요 결과
 
-### 3.1 미생물 군집 구조 및 환경 요인
+### 3.1 미생물 군집 구조와 환경 요인
 
-- **핵심 결론:** 계절(월) 변동이 지점 차이보다 군집 구조를 더 크게 설명하며, 계절 통제 후에도 환경 변수가 유의한 설명력을 유지함.
+계절(월)이 지점보다 군집 구조를 더 크게 설명한다. Month를 통제한 뒤에도 환경 변수는 군집을 설명한다.
 
-| 분석 항목 | 기준 데이터 | 주요 지표 | 해석 |
+| 분석 | 자료 | 수치 | 해석 |
 |---|---|---|---|
-| **SingleM PERMANOVA** | Genus (40 × 21,568), Bray-Curtis, two-way marginal (9,999 perm) | Month *R*² = **0.421** (*F* = 5.71, *p* = 0.0001)<br>Location *R*² = **0.284** (*F* = 6.75, *p* = 0.0001) | 계절 효과 > 지점 효과 (999회 순열과 동일) |
-| **분산 동질성 (`betadisper`)** | 9,999 permutations | Month *p* = **0.9988** / Location *p* = **0.478** | 분산 차이 없음 → 조성 이동 확인 |
-| **MAG PERMANOVA & Mantel** | CoverM 848 MAG (9,999 perm) | Month *R*² = **0.486** (*F* = 8.73), Location *R*² = **0.291** (*F* = 9.15)<br>SingleM–MAG Mantel *ρ* = **0.945** (*p* = 0.0001) | Read 기반과 MAG 기반 군집 구조 고도 일치 |
-| **Partial RDA & 변동 분할** | Month 조건화 | Partial RDA adj. *R*² = **0.285** (*p* = 0.001)<br>Month 단독 0.139 · 공유 0.285 · 환경 단독 0.151 · 잔차 0.424 | 수온 `envfit` *R*² = **0.769** |
+| **SingleM PERMANOVA** | Genus (40 × 21,568), Bray-Curtis, two-way marginal, 순열 9,999회 | Month *R*² = **0.421** (*F* = 5.71, *p* = 0.0001)<br>Location *R*² = **0.284** (*F* = 6.75, *p* = 0.0001) | 계절 효과가 지점 효과보다 크다. 999회 순열에서도 *F*와 *R*²는 같다 |
+| **`betadisper` (그룹 간 분산 차이 확인)** | 순열 9,999회 | Month *p* = **0.9988** / Location *p* = **0.478** | 그룹 간 분산 차이는 없어, 실제 군집 조성 변화로 해석된다 |
+| **MAG PERMANOVA · Mantel** | CoverM 848 MAG, 순열 9,999회 | Month *R*² = **0.486** (*F* = 8.73), Location *R*² = **0.291** (*F* = 9.15)<br>SingleM–MAG Mantel *ρ* = **0.945** (*p* = 0.0001) | read 기반(SingleM)과 MAG 기반 군집 구조가 잘 맞는다 |
+| **Partial RDA · variation partitioning** | 환경 변수와 Month | Month를 통제한 partial RDA adj. *R*² = **0.285** (*p* = 0.001)<br>variation partitioning: Month만 0.139 · 공유 0.285 · 환경만 0.151 · 잔차 0.424 | 수온 `envfit` *R*² = **0.769** |
 
 ---
 
-### 3.2 MAG 카탈로그, 분류 및 매핑 QC
+### 3.2 MAG 카탈로그, 분류, 매핑률
 
-| 구분 | 항목 | 수치 / 세부 내용 |
+| 구분 | 항목 | 수치 |
 |---|---|---|
-| **QC 통과 및 중복 제거** | 입력 (`CheckM` comp ≥ 50%, cont ≤ 10%) | 1,605 MAG (HQ 314) → `dRep 4.0.3` (`-pa 0.90`, `skani`) |
-| **종 수준 대표 (`-sa 0.95`)** | 총 848 MAG | HQ **174**, MQ **674** · 출처: co-assembly **619**, 시료별 **229**<br>중앙값 completeness **80.2%**, contamination **3.45%** |
-| **균주 수준 대표 (`-sa 0.99`)** | 총 1,075 MAG | HQ **182**, MQ **893** |
-| **분류 (`GTDB-Tk 2.4.1`, r226)** | 전원 Bacteria (기존 분류 충돌 0건) | 기지 종 **436** · **r226 미등록 종 후보** **401** (HQ 66 / MQ 335)<br>새 속 후보 **11** (HQ 2 / MQ 9, 전원 co-assembly) · 마커 중복 경고 **22** |
-| **GJ vs 타 지점 조성 (잠정)** | CoverM 결합 기준 | Pseudomonadota: GJ **51.5%** vs 타 지점 **30.6–36.0%**<br>r226 미등록 종 후보 비율: GJ **53.3%** vs 타 지점 **39.9–42.2%** |
-| **매핑 QC 한계 정리** | 공동 조립(`0402_01`) vs `sa95` MAG | 공동 조립 매핑률: GJ 중앙값 **69.1%** vs 전체 **80.0%** (범위 48.3–88.5%, 원인 미해결·조사 종료)<br>`sa95` MAG 매핑률: GJ 중앙값 **59.4%** (평균 59.00%) vs 타 지점 **53.0–56.3%** → GJ 과소정량 근거 없음 |
+| **QC · dereplication** | `CheckM` comp ≥ 50%, cont ≤ 10% | 1,605 MAG (HQ 314) → `dRep 4.0.3` (`-pa 0.90`, `skani`) |
+| **종 수준 (`-sa 0.95`)** | 848 MAG | HQ **174**, MQ **674**. co-assembly **619**, single-sample assembly **229**<br>completeness 중앙값 **80.2%**, contamination **3.45%** |
+| **균주 수준 (`-sa 0.99`)** | 1,075 MAG | HQ **182**, MQ **893** |
+| **GTDB-Tk 2.4.1, r226** | 모두 Bacteria. 기존 분류와 충돌 0건 | 기지 종 **436**, **r226 미등록 종 후보** **401** (HQ 66 / MQ 335)<br>새 속 후보 **11** (HQ 2 / MQ 9, 모두 co-assembly). 마커 중복 경고 **22** |
+| **GJ vs 다른 지점 (잠정)** | CoverM 조성 | Pseudomonadota: GJ **51.5%**, 다른 지점 **30.6–36.0%**<br>r226 미등록 종 후보 비율: GJ **53.3%**, 다른 지점 **39.9–42.2%** |
+| **매핑률** | co-assembly(`0402_01`)와 `sa95` MAG | co-assembly 매핑률은 GJ 중앙값 **69.1%**, 전체 **80.0%**(범위 48.3–88.5%)이다. GJ 매핑률이 낮은 원인은 아직 모른다. 조사는 끝냈다.<br>`sa95` MAG 매핑률은 GJ 중앙값 **59.4%**(평균 59.00%)로 다른 지점 **53.0–56.3%**보다 낮지 않다. MAG 풍부도 비교에서 GJ가 불리하게 정량되었다는 근거는 없다 |
 
 ---
 
 ### 3.3 이취미 유전자 (2-MIB · Geosmin)
 
-| 구분 | 대상 후보 MAG / 유전자 | 유전체 · 상동성 | 환경 상관 및 한계 |
+| 구분 | MAG · 유전자 | 유전체 · 서열 유사도 | 농도와의 관계와 한계 |
 |---|---|---|---|
-| **2-MIB** | *Pseudanabaena* 클러스터 `78_1`<br>대표: `10GJ_single_01_bin_01.3` (HQ, 96.1% / 1.8%)<br>동일 클러스터: `coasm_bin_01.2469` (MQ, 83.2% / 4.5%) | 단일 contig 완전 `mib` operon (`cnbA`–GPPMT–MIBS–`cnbB`)<br>MIBS: *Pseudanabaena* sp. dqh15 대비 **99.5%** identity<br>조립 contig 전체에서 타 계통 MIBS 미검출 | • MAG–2-MIB: Spearman *ρ* = **0.84–0.867** (점추정 0.867), partial *ρ* = **0.696** (Site+Month 보정, *p* = 0.0001), OLS *β* = **0.95**<br>• MIBS 유전자 풍부도: partial *ρ* = **0.649**<br>• **한계:** 생산자 후보(발현·배양 미확인), 타 남세균(*Cyanobium* `coasm_bin_01.452` *ρ* = 0.658)도 동반 증가, 10월 제외 시 *ρ* = 0.639(*n* = 35), 2-MIB 0 시료 제외 시 *ρ* = 0.433(*n* = 27) · 영양염·수온·SS는 10월 급증 미설명, Chl-a 연관(partial *ρ* = 0.505, BH *p* = 0.015) · 저풍부 미조립 생산자 배제 불가 |
-| **Geosmin** | 남세균 `geoA`: **0건** (*Dolichospermum* 포함)<br>Chloroflexota AQU-03 `coasm_bin_01.1949` (HQ, 91.4% / 1.8%, `s__AQU-03 sp018969115`) | `GCA_018969115.1` 대비 ANI **99.69%**<br>`geoA`–`cnb` island (2 contig 분할, 합계 815 aa)<br>아미노산 일치율: `geoA` 99.6%(718 aa), C-말단 100%(136 aa), `cnb` 99.4%(462 aa) · paired-end link 지지 | • Geosmin 농도 상관 *ρ* = **0.21** → **생산 미확인**<br>• 별도 자료(GeoA amplicon) 조성: *Phormidium* 58.1%, *Tychonema* 28.9% (MAG 탐색과 별개) |
+| **2-MIB** | *Pseudanabaena* 클러스터 `78_1`<br>대표: `10GJ_single_01_bin_01.3` (HQ, 96.1% / 1.8%)<br>같은 클러스터: `coasm_bin_01.2469` (MQ, 83.2% / 4.5%) | 한 contig에 완전한 `mib` operon(`cnbA`–GPPMT–MIBS–`cnbB`)<br>MIBS는 *Pseudanabaena* sp. dqh15와 **99.5%** identity<br>조립된 contig에서는 다른 계통의 MIBS가 나오지 않았다 | MAG–2-MIB Spearman *ρ* = **0.84–0.867**(점추정 0.867), Site+Month 보정 partial *ρ* = **0.696**(*p* = 0.0001), OLS *β* = **0.95**<br>MIBS 유전자 풍부도 partial *ρ* = **0.649**<br>생산자 후보이며, 발현·배양은 확인하지 않았다. *Cyanobium* `coasm_bin_01.452`도 *ρ* = 0.658로 같이 증가했다. 10월을 빼면 *ρ* = 0.639(*n* = 35), 2-MIB가 0인 시료를 빼면 *ρ* = 0.433(*n* = 27). 영양염·수온·SS로는 10월 급증이 설명되지 않는다. Chl-a와는 연관이 있다(partial *ρ* = 0.505, BH *p* = 0.015). 풍부도가 낮아 조립되지 않은 생산자는 배제할 수 없다 |
+| **Geosmin** | 남세균 `geoA`: **0건** (*Dolichospermum* 포함)<br>Chloroflexota AQU-03 `coasm_bin_01.1949` (HQ, 91.4% / 1.8%, `s__AQU-03 sp018969115`) | `GCA_018969115.1` 대비 ANI **99.69%**<br>`geoA`–`cnb` island (contig 2개로 나뉨, 합계 815 aa)<br>아미노산 일치: `geoA` 99.6%(718 aa), C-말단 100%(136 aa), `cnb` 99.4%(462 aa). Paired-end link가 bin 배정을 지지한다 | Geosmin 농도와의 *ρ* = **0.21** → **생산 미확인**<br>별도 자료(GeoA amplicon) 조성: *Phormidium* 58.1%, *Tychonema* 28.9% (MAG 탐색과 별개) |
 
-> 참고: 2-MIB 농도 0 시료(8개)와 MIBS 유전자 read 0 시료(14개)는 별도 집계.
+> 2-MIB 농도가 0인 시료 8개와 MIBS 유전자 read가 0인 시료 14개는 따로 집계했다.
 
 ---
 
-### 3.4 항생제 내성(AMR) 및 이동성 유전인자(MGE)
+### 3.4 항생제 내성(AMR)과 이동성 유전인자(MGE)
 
-- **검색 조건:** `sa95` 848 MAG 예측 단백질 **2,263,632개** · `AMRFinderPlus 4.2.7` (DB `2026-10-29.1`, `--plus`) + `geNomad v1.11.0`
-- **전체 검출:** 총 **243 hit (161 MAG)** — AMR **160 hit (114 MAG, 13.4%)** + STRESS **83 hit** (METAL 81, HEAT 1, BIOCIDE 1)
-- **신뢰도 구분:** 서열 수준 고신뢰 **23 hit (13 MAG**: `EXACTP` 5, `BLASTP` 14, `PARTIALP` 4) vs `HMM`-only **137 hit** (β-lactamase homolog 102개, 74.5%)
+`sa95` 848 MAG의 예측 단백질 **2,263,632개**를 `AMRFinderPlus 4.2.7`(DB `2026-10-29.1`, `--plus`)로 검색했다. Contig 분류는 `geNomad v1.11.0`이다.
 
-#### 4층 QC별 상대 풍부도 (CoverM 원 상대 풍부도 중앙값)
+전체 **243 hit (161 MAG)**이다. AMR **160 hit (114 MAG, 13.4%)**, STRESS **83 hit** (METAL 81, HEAT 1, BIOCIDE 1).
 
-| 구분 (층) | MAG / Hit 수 | GJ 중앙값 | 타 지점 중앙값 범위 | 월-block Friedman (참고용) | 비고 |
+`high-confidence sequence hit`는 **23 hit**이다(13 MAG: `EXACTP` 5, `BLASTP` 14, `PARTIALP` 4). `HMM`-only는 **137 hit**이고, 그중 β-lactamase homolog가 102개(74.5%)이다.
+
+#### 4층 QC 상대풍부도
+
+아래는 해당 층 MAG의 CoverM 상대풍부도를 시료마다 합한 뒤, 지점별로 8개월 중앙값을 구한 값이다.
+
+| 층 | MAG / hit | GJ 중앙값 | 다른 지점 중앙값 범위 | Friedman (월 block) | 비고 |
 |---|---|---|---|---|---|
-| **고신뢰 전체** | **13 MAG** / 23 hit | **0.764%** | 0.193–0.364% | χ² = 24.40, *p* = 6.6×10⁻⁵ | 층별 MAG 합(17) ≠ 고유 MAG(13) |
-| **Layer 1: `core` 획득 후보** | 8 MAG / 10 hit | **0.426%** | 0.098–0.152% (UA 0.152, P2 0.122, SB 0.104, CP 0.098) | χ² = 25.70, *p* = 3.6×10⁻⁵ | 타 지점 대비 **2.8–4.3배** |
+| **high-confidence 전체** | **13 MAG** / 23 hit | **0.764%** | 0.193–0.364% | χ² = 24.40, *p* = 6.6×10⁻⁵ | 층별 MAG 합(17) ≠ 고유 MAG(13) |
+| **Layer 1: `core` 획득 후보** | 8 MAG / 10 hit | **0.426%** | 0.098–0.152% (UA 0.152, P2 0.122, SB 0.104, CP 0.098) | χ² = 25.70, *p* = 3.6×10⁻⁵ | 다른 지점보다 **2.8–4.3배** |
 | **Layer 2: 내재 β-lactamase** | 3 MAG / 6 hit | **0.073%** | 0.069–0.149% | χ² = 7.90, *p* = 0.095 | *Elizabethkingia ursingii* `blaB/GOB/CME`, `blaMMD`, `blaASDC` |
 | **Layer 3: `core PARTIALP`** | 4 MAG / 4 hit | **0.215%** | 0.041–0.050% | χ² = 18.10, *p* = 0.0012 | *Acinetobacter johnsonii* · *A. bouvetii* `blaOXA`, `mef(C)`, `aph(3')-Ia` |
 | **Layer 4: `plus`** | 2 MAG / 3 hit | **0.088%** | 0.018–0.024% | χ² = 18.10, *p* = 0.0012 | *Moraxella_A* `icr-Mo`, *Pseudomonas_E* `emhB/C` |
-| **대조: Metal-stress** | 64 MAG | **3.99%** | 4.34–5.02% | — | GJ 우세 패턴 없음 |
+| **대조: Metal-stress** | 64 MAG | **3.99%** | 4.34–5.02% | — | GJ가 더 높은 패턴은 없다 |
 
-#### 시공간 패턴 및 MGE·Plasmid 현황
+#### 6월·11월과 plasmid
 
-- **6월 GJ 상승 (2.50%):** *Prevotella copri_B*(`cfxA3`), *Megamonas funiformis*(`lnu(C)`), *Moraxella_A*(`aph(3')-Ia`, `aac(6')-I`, `icr-Mo`), *Flavobacterium*(`lnu(H)`, `mef(C)`), `coasm_bin_01.69`(`mph(A)-mrx(A)`) 중심 구성.
-- **11월 전지점 상승 (GJ 6.73%, UA 4.30%, CP 4.34%):** *A. johnsonii* `blaOXA`(`PARTIALP`) 주도 (저수온기와 겹치나 수온을 원인으로 단정하지 않음).
-- **MGE · Plasmid 분류 (`geNomad`):**
-  - 비닝된 `coasm` AMR contig 119개: plasmid·virus **0건**
-  - 비닝된 `single` AMR contig 40개: plasmid 후보 **3건** (`n_hallmarks` = 0)
-  - 비닝되지 않은 plasmid(`genomad_out_01`, 5,426개, 848 MAG 겹침 0): `core` AMR **5건** + BIOCIDE **1건** 확인 → **6개 contig의 40시료 CoverM 정량 진행 중**
+- **6월 GJ 상승 (2.50%):** *Prevotella copri_B*(`cfxA3`), *Megamonas funiformis*(`lnu(C)`), *Moraxella_A*(`aph(3')-Ia`, `aac(6')-I`, `icr-Mo`), *Flavobacterium*(`lnu(H)`, `mef(C)`), `coasm_bin_01.69`(`mph(A)-mrx(A)`)가 주를 이룬다.
+- **11월 전지점 상승 (GJ 6.73%, UA 4.30%, CP 4.34%):** *A. johnsonii* `blaOXA`(`PARTIALP`)가 주를 이룬다. 저수온기와 겹치지만, 수온 때문이라고 보기는 어렵다.
+- **MGE · plasmid (`geNomad`):**
+  - binned `coasm` AMR contig 119개: plasmid·virus **0건**
+  - binned `single` AMR contig 40개: plasmid 후보 **3건** (`n_hallmarks` = 0)
+  - unbinned plasmid(`genomad_out_01`, 5,426개, 848 MAG와 겹침 0): `core` AMR **5건** + BIOCIDE **1건**이 확인되었다. 이 6개 contig의 40시료 CoverM 정량은 진행 중이다
 
 ---
 
-## 4. 출판용 Figure 요약
+## 4. 출판용 Figure
 
-파일 위치: [`figures/2023_hanriver/`](figures/2023_hanriver/) (각 300 dpi `PNG`, 벡터 `PDF` · `SVG`) · 상세 해설: [06 Main Figures](docs/06_figures.md)
+파일은 [`figures/2023_hanriver/`](figures/2023_hanriver/)에 있다. 각 그림은 300 dpi `PNG`와 벡터 `PDF` · `SVG`이다. 패널 해설은 [06 Main Figures](docs/06_figures.md)에 있다.
 
-| Figure | 파일명 접두사 | 핵심 내용 |
+| Figure | 파일명 접두사 | 내용 |
 |---|---|---|
-| **Figure 1** | `Fig1_MAG_Community_Overview` | 848 대표 MAG 품질·분류 구성 및 SingleM·CoverM 군집 구조 개요 |
-| **Figure 2** | `Fig2_GJ_vs_Reservoirs_Env` | GJ vs 본류 저수지 지점 비교, 환경 요인(RDA/envfit) 및 매핑 QC |
-| **Figure 3** | `Fig3_Odor_2MIB_Geosmin` | 2-MIB(*Pseudanabaena* 후보 operon·상관) 및 Geosmin(`geoA` 탐색) 결과 |
-| **Figure 4** | `Fig4_AMR_4Layer_MGE` | AMR 4층 QC 지점·월별 분포, 6월·11월 조성 차이 및 MGE/plasmid 분류 |
+| **Figure 1** | `Fig1_MAG_Community_Overview` | 848 대표 MAG의 품질·분류와 SingleM·CoverM 군집 구조 개요 |
+| **Figure 2** | `Fig2_GJ_vs_Reservoirs_Env` | GJ와 본류 저수지 지점 비교, 환경 요인(RDA/`envfit`), 매핑 QC |
+| **Figure 3** | `Fig3_Odor_2MIB_Geosmin` | 2-MIB(*Pseudanabaena* 생산자 후보의 operon과 상관)와 Geosmin(`geoA` 탐색) |
+| **Figure 4** | `Fig4_AMR_4Layer_MGE` | AMR 4층 QC의 지점·월 분포, 6월·11월 조성 차이, MGE/plasmid 분류 |
 
 ---
 
-## 5. 한계 및 미완료 항목
+## 5. 한계와 남은 일
 
-### 해석 · 통계 원칙
-- 지점 간 *p*값은 반복측정(지점별 *n* = 8) 기반 **참고용**이며, 모든 결과에서 **인과 주장을 배제**함.
-- AMR 지점 간 Friedman *p*값에 대한 BH 보정 *q*값은 아직 문서에 반영되지 않음.
-- Geosmin, 2-MIB, PO₄-P의 단위·LOQ·0 처리 규칙이 미기록 상태이므로 농도 절대 크기 비교를 논문 문장으로 고정하지 않음.
+### 아직 비어 있는 기록
 
-### 미확정 · 진행 중 항목
-- [ ] GTDB-Tk 마커 중복 경고 22개 MAG의 처리 방침 결정
-- [ ] MetaBAT2 버전 등 일부 파이프라인 도구 버전 기록 보완
-- [ ] 비닝되지 않은 plasmid 6개 contig의 40시료 CoverM 정량 결과 반영
+- AMR 지점 비교에 쓴 Friedman *p*의 BH 보정 *q*는 아직 문서에 없다.
+- Geosmin, 2-MIB, PO₄-P는 단위·LOQ·0 처리 규칙이 적혀 있지 않다. 농도 절대 크기를 비교하는 논문 문장으로 확정하지 않는다.
+
+### 진행 중 · 미정
+
+- [ ] GTDB-Tk 마커 중복 경고 22개 MAG를 어떻게 처리할지 결정
+- [ ] MetaBAT2 버전 등, 빠져 있는 도구 버전 기록
+- [ ] unbinned plasmid 6개 contig의 40시료 CoverM 정량 결과를 반영
 - [ ] rRNA 교차검증(Metaxa2 vs PacBio 16S · SingleM · MAG) 수행
-- [ ] 후속 주제 착수: Phage(Virome), 황·질소 대사
+- [ ] 이어서 할 분석: Phage(Virome), 황·질소 대사
 
 ---
 
