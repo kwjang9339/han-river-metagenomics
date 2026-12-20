@@ -2,9 +2,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| **최종 업데이트** | 2026-12-12 ([변경 이력](CHANGELOG.md)) |
+| **최종 업데이트** | 2026-12-20 ([변경 이력](CHANGELOG.md)) |
 | **분석 대상** | 2023년 북한강 수계 5지점 × 8개월(4–11월), 총 **40 shotgun metagenome** |
-| **조사 지점** | GJ(공지천), UA(의암댐), CP(청평댐), SB(삼봉리), P2(팔당댐) |
+| **조사 지점** | GJ(공지천)와 북한강 본류 4지점. 본류 4지점은 댐호 3지점(UA·CP·P2) + 상류 전이구간 SB |
 | **대표 MAG 카탈로그** | 종 수준(`dRep -sa 0.95`) **848 MAG** (HQ 174, MQ 674) / 균주 수준(`-sa 0.99`) **1,075 MAG** |
 | **출판용 Figure** | Main Figure 1–4 (`PNG`, `PDF`, `SVG`) — [`figures/2023_hanriver/`](figures/2023_hanriver/) · [패널 해설](docs/06_figures.md) |
 | **참고** | 지점당 월별 시료 1개씩 4–11월(*n* = 8개월, 독립 반복 시료 없음)이므로 지점 비교의 *p*값은 경향 확인용으로 참고하며, 상관관계만으로 원인을 단정하지 않음 |
@@ -22,10 +22,11 @@
 | **MAG · dRep · GTDB-Tk** | ✅ 완료 | `sa95` 848 MAG(HQ 174). `r226` 분류: 기지 종 436, **r226 미등록 종 후보** 401, 새 속 후보 11 | [02 MAG·dRep](docs/02_mag_drep.md) |
 | **MAG 풍부도 (CoverM)** | ✅ 완료 | 848 MAG × 40시료. 매핑률 44.2–70.1%(평균 55.5%). GJ 중앙값 59.4%, 다른 지점 53.0–56.3% | [03 CoverM](docs/03_mag_abundance.md) |
 | **이취미 (2-MIB · Geosmin)** | ✅ 핵심 완료 | 2-MIB: *Pseudanabaena* `10GJ_single_01_bin_01.3`의 완전 operon(생산자 후보). Geosmin: 남세균 `geoA` 0건. AQU-03의 `geoA`–`cnb`는 생산 미확인 | [04 Odor Genes](docs/04_odor_genes.md) |
-| **AMR · MGE 스크리닝** | ✅ MAG 완료 / 🔄 plasmid 정량 | AMR 160 hit(114 MAG, 13.4%). `high-confidence AMR MAG` 13개의 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%. unbinned plasmid 6개의 CoverM 정량은 진행 중 | [05 AMR·MGE](docs/05_amr_mge.md) |
+| **AMR · MGE 스크리닝** | ✅ 완료 | AMR 160 hit(114 MAG, 13.4%). `high-confidence AMR MAG` 13개의 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%. unbinned plasmid 6개의 40시료 True Library RPKM을 반영했다. 848 MAG와 겹침 0 | [05 AMR·MGE](docs/05_amr_mge.md) · [07 plasmid CoverM](docs/07_plasmid6_coverm.md) |
+| **MAG 기능 프로필 (eggNOG)** | ✅ 완료 | 848 MAG eggNOG-mapper. `nifH` 74 MAG 중 67은 `bchL`/`bchX` 오주석, 완전 질소고정 5 MAG. 문 층화 뒤 KO 차이 1,252 → 75 | [08 eggNOG](docs/08_eggnog_848.md) |
 | **rRNA 교차검증** | ⏳ 예정 | PacBio full-length 16S 선행 자료와 CoverM 행렬은 있다. Metaxa2와 비교하는 일은 예정이다 | [05 rRNA](docs/05_rRNA_crossval.md) |
 | **Phage (Virome)** | ⏳ 예정 | AMR contig의 plasmid·virus 분류는 끝났고([05](docs/05_amr_mge.md)), 전체 Virome 분석은 예정이다 | [00 Background](docs/00_project_background.md) |
-| **황 · 질소 대사** | ⏳ 예정 | 2023년 한강 40시료의 MAG와 read에서 대사 경로를 볼 예정이다 | [00 Background](docs/00_project_background.md) |
+| **황 · 질소 대사** | 🔄 MAG 완료 / ⏳ read 예정 | 848 MAG의 eggNOG 마커는 정리했다. 암모니아 산화·메탄생성·황산염 환원 마커는 848 대표 MAG 안에서 검출되지 않았다. read 수준 대사 경로는 예정이다 | [08 eggNOG](docs/08_eggnog_848.md) |
 
 ---
 
@@ -120,7 +121,7 @@ flowchart TD
 - **MGE · plasmid (`geNomad`):**
   - binned `coasm` AMR contig 119개: plasmid·virus **0건**
   - binned `single` AMR contig 40개: plasmid 후보 **3건** (`n_hallmarks` = 0)
-  - unbinned plasmid(`genomad_out_01`, 5,426개, 848 MAG와 겹침 0): `core` AMR **5건** + BIOCIDE **1건**이 확인되었다. 이 6개 contig의 40시료 CoverM 정량은 진행 중이다
+  - unbinned plasmid(`genomad_out_01`, 5,426개, 848 MAG와 겹침 0): `core` AMR **5건** + BIOCIDE **1건**이 확인되었다. 이 6개 contig의 40시료 CoverM은 True Library RPKM과 breadth로 정리했다. 5 core AMR True RPKM 합의 GJ 중앙값은 **4.91**, 북한강 본류 4지점은 **1.51–1.72**이다. 상세는 [07 plasmid CoverM](docs/07_plasmid6_coverm.md) |
 
 ---
 
@@ -131,7 +132,7 @@ flowchart TD
 | Figure | 파일명 접두사 | 내용 |
 |---|---|---|
 | **Figure 1** | `Fig1_MAG_Community_Overview` | 848 대표 MAG의 품질·분류와 SingleM·CoverM 군집 구조 개요 |
-| **Figure 2** | `Fig2_GJ_vs_Reservoirs_Env` | GJ와 본류 저수지 지점 비교, 환경 요인(RDA/`envfit`), 매핑 QC |
+| **Figure 2** | `Fig2_GJ_vs_Reservoirs_Env` | 지류 공지천(GJ)과 북한강 본류 4지점 비교 |
 | **Figure 3** | `Fig3_Odor_2MIB_Geosmin` | 2-MIB(*Pseudanabaena* 생산자 후보의 operon과 상관)와 Geosmin(`geoA` 탐색) |
 | **Figure 4** | `Fig4_AMR_4Layer_MGE` | AMR 4층 QC의 지점·월 분포, 6월·11월 조성 차이, MGE/plasmid 분류 |
 
@@ -148,9 +149,9 @@ flowchart TD
 
 - [ ] GTDB-Tk 마커 중복 경고 22개 MAG를 어떻게 처리할지 결정
 - [ ] MetaBAT2 버전 등, 빠져 있는 도구 버전 기록
-- [ ] unbinned plasmid 6개 contig의 40시료 CoverM 정량 결과를 반영
+- [x] unbinned plasmid 6개 contig의 40시료 CoverM 정량 결과를 반영
 - [ ] rRNA 교차검증(Metaxa2 vs PacBio 16S · SingleM · MAG) 수행
-- [ ] 이어서 할 분석: Phage(Virome), 황·질소 대사
+- [ ] 이어서 할 분석: Phage(Virome), read 수준 황·질소 대사
 
 ---
 
@@ -166,4 +167,6 @@ flowchart TD
 | [05 AMR · MGE](docs/05_amr_mge.md) | 2026-12-12 AMRFinderPlus · geNomad 스크리닝, 4층 QC, 6월·11월 풍부도, plasmid 후보 |
 | [05 rRNA 교차검증](docs/05_rRNA_crossval.md) | PacBio 16S, Metaxa2, SingleM과 MAG 일치성 검토 |
 | [06 Main Figures](docs/06_figures.md) | 2023년 한강 40시료 Figure 1–4 패널 해설 |
+| [07 plasmid CoverM](docs/07_plasmid6_coverm.md) | 비닝되지 않은 plasmid 6 contig의 40시료 True Library RPKM과 breadth |
+| [08 eggNOG 848 MAG](docs/08_eggnog_848.md) | sa95 848 MAG eggNOG-mapper 기능 프로필 |
 | [CHANGELOG](CHANGELOG.md) | 날짜별 작업 로그 (최신순) |

@@ -1,0 +1,849 @@
+mag	annotated	with_ko	with_cog	with_cazy	p	c	o	f	g	s	novelty	novel	quality	completeness	contamination	size	mean_all	annot_per_Mb	ko_pct	cog_pct	flag
+coasm_bin_01.2534	2433	1210	2240	29	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	M0103	M0103 sp023262855	named_species	False	MQ	71.33	3.62	2773355	0.086	877.277	49.733	92.067	
+coasm_bin_01.2809	3881	2149	3541	46	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Brevundimonas	Brevundimonas aurantiaca	named_species	False	MQ	86.3	8.4	3580783	0.082	1083.841	55.372	91.239	
+coasm_bin_01.2220	2230	1334	2091	51	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	Terrimicrobiaceae	UBA967	UBA967 sp023258235	named_species	False	MQ	88.94	7.25	2378442	0.097	937.589	59.821	93.767	
+06P2_single_01_bin_01.25	3332	1892	3219	21	Pseudomonadota	Alphaproteobacteria	Acetobacterales	Acetobacteraceae	Neoroseomonas		novel_species(r226 unlisted)	True	MQ	81.23	3.81	2950241	0.163	1129.399	56.783	96.609	
+coasm_bin_01.1184	2378	1351	2144	37	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	CAIQIA01	CAIQIA01 sp945861105	named_species	False	MQ	89.31	3.12	2269719	0.081	1047.707	56.812	90.16	
+coasm_bin_01.1417	2960	1865	2839	37	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	28-YEA-48		novel_species(r226 unlisted)	True	MQ	81.78	4.18	3015729	0.039	981.521	63.007	95.912	
+coasm_bin_01.1143	971	708	943	9	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Nanopelagicus	Nanopelagicus sp000378865	named_species	False	MQ	61.83	4.62	882302	0.156	1100.53	72.915	97.116	
+coasm_bin_01.2577	3078	2063	2991	35	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	RFTU01		novel_species(r226 unlisted)	True	MQ	78.74	7.02	3031530	0.052	1015.329	67.024	97.173	
+coasm_bin_01.2221	2820	1632	2683	18	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sandarakinorhabdus	Sandarakinorhabdus sp903939555	named_species	False	HQ	90.7	2.77	2832467	0.054	995.599	57.872	95.142	
+04GJ_single_01_bin_01.8	1239	882	1193	10	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	79.24	2.05	1192614	0.18	1038.894	71.186	96.287	
+08GJ_single_01_bin_01.16	1580	1034	1500	31	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	JACTMZ01	JACTMZ01		novel_species(r226 unlisted)	True	MQ	70.33	3.31	1445564	0.076	1092.999	65.443	94.937	
+08GJ_single_01_bin_01.17	2184	1366	2101	17	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Aquisediminimonas	Aquisediminimonas sp041191345	named_species	False	HQ	93.04	1.23	2140710	0.114	1020.222	62.546	96.2	
+coasm_bin_01.2267	1994	1122	1872	20	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter	Ferruginibacter pinensis_C	named_species	False	MQ	89.21	3.39	2274133	0.062	876.818	56.269	93.882	
+coasm_bin_01.1149	2301	1423	2207	38	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01	QWPT01 sp945870915	named_species	False	MQ	74.56	3.98	3138207	0.052	733.221	61.843	95.915	
+06GJ_single_01_bin_01.39	3096	2080	3019	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A	Limnohabitans_A sp001412575	named_species	False	MQ	73.21	8.04	2710611	0.857	1142.178	67.183	97.513	
+coasm_bin_01.1109	2722	1577	2590	30	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	WLJO01		novel_species(r226 unlisted)	True	HQ	90.6	3.49	2982520	0.033	912.651	57.935	95.151	
+09CP_single_01_bin_01.114	1672	1144	1599	21	Bdellovibrionota	UBA1018	UBA1018	UBA1018	CAIOHW01		novel_species(r226 unlisted)	True	MQ	64.01	3.72	1901006	0.054	879.534	68.421	95.634	
+coasm_bin_01.851	1800	1040	1687	29	Bacteroidota	Bacteroidia	Cytophagales	UBA9547	UBA9547	UBA9547 sp003476475	named_species	False	MQ	76.12	0.75	1780751	0.026	1010.809	57.778	93.722	
+coasm_bin_01.852	1877	1047	1783	35	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa		novel_species(r226 unlisted)	True	MQ	54.66	0.0	1835162	0.058	1022.798	55.781	94.992	
+coasm_bin_01.542	4633	2334	4340	61	Myxococcota	Polyangia	Polyangiales	Ga0077539			novel_genus+	True	MQ	87.94	3.61	6552843	0.042	707.021	50.378	93.676	
+coasm_bin_01.899	3927	1744	3600	48	Planctomycetota	Planctomycetia	Planctomycetales	Planctomycetaceae	SXXK01	SXXK01 sp039796955	named_species	False	MQ	86.21	2.3	5471812	0.035	717.678	44.41	91.673	
+coasm_bin_01.504	3301	1920	3194	23	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Azotimanducaceae	UBA7803		novel_species(r226 unlisted)	True	HQ	90.59	3.6	3628116	0.038	909.839	58.164	96.759	
+coasm_bin_01.271	2227	1267	2134	25	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	VFMC01		novel_species(r226 unlisted)	True	MQ	51.84	2.23	1997711	0.039	1114.776	56.893	95.824	
+coasm_bin_01.546	2912	1556	2758	47	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA11358	JADLHS01	JADLHS01 sp008933055	named_species	False	HQ	95.61	2.7	3947514	0.053	737.679	53.434	94.712	
+coasm_bin_01.273	1253	925	1210	11	Pseudomonadota	Alphaproteobacteria	Paracaedibacterales	CAITNM01	CAITNM01	CAITNM01 sp945903885	named_species	False	MQ	85.03	7.26	1464172	0.041	855.774	73.823	96.568	
+coasm_bin_01.3263	1818	1125	1740	34	Bacteroidota_A	Kapaibacteriia	Kapaibacteriales	Kapaibacteriaceae	UBA10438		novel_species(r226 unlisted)	True	HQ	92.08	1.09	2447167	0.03	742.9	61.881	95.71	
+coasm_bin_01.3222	1955	1064	1835	32	Bacteroidota	Bacteroidia	NS11-12g	UBA955	JAGKXC01	JAGKXC01 sp947457565	named_species	False	MQ	89.62	1.09	2476026	0.03	789.572	54.425	93.862	
+coasm_bin_01.237	2539	1305	2316	27	Bacteroidota	Bacteroidia	Cytophagales	UBA9547	CALPQG02	CALPQG02 sp943325655	named_species	False	HQ	95.3	2.84	3062473	0.05	829.069	51.398	91.217	
+coasm_bin_01.279	1710	997	1598	24	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp021299335	named_species	False	MQ	82.43	3.78	1834523	0.077	932.122	58.304	93.45	
+coasm_bin_01.3228	2704	1437	2535	28	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	MQ	98.28	7.48	3046405	0.033	887.604	53.143	93.75	
+04P2_single_01_bin_01.104	2106	1498	2033	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01	SYFN01 sp945866125	named_species	False	MQ	58.1	0.0	1839569	0.069	1144.833	71.13	96.534	
+05GJ_single_01_bin_01.60	3366	2199	3177	16	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Tabrizicola_A		novel_species(r226 unlisted)	True	HQ	92.43	3.54	3199648	0.091	1051.991	65.33	94.385	
+06SB_single_01_bin_01.51	1214	877	1189	20	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	58.07	4.31	1083007	0.242	1120.953	72.241	97.941	
+05GJ_single_01_bin_01.25	1163	854	1118	16	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna	Rhodoluna sp024645105	named_species	False	MQ	80.95	3.41	1080507	0.059	1076.347	73.431	96.131	
+05GJ_single_01_bin_01.28	1412	823	1363	28	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	51.43	1.15	1403781	0.13	1005.855	58.286	96.53	
+08CP_single_01_bin_01.123	1428	847	1352	27	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008	JJ008 sp005791465	named_species	False	MQ	69.66	2.98	1542146	0.107	925.982	59.314	94.678	
+08CP_single_01_bin_01.128	2177	1538	2119	22	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	RFTU01	RFTU01 sp009918225	named_species	False	MQ	57.9	4.31	2055556	0.105	1059.081	70.648	97.336	
+11UA_single_01_bin_01.25	3022	1956	2866	35	Bacillota	Bacilli	Exiguobacteriales	Exiguobacteriaceae	Exiguobacterium_A	Exiguobacterium_A sp001423965	named_species	False	MQ	97.64	5.81	2972781	0.13	1016.557	64.725	94.838	
+coasm_bin_01.1880	1498	913	1422	21	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	CAIWHF01	CAIWHF01 sp030831005	named_species	False	MQ	78.8	3.37	1543949	0.093	970.239	60.948	94.927	
+11UA_single_01_bin_01.68	1850	1126	1771	19	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Phenylobacterium		novel_species(r226 unlisted)	True	MQ	51.5	0.0	1459327	0.059	1267.708	60.865	95.73	
+11UA_single_01_bin_01.27	3762	2439	3632	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax	Rhodoferax sp014190675	named_species	False	HQ	98.97	2.09	3840758	0.275	979.494	64.833	96.544	
+coasm_bin_01.1882	1541	954	1464	20	Bacteroidota	Bacteroidia	Flavobacteriales	Schleiferiaceae	TMED14	TMED14 sp021298655	named_species	False	MQ	90.08	5.56	1705709	0.043	903.437	61.908	95.003	
+coasm_bin_01.1842	2965	1980	2875	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans		novel_species(r226 unlisted)	True	HQ	91.29	2.52	3121785	0.08	949.777	66.779	96.965	
+coasm_bin_01.1844	1716	1157	1654	24	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01		novel_species(r226 unlisted)	True	MQ	56.87	6.14	2081785	0.126	824.293	67.424	96.387	
+coasm_bin_01.2963	2482	1702	2393	22	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	UBA964		novel_species(r226 unlisted)	True	MQ	89.72	2.94	2701673	0.046	918.69	68.574	96.414	
+coasm_bin_01.2650	1038	778	1018	14	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	59.48	0.0	954530	0.377	1087.446	74.952	98.073	
+coasm_bin_01.1532	2033	1113	1903	34	Bacteroidota	Bacteroidia	Flavobacteriales	GCA-002722245	JBEEPA01	JBEEPA01 sp041191385	named_species	False	HQ	90.72	1.79	2309692	0.058	880.204	54.747	93.606	
+coasm_bin_01.2692	4131	2547	3985	20	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp018883305	named_species	False	MQ	90.08	9.99	4169516	0.061	990.762	61.656	96.466	
+coasm_bin_01.1848	1478	1071	1438	9	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	AAA044-D11		novel_species(r226 unlisted)	True	MQ	79.88	7.23	1411013	0.065	1047.474	72.463	97.294	
+coasm_bin_01.1849	1311	903	1260	9	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna	Rhodoluna sp903832875	named_species	False	MQ	89.53	2.24	1363619	0.056	961.412	68.879	96.11	
+coasm_bin_01.2694	1595	877	1520	30	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	JAIBBG01		novel_species(r226 unlisted)	True	MQ	56.66	4.31	1679651	0.06	949.602	54.984	95.298	
+coasm_bin_01.2969	2910	1548	2803	35	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	SXXZ01	SXXZ01 sp027490985	named_species	False	MQ	75.7	5.82	3302751	0.19	881.084	53.196	96.323	
+coasm_bin_01.2695	2255	1179	2068	21	Planctomycetota	Planctomycetia	Pirellulales	Pirellulaceae	BJ22		novel_species(r226 unlisted)	True	MQ	67.28	2.3	2952635	0.018	763.725	52.284	91.707	
+coasm_bin_01.2380	2794	1539	2487	30	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium		novel_species(r226 unlisted)	True	HQ	92.57	4.53	2997540	0.093	932.098	55.082	89.012	
+coasm_bin_01.2656	2087	1124	1931	28	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	81.41	2.48	2250490	0.044	927.354	53.857	92.525	
+coasm_bin_01.1538	3550	2237	3419	18	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polaromonas		novel_species(r226 unlisted)	True	MQ	80.26	7.93	3440471	0.096	1031.835	63.014	96.31	
+coasm_bin_01.1264	1925	1220	1846	16	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093		novel_species(r226 unlisted)	True	MQ	84.62	5.65	1879339	0.04	1024.296	63.377	95.896	
+05CP_single_01_bin_01.105	2168	1221	2054	35	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	UBA1930	UBA1930 sp947488765	named_species	False	HQ	94.66	4.32	2467855	0.088	878.496	56.319	94.742	
+coasm_bin_01.1224	2622	1348	2418	40	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	M0103		novel_species(r226 unlisted)	True	MQ	88.76	8.61	3004814	0.039	872.6	51.411	92.22	
+coasm_bin_01.2343	1850	1001	1744	31	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa		novel_species(r226 unlisted)	True	MQ	55.33	0.0	1876882	0.074	985.677	54.108	94.27	
+coasm_bin_01.2618	3596	1759	3277	31	Cyanobacteriota	Cyanobacteriia	Pseudanabaenales	Pseudanabaenaceae	Pseudanabaena	Pseudanabaena cinerea	named_species	False	HQ	96.07	2.95	3915537	0.061	918.393	48.915	91.129	
+coasm_bin_01.2031	1723	882	1642	35	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa	Aquirufa sp947459055	named_species	False	MQ	52.38	1.72	1694028	0.032	1017.102	51.19	95.299	
+coasm_bin_01.1229	1553	823	1410	12	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium		novel_species(r226 unlisted)	True	MQ	50.21	6.7	1488608	0.088	1043.257	52.994	90.792	
+coasm_bin_01.2389	1367	984	1336	10	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	UBA7398	UBA7398 sp903878415	named_species	False	MQ	72.93	7.21	1312838	0.042	1041.256	71.982	97.732	
+coasm_bin_01.2075	1062	729	1028	3	Actinomycetota	Actinomycetes	S36-B12	UBA5976	UBA5976		novel_species(r226 unlisted)	True	MQ	55.19	5.5	979681	0.038	1084.026	68.644	96.798	
+coasm_bin_01.2078	3176	1762	2885	37	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Gemmatimonas		novel_species(r226 unlisted)	True	MQ	87.8	7.14	3408225	0.054	931.863	55.479	90.838	
+coasm_bin_01.2037	2225	1151	2063	29	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	81.7	1.75	2369114	0.064	939.17	51.73	92.719	
+coasm_bin_01.971	2726	1494	2446	35	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium		novel_species(r226 unlisted)	True	HQ	96.33	2.08	3213136	0.072	848.392	54.806	89.729	
+coasm_bin_01.933	3465	2188	3376	20	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYIM01		novel_species(r226 unlisted)	True	MQ	71.39	9.01	3327169	0.024	1041.426	63.146	97.431	
+coasm_bin_01.661	3430	2275	3320	33	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Aestuariivirgaceae	Aestuariivirga		novel_species(r226 unlisted)	True	MQ	81.01	5.69	3230077	0.052	1061.894	66.327	96.793	
+coasm_bin_01.620	4355	2553	4190	32	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	28-YEA-48		novel_species(r226 unlisted)	True	MQ	77.3	4.74	4204612	0.065	1035.767	58.622	96.211	
+coasm_bin_01.977	2874	1589	2641	98	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	IMCC26134_A		novel_species(r226 unlisted)	True	MQ	67.54	3.9	3136210	0.047	916.393	55.289	91.893	
+coasm_bin_01.391	2859	1643	2682	44	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	UBA6669	UBA6669 sp903862595	named_species	False	HQ	96.8	2.88	3582116	0.042	798.132	57.468	93.809	
+07SB_single_01_bin_01.64	1591	964	1520	23	Bacteroidota	Bacteroidia	UBA7662	UBA7662	SYHX01	SYHX01 sp009927485	named_species	False	MQ	81.26	4.93	1721485	0.162	924.202	60.591	95.537	
+coasm_bin_01.353	2409	1185	2217	29	Bacteroidota	Bacteroidia	NS11-12g	UKL13-3	RGVD01	RGVD01 sp947460565	named_species	False	MQ	73.05	6.21	2642996	0.072	911.466	49.191	92.03	
+04GJ_single_01_bin_01.11	1190	853	1162	18	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	63.79	0.34	1180641	0.136	1007.927	71.681	97.647	
+11GJ_single_01_bin_01.10	998	764	967	12	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	UBA2645		novel_species(r226 unlisted)	True	MQ	57.94	0.0	969470	0.047	1029.428	76.553	96.894	
+coasm_bin_01.314	2435	1491	2331	36	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01		novel_species(r226 unlisted)	True	MQ	80.48	9.55	3186853	0.054	764.077	61.232	95.729	
+coasm_bin_01.356	2383	1443	2284	33	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	JBEIUL01		novel_species(r226 unlisted)	True	HQ	92.82	2.27	3185486	0.037	748.081	60.554	95.846	
+coasm_bin_01.3341	2064	1097	1907	38	Planctomycetota	Planctomycetia	Pirellulales	UBA1268	QWPN01	QWPN01 sp040397625	named_species	False	MQ	55.12	4.04	2470779	0.044	835.364	53.149	92.393	
+11GJ_single_01_bin_01.13	1938	1076	1843	20	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953		novel_species(r226 unlisted)	True	HQ	91.06	3.04	2235021	2.295	867.106	55.521	95.098	
+coasm_bin_01.3343	1504	796	1395	15	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	Fluviicola		novel_species(r226 unlisted)	True	MQ	54.56	0.0	1448049	0.023	1038.639	52.926	92.753	
+coasm_bin_01.359	2588	1180	2350	63	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	Luteolibacter		novel_species(r226 unlisted)	True	MQ	66.87	3.66	2669466	0.034	969.482	45.595	90.804	
+coasm_bin_01.3386	2515	1561	2406	35	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01		novel_species(r226 unlisted)	True	MQ	80.7	3.19	3558321	0.039	706.794	62.068	95.666	
+04GJ_single_01_bin_01.18	2085	1149	1928	35	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp017983465	named_species	False	MQ	97.77	5.55	2346193	0.19	888.674	55.108	92.47	
+coasm_bin_01.3305	1426	1036	1392	25	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	73.93	9.84	1369660	0.139	1041.134	72.651	97.616	
+coasm_bin_01.3073	1383	794	1296	22	Bacteroidota	Bacteroidia	NS11-12g	UKL13-3	CAISCU01		novel_species(r226 unlisted)	True	MQ	62.2	0.87	1389874	0.032	995.054	57.411	93.709	
+coasm_bin_01.3075	2950	1779	2892	22	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYIM01		novel_species(r226 unlisted)	True	MQ	63.94	3.53	2888902	0.029	1021.149	60.305	98.034	
+coasm_bin_01.3076	2196	1498	2117	23	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01		novel_species(r226 unlisted)	True	MQ	56.86	4.95	2080863	0.102	1055.331	68.215	96.403	
+coasm_bin_01.3039	5477	2692	4987	51	Actinomycetota	Actinomycetes	Mycobacteriales	Mycobacteriaceae	Rhodococcoides	Rhodococcoides fascians	named_species	False	MQ	94.99	5.31	5303776	0.031	1032.661	49.151	91.053	
+05UA_single_01_bin_01.79	2078	1212	1894	21	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Brevundimonas	Brevundimonas sp027487935	named_species	False	MQ	50.0	6.9	1707185	0.141	1217.208	58.325	91.145	
+05UA_single_01_bin_01.39	3530	1336	3228	32	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Verrucomicrobiaceae	Prosthecobacter	Prosthecobacter sp027486585	named_species	False	MQ	68.42	2.72	3754656	0.096	940.166	37.847	91.445	
+10UA_single_01_bin_01.17	3303	1731	3027	31	Cyanobacteriota	Cyanobacteriia	Pseudanabaenales	Pseudanabaenaceae	JBAXSK01		novel_species(r226 unlisted)	True	HQ	93.63	2.21	4006115	0.152	824.49	52.407	91.644	
+08SB_single_01_bin_01.116	3740	1610	3430	54	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	Chthoniobacteraceae	SXWH01	SXWH01 sp005791535	named_species	False	HQ	95.68	3.38	5624736	0.08	664.92	43.048	91.711	
+09CP_single_01_bin_01.29	3661	1767	3413	46	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46		novel_species(r226 unlisted)	True	MQ	91.87	6.3	4306165	0.149	850.176	48.266	93.226	
+coasm_bin_01.1922	1707	996	1532	29	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium_A	Cyanobium_A sp947460085	named_species	False	MQ	51.92	2.74	1321819	0.051	1291.402	58.348	89.748	
+coasm_bin_01.1924	3470	2172	3366	27	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rubrivivax	Rubrivivax sp903834645	named_species	False	MQ	79.79	4.12	3308068	0.087	1048.951	62.594	97.003	
+coasm_bin_01.1691	3406	1702	3222	54	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	SXXZ01		novel_species(r226 unlisted)	True	HQ	97.97	3.24	4951162	0.107	687.919	49.971	94.598	
+coasm_bin_01.1650	1188	824	1136	29	Verrucomicrobiota	Verrucomicrobiia	Methylacidiphilales	UBA3015	UBA3015		novel_species(r226 unlisted)	True	MQ	62.85	1.01	1186144	0.043	1001.565	69.36	95.623	
+coasm_bin_01.1651	1844	982	1726	25	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	CAMCTV01	CAMCTV01 sp947460525	named_species	False	MQ	72.18	2.56	1880255	0.053	980.718	53.254	93.601	
+04SB_single_01_bin_01.31	3017	1458	2849	56	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	BJGN01	BJGN01 sp014190515	named_species	False	MQ	77.33	3.23	3364657	0.369	896.674	48.326	94.432	
+04SB_single_01_bin_01.72	2286	1291	2029	36	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium_A		novel_species(r226 unlisted)	True	MQ	71.38	3.08	1990791	0.066	1148.287	56.474	88.758	
+coasm_bin_01.1968	1442	950	1385	9	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	F1-20-MAGs119	F1-20-MAGs119 sp040401695	named_species	False	MQ	71.36	2.31	1265186	0.097	1139.753	65.881	96.047	
+coasm_bin_01.1927	2011	1264	1937	34	Pseudomonadota	Alphaproteobacteria	Micropepsales	Micropepsaceae	Rhizomicrobium	Rhizomicrobium sp947482125	named_species	False	MQ	60.82	1.72	1835528	0.034	1095.598	62.854	96.32	
+coasm_bin_01.2772	3969	1851	3642	46	Planctomycetota	Planctomycetia	Pirellulales	Pirellulaceae	Pirellula_B		novel_species(r226 unlisted)	True	HQ	94.81	2.94	6221033	0.03	637.997	46.636	91.761	
+coasm_bin_01.1928	986	697	957	13	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	65.23	1.75	894829	0.019	1101.887	70.69	97.059	
+coasm_bin_01.2774	2088	1383	1951	22	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	Methylocystis	Methylocystis sp040399965	named_species	False	MQ	70.17	3.78	2015016	0.028	1036.22	66.236	93.439	
+coasm_bin_01.1382	2067	1503	2016	22	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rubrivivax		novel_species(r226 unlisted)	True	MQ	55.4	4.92	1841659	0.037	1122.358	72.714	97.533	
+coasm_bin_01.1658	2134	1179	1988	18	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	OLB11	OLB11 sp903881265	named_species	False	HQ	98.52	0.74	2623419	0.077	813.442	55.248	93.158	
+coasm_bin_01.1385	3643	2288	3513	23	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax		novel_species(r226 unlisted)	True	MQ	58.54	1.88	3261203	0.114	1117.072	62.805	96.432	
+coasm_bin_01.1303	1906	1105	1811	38	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter	Pollutibacter sp030832645	named_species	False	MQ	74.06	3.56	1944362	0.064	980.27	57.975	95.016	
+coasm_bin_01.1304	683	488	671	7	Pseudomonadota	Alphaproteobacteria	Holosporales	Holosporaceae			novel_genus+	True	MQ	65.36	0.1	879067	0.16	776.96	71.449	98.243	
+coasm_bin_01.2779	3698	1661	3433	57	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	M3007	M3007 sp947476195	named_species	False	MQ	94.39	5.2	5057986	0.028	731.121	44.916	92.834	
+coasm_bin_01.2423	3360	1831	3232	50	Acidobacteriota	Blastocatellia	RBC074	RBC074	CAIOZW01	CAIOZW01 sp040378705	named_species	False	MQ	81.46	5.02	4059418	0.036	827.705	54.494	96.19	
+coasm_bin_01.2739	2375	1472	2277	37	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01	QWPT01 sp040380385	named_species	False	MQ	84.76	1.24	3472692	0.028	683.907	61.979	95.874	
+coasm_bin_01.1347	1342	944	1268	11	Pseudomonadota	Alphaproteobacteria	Paracaedibacterales	CAITNM01	CAITNM01	CAITNM01 sp943322985	named_species	False	MQ	85.09	4.85	1566633	0.057	856.614	70.343	94.486	
+coasm_bin_01.1032	1437	1114	1395	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Methylophilaceae	Methylopumilus_A		novel_species(r226 unlisted)	True	MQ	87.57	2.92	1305663	0.051	1100.59	77.523	97.077	
+coasm_bin_01.1348	665	544	654	3	Pseudomonadota	Alphaproteobacteria	Pelagibacterales	Pelagibacteraceae	Fonsibacter	Fonsibacter sp000371845	named_species	False	MQ	57.52	3.61	541605	0.237	1227.832	81.805	98.346	
+coasm_bin_01.2426	2594	1719	2520	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	RFPW01		novel_species(r226 unlisted)	True	MQ	85.19	0.62	3007554	0.062	862.495	66.268	97.147	
+coasm_bin_01.2111	1223	822	1166	15	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Aurantimicrobium	Aurantimicrobium minutum	named_species	False	MQ	55.72	2.63	1045309	0.03	1169.989	67.212	95.339	
+coasm_bin_01.1034	1825	1287	1749	14	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C		novel_species(r226 unlisted)	True	MQ	58.76	6.03	1545952	0.102	1180.502	70.521	95.836	
+coasm_bin_01.2153	2672	1380	2506	55	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	M3007		novel_species(r226 unlisted)	True	HQ	93.76	3.47	3545161	0.03	753.703	51.647	93.787	
+coasm_bin_01.2112	2591	1489	2306	35	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	CAIXOZ01		novel_species(r226 unlisted)	True	MQ	85.27	8.33	2560824	0.056	1011.784	57.468	89.0	
+coasm_bin_01.1076	3611	2033	3411	43	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	UBA2999	12-FULL-67-14b		novel_species(r226 unlisted)	True	MQ	92.0	7.57	4064418	0.036	888.442	56.3	94.461	
+coasm_bin_01.35	2357	1450	2228	16	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Novosphingobium		novel_species(r226 unlisted)	True	MQ	88.98	2.79	2262715	0.086	1041.669	61.519	94.527	
+coasm_bin_01.2428	2833	1337	2601	41	Bacteroidota	Bacteroidia	CAIKAF01	CAIKAF01	JANWKQ01	JANWKQ01 sp040376605	named_species	False	HQ	96.03	2.87	3525305	0.064	803.618	47.194	91.811	
+coasm_bin_01.1036	3177	2129	3064	23	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Aestuariivirgaceae	Aestuariivirga	Aestuariivirga sp900298995	named_species	False	MQ	99.09	5.41	3447433	0.051	921.555	67.013	96.443	
+coasm_bin_01.77	1802	1085	1711	32	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp947457075	named_species	False	MQ	76.83	1.72	2043270	0.076	881.92	60.211	94.95	
+coasm_bin_01.36	3178	2081	3094	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA4615		novel_species(r226 unlisted)	True	MQ	96.91	6.58	3510256	0.053	905.347	65.481	97.357	
+coasm_bin_01.2429	2472	1443	2328	11	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingorhabdus_B		novel_species(r226 unlisted)	True	MQ	86.46	1.91	2383366	0.065	1037.189	58.374	94.175	
+coasm_bin_01.2155	1148	834	1124	7	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	IMCC26077		novel_species(r226 unlisted)	True	MQ	69.68	1.75	1082621	0.053	1060.39	72.648	97.909	
+coasm_bin_01.1078	1886	1304	1823	31	Bdellovibrionota_B	UBA2361	UBA2361	J135	JAWXBT01		novel_species(r226 unlisted)	True	HQ	91.19	2.52	2633684	0.023	716.107	69.141	96.66	
+coasm_bin_01.1079	3146	1810	3003	35	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA668		novel_species(r226 unlisted)	True	HQ	94.87	2.78	3328943	0.042	945.045	57.533	95.455	
+coasm_bin_01.39	2251	1121	2037	20	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp903838055	named_species	False	MQ	69.92	1.72	2476926	0.1	908.788	49.8	90.493	
+coasm_bin_01.2158	2507	1666	2297	18	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Moraxellaceae	Acinetobacter	Acinetobacter soli	named_species	False	MQ	57.76	5.17	2185417	0.052	1147.149	66.454	91.623	
+coasm_bin_01.2119	3064	1806	2931	18	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	F1-20-MAGs119	F1-20-MAGs119 sp018970175	named_species	False	MQ	84.19	7.61	3042042	0.045	1007.218	58.943	95.659	
+coasm_bin_01.780	2372	1367	2286	37	Planctomycetota	UBA1135	UBA2386	UBA2386	SXPK01		novel_species(r226 unlisted)	True	MQ	58.37	0.2	3093052	0.042	766.88	57.631	96.374	
+coasm_bin_01.781	3586	2227	3457	59	Chloroflexota	Anaerolineae	Caldilineales	Caldilineaceae	Caldilinea	Caldilinea sp040381095	named_species	False	HQ	96.36	1.82	4925188	0.051	728.094	62.103	96.403	
+coasm_bin_01.741	2563	1442	2457	32	Chloroflexota	Chloroflexia	Chloroflexales	Roseiflexaceae	UBA965		novel_species(r226 unlisted)	True	HQ	94.03	0.0	3052315	0.028	839.691	56.262	95.864	
+coasm_bin_01.742	2383	1357	2110	36	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Vulcanococcus	Vulcanococcus sp024345835	named_species	False	MQ	88.18	5.04	2211867	0.088	1077.37	56.945	88.544	
+coasm_bin_01.784	2090	1114	1947	24	Bacteroidota	Bacteroidia	NS11-12g	UKL13-3	UBA6183	UBA6183 sp943323675	named_species	False	MQ	88.78	4.05	2501775	0.056	835.407	53.301	93.158	
+coasm_bin_01.743	2635	1483	2529	40	Chloroflexota	Chloroflexia	Chloroflexales	Roseiflexaceae	UBA965		novel_species(r226 unlisted)	True	MQ	88.36	1.05	3065416	0.052	859.59	56.281	95.977	
+coasm_bin_01.703	1265	916	1228	12	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	SYAN01	SYAN01 sp009704555	named_species	False	MQ	69.65	2.69	1146243	0.036	1103.605	72.411	97.075	
+06CP_single_01_bin_01.34	1330	935	1280	25	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	89.38	2.44	1343357	0.273	990.057	70.301	96.241	
+08CP_single_01_bin_01.99	3628	2328	3483	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polaromonas	Polaromonas sp021299555	named_species	False	HQ	94.83	4.55	3680203	0.139	985.815	64.168	96.003	
+11CP_single_01_bin_01.95	1518	1078	1461	17	Pseudomonadota	Gammaproteobacteria	Methylococcales	Methylomonadaceae	UBA10906	UBA10906 sp903953455	named_species	False	MQ	61.0	5.26	1309778	0.085	1158.975	71.014	96.245	
+coasm_bin_01.748	2907	1517	2772	71	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter	Pollutibacter sp903959965	named_species	False	HQ	93.78	2.98	3516280	0.043	826.726	52.184	95.356	
+coasm_bin_01.433	3591	2323	3436	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A	Limnohabitans_A sp002778285	named_species	False	MQ	65.13	6.9	3398975	0.416	1056.495	64.69	95.684	
+coasm_bin_01.160	1491	1048	1441	14	Actinomycetota	Actinomycetes	S36-B12	UBA5976	UBA5976		novel_species(r226 unlisted)	True	MQ	64.2	8.65	1301126	0.031	1145.931	70.288	96.647	
+coasm_bin_01.476	2005	1388	1953	16	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	UBA964		novel_species(r226 unlisted)	True	MQ	79.82	6.59	1984363	0.036	1010.4	69.227	97.406	
+coasm_bin_01.121	5155	2766	4912	35	Pseudomonadota	Alphaproteobacteria	Acetobacterales	Acetobacteraceae	Rhodopila		novel_species(r226 unlisted)	True	HQ	96.44	4.24	5654125	0.051	911.724	53.657	95.286	
+09P2_single_01_bin_01.62	1150	859	1121	16	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	MAG-120802	MAG-120802 sp003569145	named_species	False	MQ	74.09	0.26	1085554	0.671	1059.367	74.696	97.478	
+09GJ_single_01_bin_01.30	1714	937	1578	24	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp030833265	named_species	False	MQ	85.14	0.0	2086542	0.128	821.455	54.667	92.065	
+coasm_bin_01.3464	1875	1275	1802	26	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01		novel_species(r226 unlisted)	True	MQ	80.7	9.86	2447011	0.091	766.241	68.0	96.107	
+coasm_bin_01.3466	3070	2072	2949	23	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C	Rhodoferax_C sp945898105	named_species	False	MQ	58.63	9.06	2792108	0.225	1099.528	67.492	96.059	
+coasm_bin_01.3192	2671	1490	2530	43	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Microtrichaceae	SXMI01	SXMI01 sp903953195	named_species	False	HQ	95.73	4.7	3053692	0.051	874.679	55.784	94.721	
+coasm_bin_01.166	2586	1399	2436	18	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Phenylobacterium	Phenylobacterium deserti_A	named_species	False	MQ	62.06	5.05	2277799	0.034	1135.306	54.099	94.2	
+coasm_bin_01.126	2992	1716	2736	31	Pseudomonadota	Gammaproteobacteria	Methylococcales	Methylomonadaceae	Methylobacter_C	Methylobacter_C sp903908165	named_species	False	HQ	96.83	2.01	3205307	0.089	933.452	57.353	91.444	
+coasm_bin_01.3153	2546	1399	2379	25	Pseudomonadota	Gammaproteobacteria	Methylococcales	Methylomonadaceae	Methyloglobulus		novel_species(r226 unlisted)	True	MQ	61.82	2.46	2465315	0.02	1032.728	54.949	93.441	
+coasm_bin_01.168	2000	1092	1836	24	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp017984835	named_species	False	HQ	95.49	2.95	2085667	0.071	958.926	54.6	91.8	
+coasm_bin_01.127	1705	959	1582	21	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp009926065	named_species	False	MQ	81.47	3.69	1759322	0.202	969.123	56.246	92.786	
+coasm_bin_01.129	992	828	976	12	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	SYAR01		novel_species(r226 unlisted)	True	MQ	65.2	5.49	1091770	0.17	908.616	83.468	98.387	
+05P2_single_01_bin_01.27	1411	900	1354	9	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	F1-20-MAGs119		novel_species(r226 unlisted)	True	MQ	55.52	1.72	1159974	0.236	1216.407	63.785	95.96	
+coasm_bin_01.3158	3231	1959	3099	23	Pseudomonadota	Gammaproteobacteria	Ga0077536	Ga0077536	Ga0077536	Ga0077536 sp945862315	named_species	False	MQ	77.56	4.4	3072872	0.024	1051.459	60.631	95.915	
+coasm_bin_01.3117	1979	1093	1821	21	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium		novel_species(r226 unlisted)	True	MQ	79.58	3.45	2154673	0.171	918.469	55.23	92.016	
+04SB_single_01_bin_01.105	3095	1481	2898	53	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	BJGN01		novel_species(r226 unlisted)	True	HQ	97.47	0.67	3884411	0.208	796.775	47.851	93.635	
+04SB_single_01_bin_01.109	1862	1129	1736	30	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	UBA6821	UBA6821	UBA6821 sp947466005	named_species	False	HQ	100.0	1.35	2269441	0.1	820.466	60.634	93.233	
+10CP_single_01_bin_01.129	2280	1508	2202	17	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	UBA964	UBA964 sp017853555	named_species	False	HQ	94.84	2.22	2552443	0.308	893.262	66.14	96.579	
+10CP_single_01_bin_01.44	1843	1145	1774	29	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp041183945	named_species	False	MQ	88.59	0.8	1921389	0.476	959.202	62.127	96.256	
+05CP_single_01_bin_01.67	2290	1214	2212	58	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	63.35	2.63	2181708	0.141	1049.636	53.013	96.594	
+coasm_bin_01.2852	3505	1637	3212	29	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	UBA6894	UBA6894 sp017853285	named_species	False	HQ	97.42	3.98	4760274	0.033	736.302	46.705	91.641	
+coasm_bin_01.2811	2389	1537	2297	37	Bdellovibrionota_B	UBA2361	UBA2361	OMII01	OMII01		novel_species(r226 unlisted)	True	MQ	86.26	5.73	3504771	0.025	681.642	64.337	96.149	
+coasm_bin_01.1776	2000	1493	1945	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp039795515	named_species	False	MQ	66.2	4.59	1765334	0.113	1132.93	74.65	97.25	
+coasm_bin_01.2540	2841	1389	2628	31	Bacteroidota	Bacteroidia	NS11-12g	UBA955	JABMMZ01	JABMMZ01 sp030158725	named_species	False	MQ	83.57	6.43	3076168	0.05	923.552	48.891	92.503	
+coasm_bin_01.1463	4242	2197	4023	91	Hydrogenedentota	Hydrogenedentia	Hydrogenedentales	JAEUWI01	WGMK01		novel_species(r226 unlisted)	True	MQ	96.77	7.92	5660430	0.035	749.413	51.792	94.837	
+coasm_bin_01.2897	1419	890	1350	22	Bacteroidota	Bacteroidia	Flavobacteriales	Schleiferiaceae	TMED14	TMED14 sp041158165	named_species	False	MQ	59.66	1.72	1429226	0.029	992.845	62.72	95.137	
+coasm_bin_01.2582	2132	1429	1986	28	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	Methylocystis	Methylocystis sp002412985	named_species	False	HQ	91.03	2.98	2316813	0.043	920.23	67.026	93.152	
+coasm_bin_01.2500	3314	2050	3233	15	Pseudomonadota	Alphaproteobacteria	CACIAM-22H2	CACIAM-22H2	CAIOSQ01	CAIOSQ01 sp947500965	named_species	False	MQ	59.98	5.76	2942749	0.091	1126.158	61.859	97.556	
+coasm_bin_01.1190	2940	1915	2855	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax		novel_species(r226 unlisted)	True	MQ	53.43	0.0	2720388	0.063	1080.728	65.136	97.109	
+coasm_bin_01.2501	1526	832	1421	26	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	56.19	3.45	1707755	0.117	893.571	54.522	93.119	
+coasm_bin_01.1424	3088	2102	2985	25	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Malikia	Malikia sp041190985	named_species	False	MQ	57.21	6.9	2765663	0.126	1116.55	68.07	96.665	
+coasm_bin_01.2858	2866	1992	2777	18	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polaromonas		novel_species(r226 unlisted)	True	MQ	96.88	7.75	2907809	0.063	985.622	69.505	96.895	
+coasm_bin_01.1192	3061	1770	2937	46	Myxococcota	UBA796	UBA796	UBA2385	JBEIVK01	JBEIVK01 sp040373935	named_species	False	MQ	88.34	1.89	4239819	0.042	721.965	57.824	95.949	
+04P2_single_01_bin_01.93	2274	1157	2063	26	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp903819815	named_species	False	MQ	94.87	8.06	2581693	0.326	880.817	50.88	90.721	
+08GJ_single_01_bin_01.63	1162	849	1114	12	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Aquiluna	Aquiluna sp040402595	named_species	False	MQ	83.48	0.19	1134128	0.064	1024.576	73.064	95.869	
+coasm_bin_01.2859	2039	1054	1896	33	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	JAIBBG01	JAIBBG01 sp947464885	named_species	False	MQ	62.1	6.35	2193474	0.053	929.576	51.692	92.987	
+coasm_bin_01.1193	1718	1139	1652	40	Bdellovibrionota_B	UBA2361	UBA2361	OMII01	OMII01	OMII01 sp017853915	named_species	False	MQ	60.33	2.52	2406980	0.022	713.757	66.298	96.158	
+coasm_bin_01.1426	2072	1334	1996	32	Planctomycetota	Phycisphaerae	Phycisphaerales	UBA1924	JBEIUO01		novel_species(r226 unlisted)	True	HQ	95.45	0.1	2824187	0.023	733.662	64.382	96.332	
+coasm_bin_01.2545	3663	1984	3494	86	Desulfobacterota_B	Binatia	UBA12015	UBA12015	REEB422	REEB422 sp018970825	named_species	False	HQ	90.84	3.25	4523695	0.044	809.736	54.163	95.386	
+coasm_bin_01.1153	1617	1118	1568	22	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA3006	UBA3006 sp903850275	named_species	False	MQ	83.25	2.75	1512179	0.178	1069.318	69.14	96.97	
+coasm_bin_01.1195	1468	804	1398	25	Bacteroidota	Bacteroidia	NS11-12g	UBA955	RGEC01	RGEC01 sp947463125	named_species	False	MQ	51.71	1.72	1482653	0.022	990.117	54.768	95.232	
+coasm_bin_01.1428	1377	1008	1345	23	Cyanobacteriota	Vampirovibrionia	LMEP-6097	LMEP-6097	LMEP-6097	LMEP-6097 sp018970325	named_species	False	MQ	58.88	4.42	1562176	0.039	881.463	73.203	97.676	
+coasm_bin_01.1429	1733	926	1576	21	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	Luteolibacter		novel_species(r226 unlisted)	True	MQ	75.89	4.71	1629230	0.036	1063.693	53.433	90.941	
+08GJ_single_01_bin_01.67	1691	951	1584	28	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	CAMCTV01	CAMCTV01 sp937974555	named_species	False	MQ	55.77	0.0	1646154	0.052	1027.243	56.239	93.672	
+coasm_bin_01.2548	3319	1994	3180	31	Pseudomonadota	Gammaproteobacteria	Ga0077536	Ga0077536	CAIKBL01		novel_species(r226 unlisted)	True	HQ	96.19	4.22	3699522	0.03	897.143	60.078	95.812	
+coasm_bin_01.2507	1045	778	1019	9	Actinomycetota	Actinomycetes	S36-B12	UBA5976	ATZT02		novel_species(r226 unlisted)	True	MQ	57.62	2.22	891464	0.085	1172.229	74.45	97.512	
+06P2_single_01_bin_01.38	3089	1516	2913	59	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	M3007	M3007 sp041182785	named_species	False	MQ	85.86	2.72	3720824	0.07	830.192	49.077	94.302	
+coasm_bin_01.1156	3737	2017	3526	42	Actinomycetota	Actinomycetes	S36-B12	S36-B12	WLND01	WLND01 sp943328365	named_species	False	MQ	87.1	3.62	3848293	0.05	971.08	53.974	94.354	
+06P2_single_01_bin_01.39	2060	1279	1963	33	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	UBA966	UBA966 sp945870475	named_species	False	MQ	57.89	0.0	2549277	0.152	808.072	62.087	95.291	
+coasm_bin_01.1116	1795	1080	1705	37	Bacteroidota_A	Kapaibacteriia	Kapaibacteriales	UBA961	UBA961	UBA961 sp014191195	named_species	False	MQ	87.8	3.01	2230474	0.088	804.762	60.167	94.986	
+08GJ_single_01_bin_01.69	1703	1055	1630	17	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093		novel_species(r226 unlisted)	True	MQ	53.91	6.65	1470873	0.106	1157.816	61.95	95.713	
+04P2_single_01_bin_01.58	2601	1660	2519	39	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	CAIOHZ01	CAIOHZ01 sp943327025	named_species	False	MQ	70.8	4.13	2438752	0.107	1066.529	63.822	96.847	
+coasm_bin_01.2509	1847	932	1684	26	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	Luteolibacter		novel_species(r226 unlisted)	True	MQ	68.43	5.59	1813434	0.032	1018.51	50.46	91.175	
+coasm_bin_01.1158	2625	1550	2542	43	Planctomycetota	UBA1135	UBA1135	GCA-002686595	SYGM01		novel_species(r226 unlisted)	True	HQ	97.85	3.76	3717757	0.076	706.071	59.048	96.838	
+11P2_single_01_bin_01.58	2224	1405	2002	17	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Moraxellaceae	Acinetobacter	Acinetobacter lwoffii_P	named_species	False	MQ	53.45	4.31	1883729	0.14	1180.637	63.174	90.018	
+06GJ_single_01_bin_01.49	2345	1056	2115	37	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	UBA956		novel_species(r226 unlisted)	True	HQ	98.64	0.34	3079900	0.052	761.388	45.032	90.192	
+coasm_bin_01.1118	3430	2075	3310	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp943325205	named_species	False	MQ	89.23	8.79	3373710	0.097	1016.685	60.496	96.501	
+coasm_bin_01.2278	1958	1073	1854	29	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa	Aquirufa sp947494535	named_species	False	MQ	58.07	0.0	2121882	0.086	922.766	54.801	94.688	
+coasm_bin_01.2238	1343	916	1291	23	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	71.56	2.63	1329878	0.054	1009.867	68.206	96.128	
+coasm_bin_01.2239	2610	1575	2514	44	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01		novel_species(r226 unlisted)	True	MQ	74.08	8.16	3662300	0.037	712.667	60.345	96.322	
+09UA_single_01_bin_01.86	1302	913	1265	15	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	F1-60-MAGs027	F1-60-MAGs027 sp040401775	named_species	False	MQ	60.81	3.09	1081640	0.097	1203.728	70.123	97.158	
+coasm_bin_01.862	3191	1919	2928	33	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Pseudohongiellaceae	CAILUG01	CAILUG01 sp903887045	named_species	False	MQ	81.03	2.59	3440564	0.031	927.464	60.138	91.758	
+coasm_bin_01.550	2189	1264	2094	41	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter	Pollutibacter sp041177565	named_species	False	HQ	97.54	0.25	2587373	0.031	846.032	57.743	95.66	
+coasm_bin_01.592	2270	1218	2089	12	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium		novel_species(r226 unlisted)	True	MQ	74.12	6.03	2255339	0.083	1006.501	53.656	92.026	
+coasm_bin_01.867	1397	1076	1353	12	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp041191465	named_species	False	MQ	76.4	4.34	1294405	0.04	1079.26	77.022	96.85	
+coasm_bin_01.826	5078	2031	4466	45	Planctomycetota	Planctomycetia	Planctomycetales	Planctomycetaceae	Schlesneria		novel_species(r226 unlisted)	True	HQ	98.81	2.25	7984164	0.03	636.009	39.996	87.948	
+coasm_bin_01.552	1851	1227	1752	20	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	FEN-1191		novel_species(r226 unlisted)	True	MQ	59.14	2.83	1702738	0.041	1087.073	66.288	94.652	
+coasm_bin_01.553	1808	957	1675	16	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium		novel_species(r226 unlisted)	True	MQ	55.8	5.17	1813421	0.123	997.011	52.931	92.644	
+coasm_bin_01.595	979	747	959	4	Chloroflexota	Limnocylindria	Limnocylindrales	Limnocylindraceae	Limnocylindrus	Limnocylindrus sp903937225	named_species	False	MQ	68.5	7.8	981531	0.108	997.421	76.302	97.957	
+coasm_bin_01.514	2068	1089	1941	24	Bacteroidota	Bacteroidia	NS11-12g	UKL13-3	UBA6183	UBA6183 sp947459075	named_species	False	MQ	71.8	5.51	2211423	0.086	935.144	52.66	93.859	
+coasm_bin_01.3500	2220	1312	2131	37	Myxococcota	Bradymonadia	REDH01	REDH01	CAIWGR01		novel_species(r226 unlisted)	True	MQ	70.95	5.27	2856545	0.035	777.163	59.099	95.991	
+coasm_bin_01.242	1974	1134	1861	27	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	HQ	95.4	4.02	2287140	0.042	863.087	57.447	94.276	
+coasm_bin_01.599	3090	1662	2806	35	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Gemmatimonas	Gemmatimonas sp031127225	named_species	False	MQ	61.6	5.17	3014424	0.038	1025.071	53.786	90.809	
+coasm_bin_01.3270	2445	1467	2331	36	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01	QWPT01 sp003671075	named_species	False	HQ	96.59	3.05	3727328	0.06	655.966	60.0	95.337	
+coasm_bin_01.519	1806	1007	1693	15	Bacteroidota	Bacteroidia	B-17B0	B-17BO	RFNG01	RFNG01 sp009927275	named_species	False	HQ	94.6	0.0	2236317	0.112	807.578	55.759	93.743	
+coasm_bin_01.3504	2685	1860	2580	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01		novel_species(r226 unlisted)	True	MQ	56.07	2.82	2643642	0.075	1015.644	69.274	96.089	
+coasm_bin_01.205	1029	726	995	23	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	54.61	3.41	880847	0.035	1168.194	70.554	96.696	
+coasm_bin_01.247	6511	2811	6043	75	Acidobacteriota	Terriglobia	Bryobacterales	Bryobacteraceae	Ga0077553		novel_species(r226 unlisted)	True	MQ	83.66	9.7	7529446	0.033	864.738	43.173	92.812	
+coasm_bin_01.206	2963	1696	2841	50	Planctomycetota	UBA1135	UBA2386	UBA2386	SXPK01		novel_species(r226 unlisted)	True	MQ	73.06	5.85	4000708	0.045	740.619	57.239	95.883	
+coasm_bin_01.3507	2288	1586	2152	29	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	Methylocystis		novel_species(r226 unlisted)	True	MQ	81.67	7.85	2163747	0.03	1057.425	69.318	94.056	
+coasm_bin_01.207	1620	1224	1578	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp039804685	named_species	False	MQ	87.42	3.81	1530377	0.044	1058.563	75.556	97.407	
+coasm_bin_01.3275	3254	1573	3052	57	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	BJGN01	BJGN01 sp041159865	named_species	False	HQ	98.66	2.53	4198969	0.067	774.952	48.341	93.792	
+coasm_bin_01.3509	1916	1187	1828	21	Bacillota	Negativicutes	Selenomonadales	Selenomonadaceae	Megamonas	Megamonas funiformis	named_species	False	MQ	72.23	1.75	1782062	0.052	1075.159	61.952	95.407	
+coasm_bin_01.3236	2036	1122	1896	27	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	HQ	98.92	0.54	2370014	0.072	859.067	55.108	93.124	
+06CP_single_01_bin_01.108	3522	2007	3409	23	Pseudomonadota	Alphaproteobacteria	Acetobacterales	Acetobacteraceae	Neoroseomonas	Neoroseomonas sp903844785	named_species	False	HQ	93.02	2.95	3371408	0.184	1044.667	56.985	96.792	
+06CP_single_01_bin_01.109	3146	2198	3075	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp903850735	named_species	False	MQ	83.86	9.72	2768812	0.327	1136.227	69.866	97.743	
+04CP_single_01_bin_01.59	2041	1220	1957	41	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp009920495	named_species	False	HQ	91.11	0.49	2288142	0.525	891.99	59.775	95.884	
+05GJ_single_01_bin_01.3	1121	790	1079	14	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna	Rhodoluna lacicola	named_species	False	MQ	57.89	2.63	958524	0.043	1169.506	70.473	96.253	
+05GJ_single_01_bin_01.32	1773	1084	1685	29	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp030158665	named_species	False	MQ	72.19	1.72	1850987	0.107	957.867	61.139	95.037	
+07GJ_single_01_bin_01.16	2726	1743	2593	28	Deinococcota	Deinococci	Deinococcales	Deinococcaceae	Deinococcus	Deinococcus wulumuqiensis	named_species	False	HQ	94.42	1.34	3090739	0.382	881.99	63.94	95.121	
+07GJ_single_01_bin_01.18	1585	947	1492	20	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	CAIWHF01	CAIWHF01 sp024640225	named_species	False	MQ	89.93	0.25	1832647	0.126	864.869	59.748	94.132	
+11SB_single_01_bin_01.88	1658	1158	1608	24	Bacillota	Bacilli	Exiguobacteriales	Exiguobacteriaceae	Exiguobacterium_A	Exiguobacterium_A indicum	named_species	False	MQ	63.48	1.05	1302184	0.126	1273.246	69.843	96.984	
+08CP_single_01_bin_01.130	1074	766	1049	16	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	MAG-120802	MAG-120802 sp035441345	named_species	False	MQ	54.9	3.45	891951	0.268	1204.102	71.322	97.672	
+05GJ_single_01_bin_01.39	1856	1060	1736	32	Bacteroidota	Bacteroidia	NS11-12g	UBA955	UBA955	UBA955 sp024643755	named_species	False	HQ	95.9	0.55	2327799	0.162	797.32	57.112	93.534	
+11UA_single_01_bin_01.72	5423	3339	5078	49	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Pseudomonadaceae	Pseudomonas_E	Pseudomonas_E parakoreensis	named_species	False	MQ	86.73	5.06	5476414	0.066	990.247	61.571	93.638	
+08UA_single_01_bin_01.39	1978	1048	1878	23	Bacteroidota	Bacteroidia	UBA4408	UBA4408	JBEICQ01	JBEICQ01 sp040383885	named_species	False	MQ	74.2	2.06	2045068	0.026	967.205	52.983	94.944	
+coasm_bin_01.1891	2619	1460	2487	51	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Microtrichaceae	IMCC26207	IMCC26207 sp009701845	named_species	False	MQ	85.04	2.99	2883129	0.022	908.388	55.746	94.96	
+coasm_bin_01.1810	4371	1908	3943	32	Planctomycetota	Planctomycetia	Pirellulales	Pirellulaceae	JAFLCP01		novel_species(r226 unlisted)	True	MQ	80.7	3.16	5655122	0.019	772.928	43.651	90.208	
+coasm_bin_01.2970	2510	1441	2422	13	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	UBA5518	UBA5518	UBA5518 sp903921135	named_species	False	MQ	52.75	3.61	2313636	0.089	1084.872	57.41	96.494	
+coasm_bin_01.1852	3825	1807	3476	48	Planctomycetota	Planctomycetia	Isosphaerales	Isosphaeraceae	QWQI01	QWQI01 sp040374745	named_species	False	MQ	89.15	3.49	5362115	0.05	713.338	47.242	90.876	
+coasm_bin_01.1853	2678	1429	2538	37	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter	Ferruginibacter sp030831945	named_species	False	MQ	73.79	9.56	2704504	0.053	990.2	53.361	94.772	
+coasm_bin_01.1895	3839	2396	3744	24	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYIM01		novel_species(r226 unlisted)	True	HQ	91.87	2.92	3943472	0.051	973.508	62.412	97.525	
+coasm_bin_01.1813	2144	1191	1936	32	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium		novel_species(r226 unlisted)	True	MQ	56.9	1.72	1815285	0.05	1181.082	55.55	90.299	
+coasm_bin_01.1896	1968	1198	1817	35	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	Rariglobus		novel_species(r226 unlisted)	True	MQ	58.77	1.75	2046144	0.037	961.809	60.874	92.327	
+coasm_bin_01.1855	1900	1043	1767	23	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	75.59	2.21	1843960	0.052	1030.391	54.895	93.0	
+coasm_bin_01.1814	1929	973	1803	21	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	M0103		novel_species(r226 unlisted)	True	MQ	54.81	3.84	1965705	0.062	981.327	50.441	93.468	
+coasm_bin_01.1581	2879	1737	2745	44	Pseudomonadota	Alphaproteobacteria	Caulobacterales	TH1-2	Aquidulcibacter		novel_species(r226 unlisted)	True	MQ	61.7	8.62	2735784	0.032	1052.349	60.333	95.346	
+coasm_bin_01.2974	2956	1864	2863	35	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	CAIOHZ01		novel_species(r226 unlisted)	True	MQ	82.32	5.72	3037533	0.043	973.158	63.058	96.854	
+coasm_bin_01.1582	2643	1719	2383	12	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Moraxellaceae	Acinetobacter	Acinetobacter harbinensis	named_species	False	MQ	84.38	7.35	2467720	0.088	1071.029	65.04	90.163	
+coasm_bin_01.2660	2103	1194	2027	67	Bacteroidota	Bacteroidia	Bacteroidales	Bacteroidaceae	Prevotella	Prevotella copri_B	named_species	False	MQ	81.74	3.61	2267481	0.044	927.461	56.776	96.386	
+coasm_bin_01.1857	2526	1736	2437	14	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A		novel_species(r226 unlisted)	True	MQ	57.55	5.17	2305649	0.217	1095.57	68.725	96.477	
+coasm_bin_01.1816	2471	1257	2285	30	Bacteroidota	Bacteroidia	Chitinophagales	CAMDFR01	CAMDFR01	CAMDFR01 sp947464015	named_species	False	MQ	79.81	1.95	2817616	0.055	876.983	50.87	92.473	
+coasm_bin_01.1271	1624	1151	1569	12	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA6187			novel_genus+	True	HQ	94.76	2.56	1954673	0.045	830.83	70.874	96.613	
+coasm_bin_01.1545	2340	1629	2273	11	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A	Limnohabitans_A sp027488255	named_species	False	MQ	62.41	8.62	1947844	0.196	1201.328	69.615	97.137	
+coasm_bin_01.1588	967	694	937	12	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	59.64	1.72	884697	0.144	1093.03	71.768	96.898	
+coasm_bin_01.1547	1846	1310	1762	24	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Methylophilaceae	Methylopumilus_A	Methylopumilus_A sp027485305	named_species	False	MQ	68.1	4.31	1694534	0.06	1089.385	70.964	95.45	
+05CP_single_01_bin_01.115	1375	954	1327	10	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	MWH-TA3	MWH-TA3 sp943325745	named_species	False	MQ	86.61	2.22	1354303	0.132	1015.282	69.382	96.509	
+coasm_bin_01.2668	4370	2232	3945	69	Myxococcota	Myxococcia	Myxococcales	Myxococcaceae	Archangium_A		novel_species(r226 unlisted)	True	MQ	71.68	8.95	5065815	0.04	862.645	51.076	90.275	
+coasm_bin_01.2669	1837	1058	1719	17	Bacteroidota	Bacteroidia	Sphingobacteriales	Sphingobacteriaceae	Daejeonella	Daejeonella sp903859135	named_species	False	HQ	96.93	0.0	2344267	0.049	783.614	57.594	93.576	
+coasm_bin_01.2080	3079	2091	2992	18	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Ramlibacter		novel_species(r226 unlisted)	True	MQ	71.61	5.96	2723289	0.096	1130.618	67.912	97.174	
+coasm_bin_01.2355	2220	1324	2118	21	Actinomycetota	Acidimicrobiia	Acidimicrobiales	UBA8139	F1-20-MAGs160	F1-20-MAGs160 sp009703275	named_species	False	MQ	85.77	5.85	2150120	0.042	1032.501	59.64	95.405	
+coasm_bin_01.2040	1737	963	1605	26	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium keumense	named_species	False	MQ	51.03	9.48	1649372	0.358	1053.128	55.44	92.401	
+coasm_bin_01.1278	1548	992	1491	19	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008	JJ008 sp947456825	named_species	False	MQ	82.7	2.24	1551339	0.085	997.848	64.083	96.318	
+coasm_bin_01.2356	1752	1162	1680	24	Bdellovibrionota_B	UBA2361	UBA2361	OMII01	OMII01		novel_species(r226 unlisted)	True	MQ	84.38	0.0	2753462	0.039	636.29	66.324	95.89	
+coasm_bin_01.2082	2527	1310	2350	35	Bacteroidota	Bacteroidia	B-17B0	B-17BO	Aurantibacillus	Aurantibacillus sp947449125	named_species	False	MQ	88.99	5.42	2739309	0.072	922.495	51.84	92.996	
+coasm_bin_01.2041	3211	1604	2911	50	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp017997335	named_species	False	MQ	67.24	5.17	2995018	0.077	1072.114	49.953	90.657	
+coasm_bin_01.1279	2672	1271	2485	54	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Runella	Runella sp023254175	named_species	False	MQ	52.4	1.7	2644466	0.027	1010.412	47.567	93.001	
+coasm_bin_01.1238	2445	1279	2340	39	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	UBA9464		novel_species(r226 unlisted)	True	MQ	53.02	2.67	2755290	0.069	887.384	52.311	95.706	
+coasm_bin_01.2043	1715	1067	1638	39	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium		novel_species(r226 unlisted)	True	MQ	84.25	2.38	1796123	0.057	954.834	62.216	95.51	
+coasm_bin_01.2318	2128	1076	2000	14	Bacteroidota	Bacteroidia	Palsa-965	Palsa-965	GCA-2737665		novel_species(r226 unlisted)	True	MQ	65.02	2.57	2150969	0.019	989.322	50.564	93.985	
+coasm_bin_01.2045	2332	1228	2160	33	Bacteroidota	Bacteroidia	Flavobacteriales	GCA-002722245	JAHEZL01	JAHEZL01 sp945871895	named_species	False	MQ	79.82	4.31	2458021	0.064	948.731	52.659	92.624	
+coasm_bin_01.2087	2818	1388	2575	33	Bacteroidota	Bacteroidia	B-17B0	B-17BO	UBA4416	UBA4416 sp903893815	named_species	False	MQ	81.73	3.32	3151427	0.102	894.198	49.255	91.377	
+coasm_bin_01.980	1273	925	1235	16	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	MAG-120802		novel_species(r226 unlisted)	True	MQ	75.06	1.1	1221384	0.04	1042.26	72.663	97.015	
+coasm_bin_01.981	3186	2139	3047	24	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C		novel_species(r226 unlisted)	True	MQ	88.31	3.9	3275201	0.121	972.765	67.137	95.637	
+coasm_bin_01.2089	1575	1009	1494	10	Actinomycetota	Actinomycetes	UBA12327	UBA12327	AcAMD-2	AcAMD-2 sp943332445	named_species	False	MQ	81.25	1.75	1457133	0.033	1080.89	64.063	94.857	
+coasm_bin_01.2048	2292	1413	2194	38	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01		novel_species(r226 unlisted)	True	MQ	86.95	3.98	3443612	0.024	665.58	61.649	95.724	
+coasm_bin_01.905	1556	1156	1506	20	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Methylophilaceae	RFPI01	RFPI01 sp009926205	named_species	False	HQ	97.05	2.33	1536761	0.056	1012.519	74.293	96.787	
+coasm_bin_01.672	2158	1402	2011	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	JADYYQ01		novel_species(r226 unlisted)	True	HQ	90.7	1.21	2852955	0.054	756.409	64.968	93.188	
+coasm_bin_01.632	3856	2297	3714	25	Pseudomonadota	Gammaproteobacteria	Ga0077536	Ga0077536	Ga0077536	Ga0077536 sp023257255	named_species	False	MQ	92.1	6.88	4123008	0.066	935.24	59.57	96.317	
+coasm_bin_01.989	1803	1044	1714	32	Bacteroidota	Bacteroidia	UBA7662	UBA7662	F1-60-MAGs140	F1-60-MAGs140 sp005799065	named_species	False	HQ	93.41	3.98	2131771	0.04	845.776	57.903	95.064	
+coasm_bin_01.360	2486	1264	2293	26	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	Saprospira	Saprospira sp947441325	named_species	False	MQ	66.62	8.15	2663226	0.04	933.454	50.845	92.237	
+coasm_bin_01.635	4358	2240	4002	43	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Hyphomonadaceae	UBA7672	UBA7672 sp947478925	named_species	False	MQ	86.27	9.47	4642571	0.043	938.704	51.4	91.831	
+07SB_single_01_bin_01.32	3056	2112	2936	23	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	RFTU01		novel_species(r226 unlisted)	True	MQ	73.4	7.86	2726192	0.138	1120.978	69.11	96.073	
+coasm_bin_01.321	2896	1541	2738	22	Myxococcota	Polyangia	Polyangiales	Sandaracinaceae			novel_genus+	True	MQ	53.81	2.63	3419461	0.037	846.917	53.211	94.544	
+coasm_bin_01.637	1407	980	1346	15	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	UBA2645	UBA2645 sp947442475	named_species	False	HQ	97.38	3.24	1753076	0.054	802.589	69.652	95.665	
+05SB_single_01_bin_01.12	2193	1205	2026	38	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	94.86	5.86	2416660	0.225	907.451	54.948	92.385	
+05SB_single_01_bin_01.58	815	632	800	9	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Nanopelagicus	Nanopelagicus sp003569185	named_species	False	MQ	60.34	3.45	656599	0.765	1241.245	77.546	98.16	
+07SB_single_01_bin_01.39	3179	1644	3021	35	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	SXXZ01	SXXZ01 sp945861075	named_species	False	HQ	93.28	4.05	4082598	0.439	778.671	51.714	95.03	
+coasm_bin_01.3395	1762	1029	1677	18	Actinomycetota	Acidimicrobiia	Acidimicrobiales	UBA8139	F1-20-MAGs160	F1-20-MAGs160 sp009700115	named_species	False	MQ	71.42	2.56	1754930	0.026	1004.029	58.4	95.176	
+10SB_single_01_bin_01.36	2021	1123	1871	26	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	96.76	5.96	2451769	0.339	824.303	55.567	92.578	
+04GJ_single_01_bin_01.28	2522	1784	2438	22	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C		novel_species(r226 unlisted)	True	MQ	62.93	5.17	2286356	0.198	1103.065	70.738	96.669	
+coasm_bin_01.3315	2092	1202	2001	36	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	72.83	4.94	2095251	0.03	998.448	57.457	95.65	
+05UA_single_01_bin_01.82	898	749	881	4	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Methylophilaceae	Methylopumilus	Methylopumilus universalis	named_species	False	MQ	69.55	2.41	781026	0.398	1149.77	83.408	98.107	
+05UA_single_01_bin_01.41	1871	1122	1800	23	Pseudomonadota	Alphaproteobacteria	Caulobacterales	TH1-2	Aquidulcibacter		novel_species(r226 unlisted)	True	MQ	50.16	8.62	1672027	0.042	1119.001	59.968	96.205	
+coasm_bin_01.3002	1507	1135	1466	11	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Rhodocyclaceae	Fluviibacter		novel_species(r226 unlisted)	True	MQ	71.03	4.69	1322122	0.038	1139.834	75.315	97.279	
+coasm_bin_01.3318	3716	1772	3479	68	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46	ER46 sp903948415	named_species	False	MQ	72.71	4.29	4134561	0.096	898.765	47.686	93.622	
+coasm_bin_01.3086	2577	1821	2520	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp041158965	named_species	False	MQ	86.92	3.77	2333347	0.041	1104.422	70.664	97.788	
+coasm_bin_01.3004	2231	1243	2126	38	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter	Pollutibacter sp009922495	named_species	False	HQ	98.52	2.01	2628830	0.052	848.667	55.715	95.294	
+05UA_single_01_bin_01.85	2138	1277	1914	27	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Synechococcus_D	Synechococcus_D lacustris	named_species	False	HQ	98.28	0.95	1995296	0.168	1071.52	59.729	89.523	
+coasm_bin_01.3087	2207	1204	2055	30	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp947447525	named_species	False	HQ	99.82	3.86	2625815	0.049	840.501	54.554	93.113	
+coasm_bin_01.3046	2983	1551	2741	38	Planctomycetota	Planctomycetia	Pirellulales	UBA1268	QWPN01	QWPN01 sp964201845	named_species	False	MQ	83.27	7.07	3696836	0.04	806.906	51.995	91.887	
+10UA_single_01_bin_01.23	2515	1790	2441	14	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp009923345	named_species	False	HQ	93.53	1.41	2489209	1.002	1010.361	71.173	97.058	
+11P2_single_01_bin_01.8	2479	1590	2346	17	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Pseudohongiellaceae	UBA5078	UBA5078 sp945877175	named_species	False	MQ	88.91	2.1	2613571	0.058	948.511	64.139	94.635	
+09CP_single_01_bin_01.31	2496	1206	2352	34	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	UBA6176		novel_species(r226 unlisted)	True	MQ	51.72	1.72	2860832	0.114	872.473	48.317	94.231	
+08SB_single_01_bin_01.125	1884	1138	1674	19	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	CAIXOZ01		novel_species(r226 unlisted)	True	MQ	82.61	0.82	1971160	0.15	955.782	60.403	88.854	
+04UA_single_01_bin_01.103	1886	1048	1787	14	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingorhabdus_B	Sphingorhabdus_B sp002255985	named_species	False	MQ	52.92	3.3	1808280	0.215	1042.98	55.567	94.751	
+coasm_bin_01.1974	1016	737	990	17	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	59.48	5.17	986633	0.356	1029.765	72.539	97.441	
+coasm_bin_01.1933	1048	809	1031	10	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Nanopelagicus	Nanopelagicus sp035441405	named_species	False	MQ	64.93	3.33	952846	0.277	1099.863	77.195	98.378	
+coasm_bin_01.1976	2583	1236	2381	30	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	SYLG01	SYLG01 sp945868575	named_species	False	MQ	82.16	1.16	3625820	0.024	712.391	47.851	92.18	
+coasm_bin_01.1620	542	446	535	11	Pseudomonadota	Alphaproteobacteria	Rickettsiales	CAIPFW01			novel_genus+	True	MQ	56.23	1.86	964494	0.162	561.953	82.288	98.708	low_annot_density
+coasm_bin_01.2741	2622	1317	2403	32	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	JAQVCM01		novel_species(r226 unlisted)	True	HQ	94.17	2.96	2998120	0.049	874.548	50.229	91.648	
+coasm_bin_01.1664	2661	1774	2581	12	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polaromonas		novel_species(r226 unlisted)	True	MQ	64.1	3.25	2375893	0.039	1120.0	66.667	96.994	
+coasm_bin_01.2701	1690	1026	1598	26	Bacteroidota	Bacteroidia	Flavobacteriales	Schleiferiaceae	CAMDTE01		novel_species(r226 unlisted)	True	MQ	86.41	4.3	1897890	0.044	890.463	60.71	94.556	
+04SB_single_01_bin_01.85	1798	1214	1725	16	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA3006		novel_species(r226 unlisted)	True	MQ	80.45	4.02	1685501	0.166	1066.745	67.519	95.94	
+coasm_bin_01.1391	2281	1384	2189	28	Planctomycetota	Phycisphaerae	Phycisphaerales	UBA1924	UBA2402		novel_species(r226 unlisted)	True	MQ	89.2	5.09	3087250	0.03	738.845	60.675	95.967	
+coasm_bin_01.1350	2083	1439	2023	42	Bacillota	Bacilli	Lactobacillales	Aerococcaceae	Trichococcus	Trichococcus flocculiformis	named_species	False	MQ	92.39	5.28	2028631	0.025	1026.801	69.083	97.12	
+coasm_bin_01.1311	2670	1714	2526	26	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	ZC4RG30	ZC4RG30 sp026398735	named_species	False	HQ	95.91	3.23	2840017	0.043	940.135	64.195	94.607	
+coasm_bin_01.1393	1612	1244	1568	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp947459465	named_species	False	MQ	74.6	3.83	1449105	0.184	1112.411	77.171	97.27	
+coasm_bin_01.2786	3642	2386	3465	25	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Rhodocyclaceae	Zoogloea	Zoogloea sp021286885	named_species	False	MQ	77.07	6.9	3584168	0.056	1016.135	65.513	95.14	
+coasm_bin_01.1353	2304	1616	2236	14	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A		novel_species(r226 unlisted)	True	MQ	84.85	2.04	2277783	0.089	1011.51	70.139	97.049	
+coasm_bin_01.2746	3445	1625	3147	34	Planctomycetota	Planctomycetia	Pirellulales	Pirellulaceae	Pirellula_B	Pirellula_B sp021299695	named_species	False	HQ	96.99	1.65	5286800	0.034	651.623	47.17	91.35	
+coasm_bin_01.1080	1194	872	1162	19	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila	Planktophila sp041191845	named_species	False	MQ	60.78	1.72	1066041	0.06	1120.032	73.032	97.32	
+coasm_bin_01.1669	1204	881	1156	8	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Aquiluna		novel_species(r226 unlisted)	True	MQ	88.49	3.12	1165427	0.025	1033.098	73.173	96.013	
+coasm_bin_01.80	1498	1074	1458	24	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila	Planktophila sp009705025	named_species	False	MQ	73.32	5.87	1448624	0.111	1034.085	71.696	97.33	
+coasm_bin_01.2432	2794	1383	2626	32	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46		novel_species(r226 unlisted)	True	MQ	56.14	2.63	3039717	0.053	919.165	49.499	93.987	
+11CP_single_01_bin_01.123	3161	2018	3084	41	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	CAIOHZ01		novel_species(r226 unlisted)	True	HQ	92.91	4.98	3271840	0.108	966.123	63.841	97.564	
+coasm_bin_01.1396	4536	1952	4108	51	Planctomycetota	Planctomycetia	Planctomycetales	Planctomycetaceae	SXXK01	SXXK01 sp040382995	named_species	False	HQ	96.63	2.25	7099860	0.034	638.886	43.034	90.564	
+coasm_bin_01.1355	1662	1126	1606	21	Bdellovibrionota	UBA1018	UBA1018	CAIMNF01	CAIMNF01		novel_species(r226 unlisted)	True	MQ	69.11	0.28	1875298	0.018	886.259	67.75	96.631	
+coasm_bin_01.1041	983	784	963	13	Pseudomonadota	Alphaproteobacteria	Rickettsiales	Deianiraeaceae	CAJQOT01		novel_species(r226 unlisted)	True	MQ	76.35	6.78	1044665	0.058	940.972	79.756	97.965	
+coasm_bin_01.2749	1722	1055	1639	18	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	HQ	96.93	2.46	1910782	0.03	901.202	61.266	95.18	
+coasm_bin_01.1083	2101	1398	2033	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Zwartia	Zwartia sp903903735	named_species	False	MQ	62.71	0.84	1843236	0.028	1139.843	66.54	96.763	
+coasm_bin_01.2435	2581	1650	2480	19	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	UBA964	UBA964 sp018970145	named_species	False	MQ	82.71	1.99	2777901	0.046	929.119	63.929	96.087	
+coasm_bin_01.1043	1373	950	1323	26	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	66.43	4.39	1233023	0.033	1113.523	69.192	96.358	
+coasm_bin_01.1002	1062	865	1039	11	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	CAILUF01	CAILUF01 sp945901265	named_species	False	HQ	92.08	0.0	1393186	0.077	762.282	81.45	97.834	
+coasm_bin_01.84	1001	780	968	11	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	SYAR01		novel_species(r226 unlisted)	True	MQ	54.72	6.04	1250234	0.167	800.65	77.922	96.703	
+coasm_bin_01.43	1401	1046	1363	12	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp009924985	named_species	False	MQ	55.34	7.86	1230047	0.187	1138.981	74.661	97.288	
+coasm_bin_01.2162	5511	2938	5323	48	Pseudomonadota	Alphaproteobacteria	Acetobacterales	Acetobacteraceae	Falsiroseomonas		novel_species(r226 unlisted)	True	HQ	93.0	2.54	5557673	0.064	991.602	53.312	96.589	
+coasm_bin_01.1085	3340	1855	3217	62	Myxococcota	UBA796	UBA796	SXON01	CAMAXZ01		novel_species(r226 unlisted)	True	MQ	75.05	2.56	4490422	0.042	743.805	55.539	96.317	
+coasm_bin_01.2122	4239	2103	4015	54	Myxococcota	UBA796	UBA796	SXON01	JBEIQZ01	JBEIQZ01 sp040376255	named_species	False	MQ	73.84	1.75	6156754	0.043	688.512	49.611	94.716	
+coasm_bin_01.1319	1623	1141	1585	20	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	AAA044-D11		novel_species(r226 unlisted)	True	MQ	74.45	8.62	1537232	0.065	1055.794	70.302	97.659	
+coasm_bin_01.2438	4697	1957	4418	59	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	SXTU01	SXTU01	SXTU01 sp903863315	named_species	False	MQ	84.63	8.58	5751845	0.07	816.608	41.665	94.06	
+coasm_bin_01.1005	3159	1965	3041	25	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Zwartia	Zwartia panacis	named_species	False	MQ	86.71	4.76	3082364	0.042	1024.863	62.203	96.265	
+11CP_single_01_bin_01.129	2413	1478	2130	11	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Moraxellaceae	Acinetobacter	Acinetobacter johnsonii	named_species	False	MQ	63.04	4.62	2037689	0.612	1184.185	61.252	88.272	
+coasm_bin_01.1087	3499	1925	3300	37	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	UBA2999	12-FULL-67-14b		novel_species(r226 unlisted)	True	MQ	97.44	7.51	4192436	0.036	834.598	55.016	94.313	
+coasm_bin_01.46	2522	1362	2412	57	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	89.96	5.53	2749222	0.106	917.35	54.005	95.638	
+coasm_bin_01.1006	2477	1400	2364	46	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Microtrichaceae	CAJANQ01		novel_species(r226 unlisted)	True	MQ	84.76	1.0	2649639	0.02	934.844	56.52	95.438	
+coasm_bin_01.2166	2436	1690	2356	15	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	TNE-4	TNE-4 sp027488155	named_species	False	MQ	76.5	2.75	2229804	0.026	1092.473	69.376	96.716	
+coasm_bin_01.1007	2071	1505	2015	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA954	UBA954 sp002293155	named_species	False	HQ	94.8	2.23	2057708	0.046	1006.46	72.67	97.296	
+coasm_bin_01.2126	1916	1018	1822	43	Bacteroidota	Bacteroidia	Cytophagales	Flexibacteraceae	JAIYDB01		novel_species(r226 unlisted)	True	MQ	66.08	3.8	2057583	0.03	931.19	53.132	95.094	
+coasm_bin_01.750	1920	1153	1823	27	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	MQ	75.31	2.79	1931268	0.038	994.165	60.052	94.948	
+coasm_bin_01.793	1140	933	1123	9	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	JAJTDS01	JAJTDS01 sp964202895	named_species	False	MQ	88.28	1.65	1295433	0.08	880.015	81.842	98.509	
+coasm_bin_01.752	1388	1084	1347	10	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp023254115	named_species	False	MQ	74.91	2.74	1296402	0.065	1070.656	78.098	97.046	
+11CP_single_01_bin_01.62	2269	1204	2113	30	Bacteroidota	Bacteroidia	B-17B0	B-17BO	Aurantibacillus	Aurantibacillus sp943325195	named_species	False	HQ	92.11	1.75	2615806	0.132	867.419	53.063	93.125	
+coasm_bin_01.481	2465	1378	2354	56	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	76.23	4.95	2399149	0.033	1027.448	55.903	95.497	
+coasm_bin_01.482	2968	1582	2830	47	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	SXXZ01		novel_species(r226 unlisted)	True	MQ	86.76	3.07	3888481	0.114	763.28	53.302	95.35	
+11CP_single_01_bin_01.23	1893	997	1793	22	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953		novel_species(r226 unlisted)	True	MQ	55.9	3.04	2048508	0.545	924.087	52.668	94.717	
+08CP_single_01_bin_01.27	2623	1491	2378	26	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Gemmatimonas	Gemmatimonas sp002331565	named_species	False	MQ	84.07	2.2	3073727	0.095	853.361	56.843	90.66	
+coasm_bin_01.442	1733	957	1625	34	Bacteroidota	Bacteroidia	NS11-12g	UBA955	UBA955		novel_species(r226 unlisted)	True	MQ	78.87	3.1	2130164	0.043	813.552	55.222	93.768	
+coasm_bin_01.401	2058	1111	1926	19	Bacteroidota	Bacteroidia	B-17B0	B-17BO	Aurantibacillus	Aurantibacillus sp945887955	named_species	False	HQ	96.19	0.95	2525226	0.224	814.977	53.984	93.586	
+coasm_bin_01.717	4222	1900	3926	60	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46	ER46 sp947461205	named_species	False	MQ	50.49	2.11	4735745	0.053	891.518	45.002	92.989	
+06CP_single_01_bin_01.89	1595	1060	1534	21	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01	SYAC01 sp903867275	named_species	False	MQ	72.25	0.0	1882819	0.185	847.134	66.458	96.176	
+11CP_single_01_bin_01.25	2907	1802	2745	29	Bacillota	Bacilli	Exiguobacteriales	Exiguobacteriaceae	Exiguobacterium_A	Exiguobacterium_A sibiricum_A	named_species	False	MQ	73.68	1.75	3003194	0.072	967.969	61.988	94.427	
+08CP_single_01_bin_01.29	1938	1078	1811	29	Bacteroidota	Bacteroidia	NS11-12g	UKL13-3	JAJTFA01	JAJTFA01 sp021299635	named_species	False	HQ	96.67	0.4	2326260	0.093	833.097	55.624	93.447	
+coasm_bin_01.404	2097	1085	1992	42	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa		novel_species(r226 unlisted)	True	MQ	62.27	1.72	1998037	0.043	1049.53	51.741	94.993	
+11CP_single_01_bin_01.27	2442	1675	2358	25	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C	Rhodoferax_C sp945861345	named_species	False	MQ	50.94	1.72	2270049	0.305	1075.748	68.591	96.56	
+09P2_single_01_bin_01.71	1812	1149	1733	32	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008	JJ008 sp014190475	named_species	False	MQ	86.56	4.82	1793435	0.19	1010.352	63.411	95.64	
+coasm_bin_01.3472	3058	1777	2915	50	Myxococcota	UBA796	UBA796	SXON01	CAMAXZ01		novel_species(r226 unlisted)	True	MQ	66.27	3.21	4052383	0.036	754.618	58.11	95.324	
+11CP_single_01_bin_01.28	2875	1797	2750	34	Bacillota	Bacilli	Exiguobacteriales	Exiguobacteriaceae	Exiguobacterium_A	Exiguobacterium_A undae	named_species	False	MQ	61.4	3.51	2760798	0.053	1041.366	62.504	95.652	
+coasm_bin_01.406	2944	1490	2793	69	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	75.25	8.77	3247973	0.036	906.411	50.611	94.871	
+coasm_bin_01.3432	2928	1998	2814	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01		novel_species(r226 unlisted)	True	MQ	78.57	5.91	2970258	0.1	985.773	68.238	96.107	
+coasm_bin_01.3433	2277	1664	2203	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C	Rhodoferax_C sp947475495	named_species	False	MQ	69.18	9.75	1931729	0.154	1178.737	73.079	96.75	
+coasm_bin_01.174	1162	812	1121	24	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna	Rhodoluna sp041190885	named_species	False	MQ	61.67	6.63	982730	0.038	1182.42	69.88	96.472	
+09P2_single_01_bin_01.74	3943	1720	3582	42	Planctomycetota	Planctomycetia	Planctomycetales	Planctomycetaceae	SXXK01	SXXK01 sp005791255	named_species	False	HQ	97.75	0.0	5953229	0.244	662.33	43.622	90.845	
+coasm_bin_01.3121	2303	1408	2199	19	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	Casp-actino8	Casp-actino8 sp945862545	named_species	False	MQ	78.82	4.27	2130950	0.033	1080.739	61.138	95.484	
+coasm_bin_01.3163	2167	1138	1983	21	Bacteroidota	Bacteroidia	B-17B0	B-17BO	UBA4416		novel_species(r226 unlisted)	True	HQ	97.83	2.02	2665235	0.145	813.062	52.515	91.509	
+10P2_single_01_bin_01.11	2687	1625	2541	30	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01	QWPT01 sp041183345	named_species	False	MQ	84.1	7.72	3565947	0.14	753.517	60.476	94.566	
+coasm_bin_01.3479	1664	929	1555	18	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	M0103		novel_species(r226 unlisted)	True	MQ	61.62	3.58	1757410	0.035	946.848	55.829	93.45	
+coasm_bin_01.3168	1444	1037	1381	12	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	UBA2645		novel_species(r226 unlisted)	True	MQ	80.64	2.3	1554405	0.042	928.973	71.814	95.637	
+coasm_bin_01.3129	2375	1553	2292	46	Bdellovibrionota_B	Oligoflexia	Oligoflexales	CAIYRB01			novel_genus+	True	MQ	86.9	0.42	3536456	0.018	671.576	65.389	96.505	
+08CP_single_01_bin_01.6	2368	1578	2285	21	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	UBA964	UBA964 sp023253235	named_species	False	MQ	71.24	3.0	2346005	0.149	1009.376	66.639	96.495	
+04P2_single_01_bin_01.3	3063	1308	2849	41	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	V1-33	CAJBME01	CAJBME01 sp903954065	named_species	False	MQ	76.94	3.88	3687718	0.058	830.595	42.703	93.013	
+10GJ_single_01_bin_01.3	4495	1968	3961	39	Cyanobacteriota	Cyanobacteriia	Pseudanabaenales	Pseudanabaenaceae	Pseudanabaena		novel_species(r226 unlisted)	True	HQ	96.11	1.81	4854775	0.137	925.893	43.782	88.12	
+10GJ_single_01_bin_01.6	407	349	404	3	Pseudomonadota	Alphaproteobacteria	Rickettsiales	Rickettsiaceae	CAJBEU01	CAJBEU01 sp947456795	named_species	False	MQ	53.78	2.37	428479	0.069	949.872	85.749	99.263	annotated<500
+07CP_single_01_bin_01.14	1812	1221	1749	20	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA3006		novel_species(r226 unlisted)	True	MQ	63.79	6.03	1549588	0.363	1169.343	67.384	96.523	
+coasm_bin_01.1741	1940	1094	1841	39	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa		novel_species(r226 unlisted)	True	MQ	71.72	1.72	2013207	0.044	963.637	56.392	94.897	
+coasm_bin_01.1700	3154	1703	2894	32	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Hyphomonadaceae	UBA7672		novel_species(r226 unlisted)	True	MQ	72.6	4.27	3150332	0.095	1001.164	53.995	91.756	
+05CP_single_01_bin_01.76	1998	1187	1899	14	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sandarakinorhabdus	Sandarakinorhabdus limnophila_A	named_species	False	MQ	58.26	2.17	1548939	0.17	1289.915	59.409	95.045	
+10CP_single_01_bin_01.95	2072	1253	1965	26	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	UBA966		novel_species(r226 unlisted)	True	MQ	89.1	4.38	2821257	0.217	734.424	60.473	94.836	
+10CP_single_01_bin_01.14	2612	1810	2543	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp041174965	named_species	False	MQ	52.08	9.87	2048592	0.376	1275.022	69.296	97.358	
+coasm_bin_01.2821	2167	1254	2043	22	Myxococcota	Polyangia	Polyangiales	Polyangiaceae	CAIQDA01	CAIQDA01 sp903858055	named_species	False	MQ	51.96	1.0	2539275	0.035	853.393	57.868	94.278	
+10CP_single_01_bin_01.97	2962	1716	2835	36	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA668		novel_species(r226 unlisted)	True	MQ	86.48	2.75	2905135	0.087	1019.574	57.934	95.712	
+coasm_bin_01.1470	1897	1010	1769	27	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	CAIZGX01		novel_species(r226 unlisted)	True	MQ	77.37	3.94	2171606	0.113	873.547	53.242	93.253	
+coasm_bin_01.1471	2384	1230	2232	39	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	DATCJY01		novel_species(r226 unlisted)	True	MQ	97.85	9.84	3058373	0.036	779.499	51.594	93.624	
+coasm_bin_01.2823	1689	906	1572	20	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	CANHVK01		novel_species(r226 unlisted)	True	MQ	57.76	8.62	1804390	0.088	936.05	53.641	93.073	
+coasm_bin_01.1787	1394	1054	1348	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Rhodocyclaceae	Fluviibacter		novel_species(r226 unlisted)	True	MQ	61.13	1.72	1200297	0.041	1161.379	75.61	96.7	
+04CP_single_01_bin_01.126	2128	1166	1997	34	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	CAIZGX01	CAIZGX01 sp903932685	named_species	False	HQ	96.73	2.91	2470177	0.235	861.477	54.793	93.844	
+coasm_bin_01.1788	2059	1138	1915	31	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	84.19	2.09	2072605	0.031	993.436	55.27	93.006	
+coasm_bin_01.1706	2178	1075	2056	30	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	Chthoniobacteraceae	Chth-196		novel_species(r226 unlisted)	True	MQ	64.24	7.37	2641109	0.046	824.654	49.357	94.399	
+coasm_bin_01.1789	777	606	755	10	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	UBA2645	UBA2645 sp945875925	named_species	False	MQ	52.86	2.84	804178	0.058	966.204	77.992	97.169	
+08GJ_single_01_bin_01.71	4079	1853	3598	39	Cyanobacteriota	Cyanobacteriia	Cyanobacteriales	Nostocaceae	Dolichospermum	Dolichospermum planctonicum	named_species	False	HQ	98.44	0.71	4450310	0.249	916.565	45.428	88.208	
+coasm_bin_01.1707	2356	1309	2214	81	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	JACTMZ01	JACTMZ01		novel_species(r226 unlisted)	True	MQ	67.49	5.41	2604883	0.054	904.455	55.56	93.973	
+04P2_single_01_bin_01.61	1982	1092	1765	25	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium_A	Cyanobium_A sp013205255	named_species	False	MQ	57.11	2.75	1489049	0.131	1331.051	55.096	89.051	
+06P2_single_01_bin_01.84	1566	960	1496	26	Bacteroidota	Bacteroidia	UBA7662	UBA7662	SYHX01	SYHX01 sp009926245	named_species	False	MQ	83.7	1.77	1614832	0.19	969.76	61.303	95.53	
+coasm_bin_01.1709	4994	3226	4751	56	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Pseudomonadaceae	Pseudomonas_E		novel_species(r226 unlisted)	True	MQ	75.85	5.71	4624550	0.041	1079.889	64.598	95.134	
+06GJ_single_01_bin_01.52	2160	1540	2024	17	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Moraxellaceae	Moraxella_A	Moraxella_A sp002478835	named_species	False	HQ	92.82	3.74	2169350	0.042	995.69	71.296	93.704	
+coasm_bin_01.2555	1329	804	1274	21	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	MQ	59.09	1.99	1328735	0.026	1000.199	60.497	95.862	
+coasm_bin_01.2514	2860	1225	2597	50	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	UBA956	UBA956 sp947460915	named_species	False	MQ	84.9	5.1	3283335	0.028	871.066	42.832	90.804	
+coasm_bin_01.2281	3454	1274	3161	31	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Verrucomicrobiaceae	Prosthecobacter	Prosthecobacter debontii_B	named_species	False	HQ	96.43	0.53	4686151	0.057	737.065	36.885	91.517	
+coasm_bin_01.1163	2644	1759	2543	25	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	UBA964		novel_species(r226 unlisted)	True	MQ	83.03	3.29	2597159	0.159	1018.035	66.528	96.18	
+08GJ_single_01_bin_01.35	1608	967	1555	34	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp018971025	named_species	False	MQ	53.28	5.17	1358455	0.236	1183.698	60.137	96.704	
+coasm_bin_01.1123	1650	830	1539	28	Bacteroidota	Bacteroidia	UBA7662	JAIXUI01	JAIXUI01		novel_species(r226 unlisted)	True	MQ	50.0	1.72	1651031	0.024	999.376	50.303	93.273	
+coasm_bin_01.2283	1646	1005	1571	23	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008	JJ008 sp003489485	named_species	False	HQ	91.06	2.27	1849074	0.09	890.175	61.057	95.443	
+coasm_bin_01.2201	2841	1791	2775	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	SG8-39	CAIPUP01	CAIPUP01 sp903868285	named_species	False	MQ	89.88	3.29	2899976	0.107	979.663	63.041	97.677	
+08GJ_single_01_bin_01.77	1295	883	1247	14	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA3006		novel_species(r226 unlisted)	True	MQ	64.1	1.88	1154567	0.494	1121.633	68.185	96.293	
+11P2_single_01_bin_01.24	4722	2756	4477	38	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Variovorax		novel_species(r226 unlisted)	True	HQ	98.83	1.74	5228856	0.07	903.066	58.365	94.812	
+coasm_bin_01.1439	2908	1706	2796	31	Pseudomonadota	Alphaproteobacteria	Caulobacterales	TH1-2	Aquidulcibacter	Aquidulcibacter sp041160865	named_species	False	MQ	63.04	1.72	3108292	0.049	935.562	58.666	96.149	
+coasm_bin_01.2284	2639	1839	2549	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01		novel_species(r226 unlisted)	True	HQ	93.43	1.67	2714654	0.046	972.131	69.685	96.59	
+08GJ_single_01_bin_01.78	2442	1752	2354	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans		novel_species(r226 unlisted)	True	MQ	84.56	6.83	2304180	0.819	1059.813	71.744	96.396	
+04P2_single_01_bin_01.26	2885	1618	2769	44	Chloroflexota	Chloroflexia	Chloroflexales	Roseiflexaceae	UBA965		novel_species(r226 unlisted)	True	MQ	89.78	1.42	3245136	0.057	889.023	56.083	95.979	
+coasm_bin_01.2285	2010	1100	1906	33	Bacteroidota	Bacteroidia	NS11-12g	UBA955	RGEC01		novel_species(r226 unlisted)	True	MQ	83.69	3.46	2302257	0.053	873.056	54.726	94.826	
+coasm_bin_01.2244	3718	1801	3305	39	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium		novel_species(r226 unlisted)	True	MQ	91.58	7.81	3905500	0.058	951.991	48.44	88.892	
+coasm_bin_01.1168	2654	1892	2562	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01	SYFN01 sp041182625	named_species	False	HQ	97.53	4.61	2818480	0.041	941.642	71.289	96.534	
+09UA_single_01_bin_01.92	2053	1101	1846	33	Cyanobacteriota	Cyanobacteriia	Cyanobacteriales	Microcystaceae	Microcystis	Microcystis aeruginosa	named_species	False	MQ	51.64	1.1	1741976	0.344	1178.547	53.629	89.917	
+coasm_bin_01.2289	4014	2387	3894	24	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Zwartia	Zwartia parapertussis_B	named_species	False	MQ	80.06	7.53	3750066	0.039	1070.381	59.467	97.01	
+coasm_bin_01.2249	662	510	648	10	Pseudomonadota	Alphaproteobacteria	Rickettsiales	Deianiraeaceae	CAMCQG01	CAMCQG01 sp945876965	named_species	False	MQ	57.65	2.92	714179	0.094	926.938	77.039	97.885	
+04SB_single_01_bin_01.5	1504	1005	1431	29	Verrucomicrobiota	Verrucomicrobiia	Methylacidiphilales	UBA3015	UBA3015	UBA3015 sp945866245	named_species	False	MQ	89.5	4.05	1703910	0.129	882.676	66.822	95.146	
+09UA_single_01_bin_01.57	2826	1543	2599	79	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	IMCC26134_A		novel_species(r226 unlisted)	True	MQ	63.16	1.75	3701451	0.052	763.484	54.6	91.967	
+coasm_bin_01.834	2325	1261	2198	25	Bacteroidota	Bacteroidia	Cytophagales	Cyclobacteriaceae	ELB16-189		novel_species(r226 unlisted)	True	MQ	86.15	2.99	2498231	0.025	930.659	54.237	94.538	
+coasm_bin_01.879	1083	877	1063	8	Pseudomonadota	Alphaproteobacteria	Pelagibacterales	Pelagibacteraceae	Fonsibacter	Fonsibacter ubiquis	named_species	False	MQ	78.92	0.33	954117	1.056	1135.081	80.979	98.153	
+coasm_bin_01.290	1649	1109	1587	23	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	F1-60-MAGs027	F1-60-MAGs027 sp005793785	named_species	False	HQ	90.6	2.56	1732099	0.04	952.024	67.253	96.24	
+coasm_bin_01.565	1420	816	1338	16	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	MQ	56.2	5.76	1492282	0.052	951.563	57.465	94.225	
+coasm_bin_01.567	2489	1284	2284	41	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp903939755	named_species	False	MQ	86.64	7.95	2702821	0.053	920.89	51.587	91.764	
+coasm_bin_01.211	3749	1677	3448	35	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	JBEGQX01		novel_species(r226 unlisted)	True	MQ	96.8	9.5	4663210	0.022	803.953	44.732	91.971	
+coasm_bin_01.568	1676	1042	1596	8	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093		novel_species(r226 unlisted)	True	MQ	67.61	2.21	1606851	0.077	1043.034	62.172	95.227	
+coasm_bin_01.569	1502	944	1432	18	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp039804485	named_species	False	MQ	50.97	5.17	1557443	0.253	964.401	62.85	95.34	
+coasm_bin_01.295	2809	1182	2649	32	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	V1-33	CAIZWU01	CAIZWU01 sp903936775	named_species	False	MQ	59.67	2.72	3221964	0.022	871.828	42.079	94.304	
+coasm_bin_01.529	1377	943	1316	18	Bdellovibrionota	UBA1018	UBA1018	CAIMNF01	CAIMNF01		novel_species(r226 unlisted)	True	MQ	58.02	4.07	1504505	0.023	915.251	68.482	95.57	
+coasm_bin_01.255	4387	2357	4161	82	Myxococcota	UBA796	UBA796	SXON01	CAIUMM01	CAIUMM01 sp903900265	named_species	False	MQ	83.19	6.04	5872848	0.042	746.997	53.727	94.848	
+coasm_bin_01.3241	1950	950	1777	23	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	OLB11	OLB11 sp947476825	named_species	False	MQ	58.19	2.05	2288034	0.05	852.26	48.718	91.128	
+coasm_bin_01.3200	2581	1455	2477	45	Chloroflexota	Chloroflexia	Chloroflexales	Roseiflexaceae	UBA965	UBA965 sp947462525	named_species	False	MQ	84.59	3.3	2745163	0.024	940.199	56.373	95.971	
+coasm_bin_01.3283	3059	1962	2950	32	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C		novel_species(r226 unlisted)	True	MQ	73.76	4.59	2667637	0.053	1146.708	64.139	96.437	
+coasm_bin_01.298	1928	1132	1810	28	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	59.01	8.78	2018526	0.113	955.152	58.714	93.88	
+coasm_bin_01.258	3622	1987	3332	25	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Hyphomonadaceae	UBA7672	UBA7672 sp903842595	named_species	False	MQ	87.03	7.55	3837587	0.053	943.822	54.859	91.993	
+coasm_bin_01.3244	2177	1097	2004	36	Bacteroidota	Bacteroidia	NS11-12g	UKL13-3	B1	B1 sp945875195	named_species	False	MQ	68.05	0.4	2369542	0.038	918.743	50.39	92.053	
+04CP_single_01_bin_01.60	2739	1603	2655	55	Armatimonadota	Armatimonadia	Armatimonadales	Armatimonadaceae	CAIRTT01		novel_species(r226 unlisted)	True	MQ	84.26	2.01	3126140	0.231	876.16	58.525	96.933	
+04P2_single_01_bin_01.123	1832	1070	1738	31	Bacteroidota	Bacteroidia	NS11-12g	UBA955	UBA955	UBA955 sp903959115	named_species	False	HQ	94.52	1.9	2280318	0.236	803.397	58.406	94.869	
+04CP_single_01_bin_01.69	2028	1116	1900	22	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp003569205	named_species	False	HQ	90.88	2.84	2589067	0.298	783.294	55.03	93.688	
+05CP_single_01_bin_01.5	1573	964	1475	24	Bacteroidota	Bacteroidia	Sphingobacteriales	Sphingobacteriaceae	CAIKLP01	CAIKLP01 sp903828245	named_species	False	HQ	93.33	1.19	1797863	0.152	874.928	61.284	93.77	
+08SB_single_01_bin_01.12	3856	1749	3581	47	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	SXTU01	SXTU01		novel_species(r226 unlisted)	True	MQ	96.78	6.45	4955978	0.144	778.05	45.358	92.868	
+05GJ_single_01_bin_01.82	1705	1319	1652	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Rhodocyclaceae	Fluviibacter	Fluviibacter phosphoraccumulans	named_species	False	MQ	89.73	3.82	1555951	0.142	1095.793	77.361	96.891	
+06SB_single_01_bin_01.74	1693	988	1616	28	Bacteroidota	Bacteroidia	NS11-12g	UBA955	UBA955	UBA955 sp005788145	named_species	False	HQ	95.63	0.27	2079141	0.466	814.279	58.358	95.452	
+11SB_single_01_bin_01.94	2184	1529	2103	8	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp945901125	named_species	False	MQ	56.96	3.19	1762974	0.259	1238.816	70.009	96.291	
+07GJ_single_01_bin_01.26	2763	1943	2672	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Hylemonella		novel_species(r226 unlisted)	True	HQ	90.09	3.4	2686666	0.274	1028.412	70.322	96.706	
+06UA_single_01_bin_01.62	3890	2013	3530	32	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Hyphomonadaceae	UBA7672	UBA7672 sp040398465	named_species	False	MQ	76.85	6.03	3986713	0.122	975.741	51.748	90.746	
+11UA_single_01_bin_01.83	1669	1073	1593	15	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093		novel_species(r226 unlisted)	True	MQ	71.72	3.45	1482164	0.379	1126.056	64.29	95.446	
+06UA_single_01_bin_01.27	1107	830	1094	13	Chloroflexota	Limnocylindria	Limnocylindrales	Limnocylindraceae	Limnocylindrus		novel_species(r226 unlisted)	True	MQ	70.75	4.32	1148749	0.248	963.657	74.977	98.826	
+11UA_single_01_bin_01.46	2882	1798	2790	40	Chloroflexota	UBA2235	UBA12225	UBA12225	UBA12225	UBA12225 sp014191415	named_species	False	HQ	94.5	3.33	3649654	0.36	789.664	62.387	96.808	
+coasm_bin_01.1822	2543	1460	2408	26	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingorhabdus_B	Sphingorhabdus_B lacus	named_species	False	MQ	58.16	7.07	2151513	0.036	1181.959	57.413	94.691	
+coasm_bin_01.1864	2803	1826	2653	27	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	ZC4RG30		novel_species(r226 unlisted)	True	MQ	92.96	8.61	2927789	0.045	957.378	65.144	94.649	
+coasm_bin_01.2984	3234	2155	3065	34	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Gemmobacter_B		novel_species(r226 unlisted)	True	MQ	84.42	3.36	3175817	0.102	1018.321	66.636	94.774	
+coasm_bin_01.2903	3046	1965	2893	16	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Tabrizicola_A		novel_species(r226 unlisted)	True	MQ	56.69	5.17	2705311	0.048	1125.933	64.511	94.977	
+coasm_bin_01.1826	2900	1670	2804	60	Armatimonadota	Armatimonadia	Armatimonadales	Armatimonadaceae	CAIRTT01		novel_species(r226 unlisted)	True	MQ	95.52	5.74	3657826	0.025	792.821	57.586	96.69	
+coasm_bin_01.2671	2867	1303	2639	38	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	Chthoniobacteraceae	SXWH01	SXWH01 sp014189875	named_species	False	MQ	74.16	4.05	3201585	0.036	895.494	45.448	92.047	
+coasm_bin_01.1595	4241	1801	3611	52	Bacteroidota	Bacteroidia	Flavobacteriales	Weeksellaceae	Elizabethkingia	Elizabethkingia ursingii	named_species	False	MQ	88.61	8.41	4073707	0.041	1041.067	42.466	85.145	
+coasm_bin_01.2906	3249	1926	3075	27	Pseudomonadota	Alphaproteobacteria	Micropepsales	Micropepsaceae	SZUA-430		novel_species(r226 unlisted)	True	MQ	97.03	6.35	3583379	0.036	906.686	59.28	94.645	
+coasm_bin_01.2673	2267	1380	2208	30	Chloroflexota	Anaerolineae	J036	Brachytrichaceae	CANJQH01		novel_species(r226 unlisted)	True	MQ	62.03	0.91	2349693	0.029	964.807	60.873	97.397	
+coasm_bin_01.1281	1904	1095	1726	27	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium	Cyanobium sp903935205	named_species	False	MQ	58.62	3.49	1826865	0.042	1042.223	57.511	90.651	
+coasm_bin_01.2948	3591	1624	3294	35	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	UBA969	UBA969 sp005786805	named_species	False	HQ	96.59	4.55	4581140	0.052	783.866	45.224	91.729	
+coasm_bin_01.2674	2107	1560	2038	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C	Rhodoferax_C sp945860595	named_species	False	MQ	69.49	7.65	1850857	0.195	1138.392	74.039	96.725	
+coasm_bin_01.1516	1116	800	1065	16	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Aquiluna		novel_species(r226 unlisted)	True	MQ	64.94	2.19	971715	0.071	1148.485	71.685	95.43	
+coasm_bin_01.2678	2727	1361	2533	31	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	JBDKGH01		novel_species(r226 unlisted)	True	MQ	93.19	9.71	3279750	0.029	831.466	49.908	92.886	
+coasm_bin_01.2363	2674	1723	2577	52	Bdellovibrionota_B	UBA2361	UBA2361	OMII01	OMII01		novel_species(r226 unlisted)	True	MQ	89.28	6.51	3947523	0.022	677.387	64.435	96.372	
+coasm_bin_01.1286	4089	1647	3730	62	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	V1-33	CAIZWU01		novel_species(r226 unlisted)	True	HQ	91.39	3.88	5733252	0.03	713.208	40.279	91.22	
+coasm_bin_01.2364	1732	1007	1633	18	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp903850885	named_species	False	MQ	89.13	2.03	2069445	0.043	836.939	58.141	94.284	
+coasm_bin_01.1287	1651	1192	1585	17	Pseudomonadota	Alphaproteobacteria	JBCCNR01	JBCCNR01			novel_genus+	True	MQ	82.52	1.85	1992223	0.051	828.722	72.199	96.002	
+coasm_bin_01.1205	791	570	763	12	Pseudomonadota	Alphaproteobacteria	Rickettsiales	Rickettsiaceae	Megaera		novel_species(r226 unlisted)	True	MQ	57.11	6.56	763093	0.099	1036.571	72.061	96.46	
+coasm_bin_01.2325	2657	1268	2425	28	Bacteroidota	Bacteroidia	NS11-12g	UBA9320	JABWCE01	JABWCE01 sp945897885	named_species	False	MQ	97.62	7.03	3374356	0.074	787.41	47.723	91.268	
+coasm_bin_01.1248	1859	1245	1793	30	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01		novel_species(r226 unlisted)	True	MQ	70.72	5.42	2271219	0.103	818.503	66.971	96.45	
+coasm_bin_01.1208	2484	1703	2404	9	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A		novel_species(r226 unlisted)	True	MQ	56.19	9.48	2267014	0.368	1095.714	68.559	96.779	
+coasm_bin_01.1209	3065	1392	2911	44	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	Chthoniobacteraceae	Chth-196		novel_species(r226 unlisted)	True	MQ	71.91	8.85	3801086	0.035	806.349	45.416	94.976	
+coasm_bin_01.2369	3613	1880	3233	42	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Gemmatimonas		novel_species(r226 unlisted)	True	MQ	82.65	6.04	3996308	0.056	904.084	52.034	89.482	
+coasm_bin_01.2095	3052	1449	2842	23	Planctomycetota	Planctomycetia	Pirellulales	Pirellulaceae	Pirellula_B	Pirellula_B sp018969045	named_species	False	MQ	64.06	3.31	3570508	0.017	854.78	47.477	93.119	
+coasm_bin_01.2096	3117	1760	2935	29	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Aquisediminimonas	Aquisediminimonas godavariana	named_species	False	MQ	82.36	7.5	2694901	0.064	1156.629	56.465	94.161	
+coasm_bin_01.2056	1084	872	1065	11	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	SYAR01		novel_species(r226 unlisted)	True	MQ	81.5	1.65	1380569	0.073	785.184	80.443	98.247	
+coasm_bin_01.2015	2295	1205	2170	39	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	CANHEE01	CANHEE01 sp947459655	named_species	False	HQ	96.04	2.57	2964136	0.045	774.256	52.505	94.553	
+coasm_bin_01.2017	930	702	920	10	Chloroflexota	Limnocylindria	Limnocylindrales	Limnocylindraceae	Limnocylindrus	Limnocylindrus sp039804225	named_species	False	MQ	67.72	5.56	964733	0.137	963.997	75.484	98.925	
+coasm_bin_01.993	2631	1854	2549	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A		novel_species(r226 unlisted)	True	MQ	80.59	9.95	2390186	0.457	1100.751	70.468	96.883	
+coasm_bin_01.911	3390	2242	3302	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp009921465	named_species	False	MQ	87.77	5.68	3096905	0.145	1094.641	66.136	97.404	
+coasm_bin_01.957	1801	1116	1720	21	Bacteroidota_A	Kapaibacteriia	Kapaibacteriales	Kapaibacteriaceae	UBA10438	UBA10438 sp903939735	named_species	False	HQ	93.35	2.79	2418953	0.026	744.537	61.966	95.502	
+coasm_bin_01.917	3738	2417	3599	21	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	Rhabdaerophilum		novel_species(r226 unlisted)	True	MQ	98.85	5.02	4095873	0.038	912.626	64.66	96.281	
+coasm_bin_01.685	992	755	971	6	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Nanopelagicus	Nanopelagicus sp009700155	named_species	False	MQ	66.66	4.39	939860	0.142	1055.476	76.109	97.883	
+coasm_bin_01.371	3549	2018	3366	40	Acidobacteriota	Vicinamibacteria	Vicinamibacterales	UBA2999	WHSN01		novel_species(r226 unlisted)	True	MQ	97.1	8.55	4319342	0.04	821.653	56.861	94.844	
+coasm_bin_01.330	1625	961	1549	23	Bacteroidota	Bacteroidia	NS11-12g	UBA955	UBA955	UBA955 sp027488495	named_species	False	MQ	84.83	1.89	1967924	0.037	825.743	59.138	95.323	
+06GJ_single_01_bin_01.3	2892	1696	2731	14	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingorhabdus_B	Sphingorhabdus_B sp021298455	named_species	False	HQ	91.19	4.13	2724435	0.154	1061.504	58.645	94.433	
+coasm_bin_01.687	1928	1212	1853	31	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	UBA966		novel_species(r226 unlisted)	True	MQ	67.31	4.36	2358117	0.13	817.602	62.863	96.11	
+04GJ_single_01_bin_01.30	1349	948	1304	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Malikia	Malikia spinosa	named_species	False	MQ	52.19	0.0	1156959	0.214	1165.988	70.274	96.664	
+05SB_single_01_bin_01.21	1777	960	1674	30	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp003569405	named_species	False	MQ	74.24	2.36	2078870	0.354	854.791	54.024	94.204	
+coasm_bin_01.332	3276	2169	3168	20	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A	Limnohabitans_A sp027488115	named_species	False	MQ	64.97	7.76	3103662	0.492	1055.527	66.209	96.703	
+coasm_bin_01.3361	4251	2101	4038	54	Myxococcota	UBA796	UBA796	SXON01	CAITDR01		novel_species(r226 unlisted)	True	MQ	87.77	2.9	6546482	0.053	649.356	49.424	94.989	
+coasm_bin_01.336	4491	2380	4293	23	Pseudomonadota	Gammaproteobacteria	Burkholderiales	SG8-41	PALSA-1004		novel_species(r226 unlisted)	True	HQ	92.61	4.56	4470146	0.049	1004.665	52.995	95.591	
+coasm_bin_01.3321	5338	3080	4837	47	Bacillota	Bacilli	Bacillales	Bacillaceae_H	Priestia	Priestia megaterium	named_species	False	MQ	89.76	6.69	4616662	0.05	1156.247	57.7	90.614	
+04GJ_single_01_bin_01.35	1437	829	1339	21	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	Fluviicola		novel_species(r226 unlisted)	True	MQ	55.48	4.07	1354601	0.051	1060.829	57.69	93.18	
+coasm_bin_01.337	923	684	896	10	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	64.36	1.95	826240	0.046	1117.109	74.106	97.075	
+04GJ_single_01_bin_01.37	2198	1382	2084	13	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingorhabdus_B		novel_species(r226 unlisted)	True	MQ	88.96	2.61	2173658	0.385	1011.199	62.875	94.813	
+coasm_bin_01.3365	2458	1418	2176	39	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	RGUW01		novel_species(r226 unlisted)	True	MQ	79.77	7.23	2178883	0.113	1128.101	57.689	88.527	
+coasm_bin_01.3324	2099	1117	1953	29	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	CAIXQW01	CAIXQW01 sp903921675	named_species	False	HQ	98.52	0.37	2713141	0.124	773.642	53.216	93.044	
+coasm_bin_01.3328	2366	1367	2207	17	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Novosphingobium	Novosphingobium sp032337075	named_species	False	MQ	65.73	1.72	2198056	0.085	1076.406	57.777	93.28	
+coasm_bin_01.3056	3520	1656	3265	38	Planctomycetota	Planctomycetia	Pirellulales	Pirellulaceae	Pirellula_B	Pirellula_B sp903820735	named_species	False	MQ	78.05	2.29	4447721	0.03	791.417	47.045	92.756	
+coasm_bin_01.3016	1727	1189	1647	19	Bdellovibrionota	UBA1018	UBA1018	CAIMNF01	CAIMNF01		novel_species(r226 unlisted)	True	MQ	75.44	5.26	1985277	0.02	869.904	68.848	95.368	
+05UA_single_01_bin_01.57	1595	988	1526	23	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium		novel_species(r226 unlisted)	True	MQ	70.67	1.72	1709107	0.412	933.236	61.944	95.674	
+09GJ_single_01_bin_01.7	3758	2384	3586	39	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Sphaerotilus	Sphaerotilus sulfidivorans	named_species	False	MQ	76.49	4.5	3293674	0.161	1140.975	63.438	95.423	
+09CP_single_01_bin_01.81	1639	1229	1582	12	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter cosmopolitanus	named_species	False	MQ	89.29	0.91	1551759	0.259	1056.221	74.985	96.522	
+08P2_single_01_bin_01.34	2627	1473	2519	33	Chloroflexota	Chloroflexia	Chloroflexales	Roseiflexaceae	UBA965		novel_species(r226 unlisted)	True	MQ	87.89	0.66	2710641	0.024	969.143	56.072	95.889	
+04UA_single_01_bin_01.112	1285	944	1252	17	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	52.16	1.72	1051204	0.238	1222.408	73.463	97.432	
+08P2_single_01_bin_01.78	1784	1146	1715	40	Bacteroidota_A	Kapaibacteriia	Kapaibacteriales	UBA961	UBA961	UBA961 sp002293005	named_species	False	HQ	90.16	3.01	2135037	0.084	835.583	64.238	96.132	
+coasm_bin_01.1980	2033	1208	1958	14	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093		novel_species(r226 unlisted)	True	MQ	77.4	4.7	1975163	0.037	1029.282	59.42	96.311	
+coasm_bin_01.1940	4650	2883	4525	22	Pseudomonadota	Alphaproteobacteria	CACIAM-22H2	CACIAM-22H2	CAIOSQ01		novel_species(r226 unlisted)	True	MQ	94.51	5.49	4847022	0.048	959.352	62.0	97.312	
+coasm_bin_01.1984	1005	726	983	15	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	50.86	3.45	927362	0.08	1083.719	72.239	97.811	
+coasm_bin_01.1943	2716	1586	2545	34	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	Tous-C4FEB		novel_species(r226 unlisted)	True	MQ	84.1	6.51	3162495	0.052	858.816	58.395	93.704	
+coasm_bin_01.1670	1694	929	1594	20	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp903925205	named_species	False	MQ	66.7	8.11	2039556	0.053	830.573	54.841	94.097	
+04SB_single_01_bin_01.90	3005	1727	2866	37	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	WLMZ01	WLMZ01 sp026393695	named_species	False	HQ	93.16	2.14	3161963	0.069	950.359	57.471	95.374	
+coasm_bin_01.1945	2572	1454	2460	33	Actinomycetota	Acidimicrobiia	Acidimicrobiales	UBA8139	F1-20-MAGs160		novel_species(r226 unlisted)	True	MQ	89.0	5.51	2727891	0.038	942.853	56.532	95.645	
+coasm_bin_01.1988	3537	1573	3250	30	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	REEB421	REEB421 sp945875585	named_species	False	MQ	84.71	4.65	4174575	0.075	847.272	44.473	91.886	
+coasm_bin_01.1906	3798	1973	3652	32	Actinomycetota	Acidimicrobiia	Acidimicrobiales	CAIXPF01	CAIXPF01	CAIXPF01 sp903921205	named_species	False	HQ	95.77	2.99	4355164	0.039	872.068	51.948	96.156	
+coasm_bin_01.1632	1197	883	1170	16	Cyanobacteriota	Vampirovibrionia	LMEP-6097	LMEP-6097	JBEAYS01		novel_species(r226 unlisted)	True	MQ	63.49	1.71	1553935	0.058	770.302	73.768	97.744	
+coasm_bin_01.1989	3248	1887	3118	19	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Azotimanducaceae	UBA7803		novel_species(r226 unlisted)	True	MQ	91.74	8.73	3571257	0.051	909.484	58.097	95.998	
+coasm_bin_01.1674	1888	1125	1785	19	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter	Ferruginibacter sp903837525	named_species	False	HQ	93.1	1.77	2038508	0.05	926.168	59.587	94.544	
+coasm_bin_01.1633	3157	1750	2949	25	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Caulobacter		novel_species(r226 unlisted)	True	MQ	80.24	8.01	2942121	0.052	1073.035	55.432	93.411	
+coasm_bin_01.1949	3864	2140	3698	49	Chloroflexota	Anaerolineae	J036	Brachytrichaceae	AQU-03	AQU-03 sp018969115	named_species	False	HQ	91.36	1.82	4694635	0.048	823.067	55.383	95.704	
+04SB_single_01_bin_01.13	1531	932	1467	9	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	F1-20-MAGs119	F1-20-MAGs119 sp009711295	named_species	False	MQ	52.74	1.72	1250265	0.176	1224.54	60.875	95.82	
+coasm_bin_01.1360	3807	2170	3660	27	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	UBA5518	UBA5518		novel_species(r226 unlisted)	True	MQ	63.99	5.75	3658899	0.054	1040.477	57.0	96.139	
+04SB_single_01_bin_01.95	1739	1115	1642	31	Verrucomicrobiota	Verrucomicrobiia	Methylacidiphilales	UBA3015	UBA3015		novel_species(r226 unlisted)	True	HQ	94.59	3.82	2064357	0.114	842.393	64.117	94.422	
+coasm_bin_01.1909	2398	1383	2229	25	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Erythrobacter	Erythrobacter sp027486035	named_species	False	MQ	76.74	3.71	2173507	0.066	1103.286	57.673	92.952	
+coasm_bin_01.2795	241	222	238	0	Pseudomonadota	Alphaproteobacteria	Rickettsiales	1604HC			novel_genus+	True	MQ	64.37	0.0	506047	0.088	476.24	92.116	98.755	low_annot_density;annotated<500
+coasm_bin_01.1636	1451	1056	1390	14	Pseudomonadota	Gammaproteobacteria	Methylococcales	Methylococcaceae	UBA6136		novel_species(r226 unlisted)	True	MQ	59.35	1.73	1359952	0.026	1066.949	72.777	95.796	
+coasm_bin_01.1362	2757	1852	2697	20	Pseudomonadota	Gammaproteobacteria	Burkholderiales	SG8-39	SZAS-79	SZAS-79 sp947467435	named_species	False	MQ	97.71	7.53	2932615	0.035	940.117	67.174	97.824	
+coasm_bin_01.2440	3098	1574	2821	29	Cyanobacteriota	Cyanobacteriia	Pseudanabaenales	Pseudanabaenaceae	Pseudanabaena	Pseudanabaena mucicola_A	named_species	False	MQ	77.17	3.03	3285146	0.044	943.033	50.807	91.059	
+coasm_bin_01.1678	2025	1153	1924	34	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp040374385	named_species	False	MQ	75.04	3.2	2042246	0.023	991.555	56.938	95.012	
+coasm_bin_01.2797	2348	1163	2142	21	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	60.91	3.82	2542793	0.053	923.394	49.532	91.227	
+coasm_bin_01.2756	2283	1298	2184	28	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp020403455	named_species	False	MQ	77.44	7.43	2200120	0.027	1037.671	56.855	95.664	
+coasm_bin_01.2400	1136	866	1104	8	Pseudomonadota	Alphaproteobacteria	CAISOG01	CAISOG01	CAISOG01	CAISOG01 sp018883285	named_species	False	MQ	67.3	2.25	1203902	0.024	943.598	76.232	97.183	
+04SB_single_01_bin_01.17	2321	1153	2114	25	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp943330745	named_species	False	HQ	97.3	0.15	2905483	0.12	798.834	49.677	91.081	
+coasm_bin_01.90	571	471	562	8	Pseudomonadota	Alphaproteobacteria	Holosporales	Holosporaceae	VGCF01		novel_species(r226 unlisted)	True	MQ	83.65	0.2	762302	0.034	749.047	82.487	98.424	
+coasm_bin_01.2716	2179	1064	2000	41	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	JAIXWP01	JAIXWP01 sp943372555	named_species	False	MQ	52.59	1.72	2711080	0.052	803.739	48.83	91.785	
+coasm_bin_01.2443	3198	1749	3071	39	Acidobacteriota	Blastocatellia	RBC074	RBC074	CAIOZW01	CAIOZW01 sp040380245	named_species	False	HQ	93.16	1.71	4417189	0.033	723.99	54.69	96.029	
+coasm_bin_01.2402	3082	1601	2901	36	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46	ER46 sp903861185	named_species	False	MQ	84.03	3.8	3329972	0.043	925.533	51.947	94.127	
+coasm_bin_01.2444	2143	1198	2013	36	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	HQ	98.77	3.33	2582137	0.044	829.933	55.903	93.934	
+coasm_bin_01.2403	1343	826	1272	25	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008		novel_species(r226 unlisted)	True	MQ	73.93	0.16	1460499	0.042	919.549	61.504	94.713	
+coasm_bin_01.11	2468	1660	2364	22	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Cypionkella		novel_species(r226 unlisted)	True	MQ	51.56	2.31	2050778	0.058	1203.446	67.261	95.786	
+coasm_bin_01.94	3267	2139	3147	24	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A		novel_species(r226 unlisted)	True	MQ	82.77	6.29	3072915	0.267	1063.16	65.473	96.327	
+coasm_bin_01.53	2670	1807	2591	38	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	RFTU01	RFTU01 sp041160585	named_species	False	MQ	50.86	1.72	2362724	0.089	1130.052	67.678	97.041	
+coasm_bin_01.95	1302	793	1233	15	Bacteroidota	Bacteroidia	Flavobacteriales	Schleiferiaceae	TMED14	TMED14 sp041179465	named_species	False	MQ	58.3	5.6	1259110	0.076	1034.064	60.906	94.7	
+coasm_bin_01.1055	4682	1914	4179	56	Cyanobacteriota	Cyanobacteriia	Cyanobacteriales	Microcoleaceae	Limnoraphis	Limnoraphis robusta	named_species	False	MQ	70.48	0.66	4703197	0.022	995.493	40.88	89.257	
+coasm_bin_01.2489	3002	2001	2907	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A	Limnohabitans_A sp947454355	named_species	False	MQ	90.46	6.28	2903331	0.137	1033.985	66.656	96.835	
+coasm_bin_01.2448	2313	1202	2170	32	Bacteroidota	Bacteroidia	JAIBAJ01	JAIBAJ01	JAIBAJ01		novel_species(r226 unlisted)	True	MQ	79.84	3.81	2656207	0.031	870.791	51.967	93.818	
+coasm_bin_01.2174	2314	1726	2227	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01		novel_species(r226 unlisted)	True	MQ	87.09	5.99	2195653	0.082	1053.901	74.589	96.24	
+coasm_bin_01.97	1933	1113	1816	37	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium		novel_species(r226 unlisted)	True	MQ	84.61	3.21	1870844	0.07	1033.224	57.579	93.947	
+coasm_bin_01.2176	3039	1503	2838	49	Planctomycetota	Planctomycetia	Pirellulales	UBA1268	QWOP01		novel_species(r226 unlisted)	True	MQ	69.36	6.96	3519841	0.04	863.391	49.457	93.386	
+coasm_bin_01.2135	2919	1876	2771	35	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp021395205	named_species	False	MQ	89.23	7.72	2996530	0.055	974.127	64.269	94.93	
+08CP_single_01_bin_01.30	2528	1325	2346	24	Bacteroidota	Bacteroidia	Cytophagales	Cyclobacteriaceae	Algoriphagus		novel_species(r226 unlisted)	True	MQ	89.25	4.54	2573872	0.158	982.178	52.413	92.801	
+08CP_single_01_bin_01.33	1898	1165	1803	46	Bacteroidota_A	Kapaibacteriia	Kapaibacteriales	UBA961	UBA961	UBA961 sp023259575	named_species	False	HQ	94.81	2.64	2479779	0.175	765.391	61.38	94.995	
+08CP_single_01_bin_01.75	2862	1955	2768	14	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp009923505	named_species	False	HQ	93.95	2.74	2894309	0.235	988.837	68.309	96.716	
+coasm_bin_01.491	2634	1178	2460	27	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	REEB421	REEB421 sp018970845	named_species	False	MQ	52.31	2.63	3097644	0.022	850.324	44.723	93.394	
+08CP_single_01_bin_01.77	1540	975	1470	19	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYIB01	SYIB01 sp018970045	named_species	False	MQ	56.27	8.16	1809444	0.186	851.09	63.312	95.455	
+06CP_single_01_bin_01.97	1412	1041	1366	16	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	64.95	4.91	1245035	1.006	1134.105	73.725	96.742	
+coasm_bin_01.452	3082	1586	2749	46	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium		novel_species(r226 unlisted)	True	MQ	84.6	6.78	3182509	0.053	968.418	51.46	89.195	
+08CP_single_01_bin_01.79	2413	1743	2362	15	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	CAIUPE01	CAIUPE01 sp009920595	named_species	False	MQ	88.72	2.93	2358484	0.1	1023.115	72.234	97.886	
+11CP_single_01_bin_01.34	2284	1448	2177	20	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093		novel_species(r226 unlisted)	True	MQ	93.1	8.75	2127219	0.251	1073.702	63.398	95.315	
+06CP_single_01_bin_01.57	1693	1127	1630	28	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYIB01	SYIB01 sp903927725	named_species	False	MQ	62.0	6.82	1928844	0.149	877.728	66.568	96.279	
+coasm_bin_01.495	3375	1658	3146	75	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Lacibacter		novel_species(r226 unlisted)	True	MQ	71.55	7.4	3161462	0.031	1067.544	49.126	93.215	
+coasm_bin_01.454	1659	884	1545	28	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp009924965	named_species	False	MQ	62.74	0.0	2034667	0.075	815.367	53.285	93.128	
+coasm_bin_01.180	5418	2404	5054	76	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46		novel_species(r226 unlisted)	True	MQ	96.4	5.14	7207306	0.118	751.737	44.371	93.282	
+coasm_bin_01.3440	2288	1233	2137	18	Bacteroidota	Bacteroidia	B-17B0	B-17BO	JADJDM01		novel_species(r226 unlisted)	True	MQ	80.15	8.31	2443446	0.066	936.382	53.89	93.4	
+coasm_bin_01.181	2565	1290	2378	30	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	M0103	M0103 sp943327315	named_species	False	MQ	69.39	0.0	2905443	0.036	882.826	50.292	92.71	
+coasm_bin_01.497	1239	756	1175	17	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	CAIWHF01	CAIWHF01 sp903912405	named_species	False	MQ	52.93	1.72	1322870	0.054	936.6	61.017	94.835	
+coasm_bin_01.498	1667	904	1546	30	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp041158525	named_species	False	MQ	59.98	1.72	1814751	0.092	918.583	54.229	92.741	
+coasm_bin_01.142	2630	1470	2544	36	Acidobacteriota	Blastocatellia	RBC074	RBC074	CAIOZW01	CAIOZW01 sp041182745	named_species	False	MQ	71.57	0.93	3015611	0.02	872.128	55.894	96.73	
+coasm_bin_01.101	3147	1743	2852	31	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Gemmatimonas	Gemmatimonas sp040380205	named_species	False	HQ	90.56	3.3	3490510	0.056	901.587	55.386	90.626	
+07P2_single_01_bin_01.20	3143	2093	2986	29	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Gemmobacter_B	Gemmobacter_B sp039798885	named_species	False	MQ	69.46	2.59	2764729	0.149	1136.82	66.592	95.005	
+coasm_bin_01.417	1169	841	1131	17	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	77.98	7.31	1068061	0.039	1094.507	71.942	96.749	
+coasm_bin_01.143	2238	1133	2156	49	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	56.19	1.26	2297453	0.029	974.122	50.626	96.336	
+coasm_bin_01.3485	2283	1174	2103	19	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp947448525	named_species	False	MQ	89.56	9.39	2371790	0.085	962.564	51.424	92.116	
+09GJ_single_01_bin_01.11	2058	1133	1896	23	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	Fluviicola	Fluviicola sp937973685	named_species	False	MQ	96.55	5.28	2371693	0.113	867.735	55.053	92.128	
+07P2_single_01_bin_01.63	2123	1217	1867	34	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Vulcanococcus	Vulcanococcus sp039798305	named_species	False	MQ	72.26	5.12	1722337	0.43	1232.628	57.325	87.942	
+coasm_bin_01.419	2506	1563	2387	31	Bdellovibrionota_B	Oligoflexia	Oligoflexales				novel_genus+	True	MQ	76.84	1.24	3516599	0.019	712.62	62.37	95.251	
+coasm_bin_01.3486	2291	1074	2076	19	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	Luteolibacter		novel_species(r226 unlisted)	True	MQ	88.2	4.68	2482789	0.025	922.753	46.879	90.615	
+10P2_single_01_bin_01.60	1721	1156	1663	33	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01		novel_species(r226 unlisted)	True	MQ	67.71	1.7	2019999	0.249	851.981	67.17	96.63	
+09GJ_single_01_bin_01.53	2119	1076	1893	31	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp031326205	named_species	False	MQ	70.92	7.84	2069368	0.262	1023.984	50.779	89.335	
+coasm_bin_01.3446	4070	2467	3916	33	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rubrivivax		novel_species(r226 unlisted)	True	MQ	77.62	2.75	4136560	0.056	983.909	60.614	96.216	
+coasm_bin_01.105	1664	1103	1596	16	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	BACL27		novel_species(r226 unlisted)	True	MQ	65.64	7.74	1535003	0.285	1084.037	66.286	95.913	
+coasm_bin_01.3406	2063	1130	1926	30	Bacteroidota	Bacteroidia	UBA4408	UBA4408	JBEIVB01	JBEIVB01 sp040374085	named_species	False	MQ	84.92	2.14	2293356	0.024	899.555	54.775	93.359	
+coasm_bin_01.3489	5282	2019	4640	32	Cyanobacteriota	Cyanobacteriia	Pseudanabaenales	Pseudanabaenaceae	Pseudanabaena		novel_species(r226 unlisted)	True	MQ	53.75	1.1	5359647	0.064	985.513	38.224	87.846	
+coasm_bin_01.3448	3046	1208	2807	31	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Verrucomicrobiaceae	Prosthecobacter	Prosthecobacter sp947507875	named_species	False	HQ	94.55	2.04	3780376	0.033	805.74	39.659	92.154	
+10P2_single_01_bin_01.63	4365	2639	4242	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYIM01		novel_species(r226 unlisted)	True	MQ	87.06	8.38	4320009	0.121	1010.415	60.458	97.182	
+coasm_bin_01.107	1181	959	1159	16	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	CAILUF01		novel_species(r226 unlisted)	True	MQ	88.46	5.56	1492100	0.091	791.502	81.202	98.137	
+coasm_bin_01.3135	1344	1004	1299	17	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	UBA2645	UBA2645 sp947487845	named_species	False	MQ	84.8	4.44	1568259	0.244	857.001	74.702	96.652	
+09GJ_single_01_bin_01.58	3628	2389	3459	34	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Cypionkella	Cypionkella sp024641255	named_species	False	MQ	88.73	6.03	3285628	0.073	1104.203	65.849	95.342	
+coasm_bin_01.3137	3430	1566	3140	38	Planctomycetota	Planctomycetia	Pirellulales	UBA1268	QWOP01	QWOP01 sp943332855	named_species	False	MQ	64.18	1.9	4146668	0.034	827.17	45.656	91.545	
+04SB_single_01_bin_01.125	4217	1870	3904	42	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46	ER46 sp945874455	named_species	False	HQ	98.47	2.74	6083840	0.198	693.148	44.344	92.578	
+04SB_single_01_bin_01.126	2065	1278	1975	31	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	F1-60-MAGs104	F1-60-MAGs104 sp041168365	named_species	False	HQ	96.11	0.0	2999442	0.146	688.461	61.889	95.642	
+coasm_bin_01.1792	2209	1198	2065	39	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	HQ	94.38	1.08	2562527	0.035	862.04	54.233	93.481	
+coasm_bin_01.1794	2588	1381	2413	34	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter	Ferruginibacter sp943323705	named_species	False	MQ	87.97	8.23	3018968	0.054	857.247	53.362	93.238	
+coasm_bin_01.1712	1628	914	1542	24	Bacteroidota	Bacteroidia	NS11-12g	UBA955	UBA955		novel_species(r226 unlisted)	True	MQ	73.76	2.91	1902862	0.03	855.553	56.143	94.717	
+05CP_single_01_bin_01.88	2766	1678	2651	26	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	CAISGS01		novel_species(r226 unlisted)	True	MQ	84.68	4.61	2539020	0.094	1089.397	60.665	95.842	
+07CP_single_01_bin_01.69	1602	1237	1557	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp002359975	named_species	False	MQ	88.05	0.76	1534850	1.622	1043.75	77.216	97.191	
+coasm_bin_01.1480	2920	1881	2826	25	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polaromonas		novel_species(r226 unlisted)	True	MQ	59.66	6.9	2643212	0.106	1104.717	64.418	96.781	
+coasm_bin_01.2873	2046	1044	1862	21	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	CANHVK01	CANHVK01 sp945877005	named_species	False	MQ	62.84	7.17	2216760	0.1	922.969	51.026	91.007	
+coasm_bin_01.2833	1251	981	1223	9	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	SYAR01		novel_species(r226 unlisted)	True	MQ	77.77	6.04	1490379	0.089	839.384	78.417	97.762	
+coasm_bin_01.1482	2968	2022	2885	23	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	CAIYZJ01	CAIYZJ01 sp903930675	named_species	False	MQ	77.21	4.83	2857800	0.048	1038.561	68.127	97.204	
+coasm_bin_01.1441	2874	1520	2634	22	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Erythrobacter	Erythrobacter ramosus	named_species	False	MQ	64.99	6.82	2342170	0.052	1227.067	52.888	91.649	
+09SB_single_01_bin_01.70	697	501	672	6	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	BACL27	BACL27 sp014190055	named_species	False	MQ	51.92	0.93	592449	0.949	1176.473	71.879	96.413	
+coasm_bin_01.2875	3958	2466	3863	30	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Ramlibacter	Ramlibacter sp030831585	named_species	False	MQ	81.07	6.93	3877832	0.076	1020.673	62.304	97.6	
+coasm_bin_01.1798	1260	894	1208	19	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	76.52	3.67	1193682	0.071	1055.558	70.952	95.873	
+08GJ_single_01_bin_01.80	3250	2133	3147	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A		novel_species(r226 unlisted)	True	MQ	75.5	8.62	3293272	0.34	986.86	65.631	96.831	
+08GJ_single_01_bin_01.81	1731	973	1649	21	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953		novel_species(r226 unlisted)	True	MQ	85.64	1.73	1992761	1.184	868.644	56.21	95.263	
+coasm_bin_01.1759	3391	1828	3152	34	Actinomycetota	Actinomycetes	Actinomycetales	Dermatophilaceae	Marihabitans	Marihabitans melonis	named_species	False	HQ	93.83	3.39	3372692	0.055	1005.428	53.907	92.952	
+coasm_bin_01.1485	2782	1791	2687	20	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rubrivivax		novel_species(r226 unlisted)	True	MQ	60.16	1.73	2478802	0.113	1122.316	64.378	96.585	
+coasm_bin_01.2878	1828	941	1706	22	Bacteroidota	Bacteroidia	UBA4408	UBA4408	CAIMMJ01	CAIMMJ01 sp903842515	named_species	False	MQ	66.05	0.29	1836917	0.046	995.146	51.477	93.326	
+coasm_bin_01.1445	1256	865	1201	22	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	81.29	1.46	1183722	0.039	1061.06	68.869	95.621	
+coasm_bin_01.1130	2335	1629	2281	15	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Aestuariivirgaceae	CABJBCQ01		novel_species(r226 unlisted)	True	MQ	87.26	4.23	2292710	0.032	1018.445	69.764	97.687	
+04P2_single_01_bin_01.72	3776	2339	3677	29	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Zwartia	Zwartia sp030832095	named_species	False	HQ	91.06	4.29	3685247	0.165	1024.626	61.944	97.378	
+coasm_bin_01.2838	2588	1553	2443	27	Actinomycetota	Actinomycetes	S36-B12	S36-B12	Mxb001	Mxb001 sp903954205	named_species	False	MQ	89.38	2.97	2685823	0.059	963.578	60.008	94.397	
+09SB_single_01_bin_01.75	1791	1197	1710	31	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01		novel_species(r226 unlisted)	True	MQ	70.63	4.99	2235340	0.203	801.22	66.834	95.477	
+coasm_bin_01.2839	3605	2264	3455	23	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Aestuariivirgaceae	Aestuariivirga	Aestuariivirga sp041163105	named_species	False	MQ	53.56	3.45	3380877	0.079	1066.291	62.802	95.839	
+coasm_bin_01.1447	2393	1293	2202	23	Bacteroidota	Bacteroidia	Cytophagales	Cyclobacteriaceae	Algoriphagus	Algoriphagus sp021298245	named_species	False	HQ	92.83	3.13	2445601	0.038	978.492	54.033	92.018	
+coasm_bin_01.1448	2015	1224	1923	36	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01		novel_species(r226 unlisted)	True	MQ	59.11	3.48	2717575	0.039	741.47	60.744	95.434	
+coasm_bin_01.2567	1278	834	1208	29	Verrucomicrobiota	Verrucomicrobiia	Methylacidiphilales	UBA3015	UBA3015		novel_species(r226 unlisted)	True	MQ	57.16	4.23	1324511	0.059	964.884	65.258	94.523	
+coasm_bin_01.2526	2434	1250	2270	34	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	JAIBBG01		novel_species(r226 unlisted)	True	MQ	86.36	7.01	2932227	0.039	830.086	51.356	93.262	
+coasm_bin_01.1175	4116	1824	3780	34	Planctomycetota	Planctomycetia	Planctomycetales	Planctomycetaceae	UBA10511		novel_species(r226 unlisted)	True	MQ	81.62	2.3	5732022	0.026	718.071	44.315	91.837	
+coasm_bin_01.1408	2310	1185	2141	44	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	CANHSF01		novel_species(r226 unlisted)	True	MQ	75.11	4.09	2539043	0.021	909.792	51.299	92.684	
+coasm_bin_01.2527	2860	1464	2535	37	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium		novel_species(r226 unlisted)	True	MQ	76.07	4.53	2886979	0.048	990.655	51.189	88.636	
+04P2_single_01_bin_01.77	3618	2272	3480	18	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A	Limnohabitans_A sp903953985	named_species	False	HQ	93.67	4.74	3740891	0.382	967.149	62.797	96.186	
+coasm_bin_01.2528	2812	1209	2553	38	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	UBA956		novel_species(r226 unlisted)	True	MQ	84.57	1.36	3288272	0.026	855.16	42.994	90.789	
+coasm_bin_01.1177	4060	1504	3740	48	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Verrucomicrobiaceae	Prosthecobacter	Prosthecobacter sp947463285	named_species	False	MQ	93.83	6.88	4504677	0.043	901.285	37.044	92.118	
+06GJ_single_01_bin_01.27	2527	1678	2412	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Aquaspirillaceae	Rivihabitans	Rivihabitans pingtungensis	named_species	False	MQ	75.72	1.07	2438523	0.117	1036.283	66.403	95.449	
+08GJ_single_01_bin_01.49	1924	1222	1836	13	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093	UBA2093 sp021299715	named_species	False	MQ	82.12	4.37	1807035	0.126	1064.728	63.514	95.426	
+coasm_bin_01.2297	2580	1728	2498	40	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA2334		novel_species(r226 unlisted)	True	MQ	53.02	8.94	2111943	0.088	1221.624	66.977	96.822	
+coasm_bin_01.2256	3948	2398	3726	34	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C	Rhodoferax_C sp963205375	named_species	False	MQ	69.84	8.29	3442468	0.096	1146.852	60.74	94.377	
+04P2_single_01_bin_01.39	2103	1097	1920	27	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	HQ	95.24	1.22	2559506	0.062	821.643	52.164	91.298	
+coasm_bin_01.2257	1835	1271	1796	12	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Zwartia	Zwartia sp041175585	named_species	False	MQ	67.48	3.32	1607694	0.025	1141.386	69.264	97.875	
+07UA_single_01_bin_01.40	2598	1768	2536	10	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A		novel_species(r226 unlisted)	True	MQ	57.55	3.76	2328105	1.834	1115.929	68.052	97.614	
+coasm_bin_01.2299	3257	2104	3161	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA4615		novel_species(r226 unlisted)	True	MQ	95.3	5.41	3543889	0.04	919.047	64.599	97.053	
+07UA_single_01_bin_01.43	3183	1753	3073	42	Acidobacteriota	Blastocatellia	RBC074	RBC074	CAIOZW01	CAIOZW01 sp041160645	named_species	False	MQ	83.02	0.85	3749620	0.078	848.886	55.074	96.544	
+09UA_single_01_bin_01.26	1990	1512	1962	15	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA954		novel_species(r226 unlisted)	True	HQ	93.49	0.86	1960761	0.122	1014.912	75.98	98.593	
+09UA_single_01_bin_01.68	1817	983	1709	29	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	59.05	5.41	1747830	0.12	1039.575	54.1	94.056	
+coasm_bin_01.841	1813	1414	1768	10	Pseudomonadota	Gammaproteobacteria	Burkholderiales	UBA3065	UBA3065		novel_species(r226 unlisted)	True	HQ	93.73	2.51	1783186	0.063	1016.72	77.992	97.518	
+coasm_bin_01.801	2302	1356	2039	32	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium_A	Cyanobium_A sp041168785	named_species	False	MQ	91.07	5.34	2148798	0.076	1071.297	58.905	88.575	
+coasm_bin_01.843	3950	1900	3555	28	Cyanobacteriota	Cyanobacteriia	Pseudanabaenales	Pseudanabaenaceae	Pseudanabaena		novel_species(r226 unlisted)	True	MQ	89.14	5.16	4414814	0.04	894.715	48.101	90.0	
+09CP_single_01_bin_01.8	1095	756	1045	10	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	65.89	0.88	972291	0.079	1126.206	69.041	95.434	
+coasm_bin_01.845	2265	1401	2171	21	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Phenylobacterium	Phenylobacterium sp020401865	named_species	False	MQ	62.3	9.32	1957055	0.05	1157.351	61.854	95.85	
+coasm_bin_01.887	894	626	836	9	Babelota	Babeliae	Babelales	RVW-14	CAMATL01		novel_species(r226 unlisted)	True	MQ	79.4	1.1	1561805	0.027	572.415	70.022	93.512	low_annot_density
+coasm_bin_01.531	2066	1547	2002	19	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA4657	UBA4657 sp002405475	named_species	False	HQ	94.47	3.59	1964996	0.028	1051.402	74.879	96.902	
+coasm_bin_01.888	1824	1072	1711	26	Bacteroidota	Bacteroidia	Flavobacteriales	Weeksellaceae	Cloacibacterium		novel_species(r226 unlisted)	True	HQ	90.59	2.25	1717647	0.065	1061.918	58.772	93.805	
+coasm_bin_01.532	2958	1437	2774	34	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46	ER46 sp964229935	named_species	False	MQ	77.33	4.11	3623343	0.127	816.373	48.58	93.78	
+coasm_bin_01.889	2883	1427	2669	26	Bacteroidota	Bacteroidia	UBA4408	UBA4408	CAIKXD01	CAIKXD01 sp903831265	named_species	False	MQ	89.54	8.78	3223983	0.044	894.235	49.497	92.577	
+coasm_bin_01.809	4569	2820	4432	35	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rubrivivax	Rubrivivax sp903876715	named_species	False	MQ	82.39	5.24	4591390	0.124	995.123	61.72	97.002	
+coasm_bin_01.577	3693	2369	3510	43	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Stagnihabitans	Stagnihabitans sp025950525	named_species	False	MQ	71.41	5.66	3230948	0.053	1143.008	64.148	95.045	
+coasm_bin_01.536	2220	1241	2112	37	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	80.18	7.84	2307230	0.05	962.193	55.901	95.135	
+coasm_bin_01.262	1864	1103	1777	30	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008		novel_species(r226 unlisted)	True	HQ	93.8	1.97	2133130	0.032	873.833	59.174	95.333	
+coasm_bin_01.537	1506	945	1425	17	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA2093		novel_species(r226 unlisted)	True	MQ	57.76	1.72	1492005	0.096	1009.38	62.749	94.622	
+coasm_bin_01.223	1906	1020	1755	17	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp017984495	named_species	False	MQ	74.31	3.45	1945748	0.098	979.572	53.515	92.078	
+coasm_bin_01.539	2812	1365	2610	27	Bacteroidota	Bacteroidia	Palsa-965	Palsa-965	GCA-2737665		novel_species(r226 unlisted)	True	MQ	92.24	5.29	3537637	0.047	794.881	48.542	92.817	
+coasm_bin_01.3250	2676	1334	2483	22	Bacteroidota	Bacteroidia	B-17B0	B-17BO	Aurantibacillus	Aurantibacillus sp040382975	named_species	False	HQ	95.48	2.06	3264981	0.09	819.607	49.851	92.788	
+coasm_bin_01.265	1537	1029	1479	41	Armatimonadota	Fimbriimonadia	Fimbriimonadales	Fimbriimonadaceae	Fimbriimonas	Fimbriimonas sp026392145	named_species	False	MQ	50.4	0.93	1685074	0.055	912.126	66.949	96.226	
+coasm_bin_01.267	1902	1248	1777	32	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Pseudogemmatithrix		novel_species(r226 unlisted)	True	MQ	80.22	5.0	1908752	0.068	996.463	65.615	93.428	
+coasm_bin_01.268	2747	1439	2620	53	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter	Pollutibacter sp947463755	named_species	False	MQ	82.63	4.71	3027399	0.077	907.38	52.384	95.377	
+coasm_bin_01.3213	3150	1535	2986	53	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	UBA6176	UBA6176 sp903842505	named_species	False	MQ	82.64	7.68	4251446	0.097	740.924	48.73	94.794	
+coasm_bin_01.3296	1667	1111	1603	26	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01		novel_species(r226 unlisted)	True	MQ	59.34	5.8	2012950	0.046	828.138	66.647	96.161	
+coasm_bin_01.229	1366	777	1282	24	Bacteroidota	Bacteroidia	NS11-12g	UBA955	UBA955	UBA955 sp037975865	named_species	False	MQ	59.86	1.37	1430482	0.038	954.923	56.881	93.851	
+coasm_bin_01.3256	2533	1692	2413	23	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Cypionkella		novel_species(r226 unlisted)	True	MQ	75.95	4.91	2266604	0.042	1117.531	66.798	95.263	
+coasm_bin_01.3298	2402	1191	2213	30	Bacteroidota	Bacteroidia	M30B66	M30B66	CALQRR01		novel_species(r226 unlisted)	True	HQ	96.03	2.38	3153042	0.063	761.804	49.584	92.132	
+07GJ_single_01_bin_01.32	1786	1154	1717	31	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium		novel_species(r226 unlisted)	True	MQ	79.98	8.39	1783458	0.196	1001.425	64.614	96.137	
+05GJ_single_01_bin_01.92	2460	1746	2362	23	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans		novel_species(r226 unlisted)	True	MQ	62.01	6.9	2317972	0.605	1061.273	70.976	96.016	
+05GJ_single_01_bin_01.12	1777	1083	1713	32	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp030158535	named_species	False	MQ	80.75	4.55	1748643	0.592	1016.217	60.945	96.398	
+11SB_single_01_bin_01.24	2069	1219	1958	38	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa		novel_species(r226 unlisted)	True	MQ	81.72	5.05	2098484	0.507	985.95	58.917	94.635	
+05GJ_single_01_bin_01.16	2555	1830	2457	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01		novel_species(r226 unlisted)	True	HQ	97.68	1.35	2894681	0.081	882.653	71.624	96.164	
+04UA_single_01_bin_01.91	1940	1255	1845	13	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	BACL27	BACL27 sp003569125	named_species	False	HQ	90.6	2.21	1995807	0.268	972.038	64.691	95.103	
+11UA_single_01_bin_01.51	1005	772	991	12	Acidobacteriota	Holophagae	Holophagales	Holophagaceae	UBA12189	UBA12189 sp014189895	named_species	False	MQ	72.32	0.0	1003568	0.051	1001.427	76.816	98.607	
+06UA_single_01_bin_01.74	2022	1476	1957	13	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01	SYFN01 sp027486615	named_species	False	MQ	68.67	7.29	1744536	0.144	1159.047	72.997	96.785	
+11UA_single_01_bin_01.11	1985	1089	1840	18	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp943324395	named_species	False	MQ	85.25	3.19	2071964	0.342	958.028	54.861	92.695	
+08UA_single_01_bin_01.56	2388	1712	2331	26	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	RFTU01	RFTU01 sp009925955	named_species	False	HQ	93.69	0.93	2546445	0.522	937.778	71.692	97.613	
+04UA_single_01_bin_01.13	2117	1570	2059	12	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans	Limnohabitans sp943325485	named_species	False	MQ	65.84	9.29	1782916	0.488	1187.381	74.162	97.26	
+05SB_single_01_bin_01.8	2609	1326	2389	26	Bacteroidota	Bacteroidia	Cytophagales	Cyclobacteriaceae	Algoriphagus		novel_species(r226 unlisted)	True	MQ	89.83	1.26	2559666	0.246	1019.274	50.824	91.568	
+08CP_single_01_bin_01.158	1237	759	1121	19	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	CAIQIA01		novel_species(r226 unlisted)	True	MQ	56.38	0.0	1058629	0.089	1168.492	61.358	90.622	
+06UA_single_01_bin_01.37	1928	1090	1821	20	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp041168485	named_species	False	MQ	94.63	9.87	2562971	0.604	752.252	56.535	94.45	
+08CP_single_01_bin_01.118	1046	814	1027	9	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila	Planktophila sp029977785	named_species	False	MQ	64.08	2.68	953937	0.554	1096.508	77.82	98.184	
+coasm_bin_01.1830	2379	1600	2261	38	Pseudomonadota	Gammaproteobacteria	Methylococcales	Methylococcaceae	UBA6136	UBA6136 sp007280285	named_species	False	MQ	82.83	3.86	2415712	0.023	984.803	67.255	95.04	
+coasm_bin_01.2910	3858	2447	3767	32	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Quisquiliibacterium	Quisquiliibacterium sp903934795	named_species	False	HQ	93.36	3.2	4087824	0.096	943.778	63.427	97.641	
+coasm_bin_01.1833	2461	1359	2298	31	Myxococcota	Polyangia	Polyangiales	Polyangiaceae	SYFR01		novel_species(r226 unlisted)	True	MQ	51.86	1.29	3345665	0.027	735.579	55.221	93.377	
+coasm_bin_01.2994	4049	1825	3703	38	Planctomycetota	Planctomycetia	Pirellulales	Pirellulaceae	Pirellula_B	Pirellula_B sp021300155	named_species	False	MQ	89.34	6.23	5257542	0.02	770.132	45.073	91.455	
+coasm_bin_01.2913	2597	1342	2482	59	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter	Pollutibacter sp947463715	named_species	False	MQ	72.18	3.38	2429927	0.033	1068.756	51.675	95.572	
+coasm_bin_01.2680	2522	1537	2402	36	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01	QWPT01 sp903891095	named_species	False	MQ	86.16	5.73	3585761	0.083	703.337	60.944	95.242	
+coasm_bin_01.1522	2600	1369	2443	49	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium		novel_species(r226 unlisted)	True	HQ	93.85	2.91	2909933	0.056	893.491	52.654	93.962	
+coasm_bin_01.2997	2599	1556	2466	15	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Phenylobacterium		novel_species(r226 unlisted)	True	HQ	91.4	2.06	2630737	0.045	987.936	59.869	94.883	
+coasm_bin_01.1250	2529	1514	2419	31	Actinomycetota	Actinomycetes	S36-B12	S36-B12	REEB426		novel_species(r226 unlisted)	True	MQ	81.36	5.6	2531340	0.024	999.076	59.866	95.65	
+coasm_bin_01.1565	4193	2572	4022	41	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Variovorax		novel_species(r226 unlisted)	True	MQ	87.5	2.99	4172355	0.093	1004.948	61.34	95.922	
+coasm_bin_01.2999	2331	1226	2135	18	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Nemorincola		novel_species(r226 unlisted)	True	HQ	93.32	2.32	2632302	0.043	885.537	52.595	91.592	
+coasm_bin_01.2372	3215	1507	2947	30	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	UBA969		novel_species(r226 unlisted)	True	MQ	89.18	3.89	3858952	0.05	833.128	46.874	91.664	
+coasm_bin_01.1297	3522	2131	3446	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Quisquiliibacterium		novel_species(r226 unlisted)	True	MQ	68.28	2.7	3070439	0.058	1147.067	60.505	97.842	
+coasm_bin_01.1257	4032	1876	3648	56	Planctomycetota	Planctomycetia	Isosphaerales	Isosphaeraceae	QWQI01	QWQI01 sp945872325	named_species	False	HQ	94.79	3.59	5580415	0.043	722.527	46.528	90.476	
+coasm_bin_01.1298	3268	1555	3077	45	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46		novel_species(r226 unlisted)	True	MQ	60.53	2.63	3574711	0.159	914.2	47.583	94.155	
+coasm_bin_01.2020	1166	874	1139	21	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila	Planktophila sp937975715	named_species	False	MQ	59.77	5.17	1082039	0.105	1077.595	74.957	97.684	
+coasm_bin_01.1258	2410	1313	2230	23	Bacteroidota	Bacteroidia	B-17B0	B-17BO	UBA4416	UBA4416 sp945860225	named_species	False	MQ	90.29	6.39	2680020	0.062	899.247	54.481	92.531	
+coasm_bin_01.2378	1451	1092	1405	13	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter		novel_species(r226 unlisted)	True	MQ	50.34	0.0	1357636	0.088	1068.77	75.258	96.83	
+coasm_bin_01.2338	2038	1134	1930	30	Bacteroidota	Bacteroidia	Chitinophagales	LD1			novel_genus+	True	HQ	97.82	3.71	2521046	0.046	808.395	55.643	94.701	
+coasm_bin_01.2024	3009	1753	2849	28	Pseudomonadota	Alphaproteobacteria	Micropepsales	Micropepsaceae	SZUA-430		novel_species(r226 unlisted)	True	MQ	62.97	5.67	2967446	0.038	1014.003	58.259	94.683	
+coasm_bin_01.2069	2660	1565	2348	36	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	UBA5018	UBA5018 sp903862155	named_species	False	MQ	94.32	8.82	2339398	0.099	1137.045	58.835	88.271	
+coasm_bin_01.2029	3183	2097	3115	23	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans_A	Limnohabitans_A sp041157045	named_species	False	MQ	81.29	5.73	3019218	0.118	1054.246	65.881	97.864	
+coasm_bin_01.651	2472	1277	2276	29	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	CAIUKX01	CAIUKX01 sp943326025	named_species	False	MQ	66.23	6.14	2431985	0.067	1016.454	51.659	92.071	
+06CP_single_01_bin_01.2	2938	1687	2818	44	Planctomycetota	UBA1135	UBA2386	UBA2386	SXPK01	SXPK01 sp903925435	named_species	False	MQ	72.09	3.51	4037096	0.081	727.751	57.42	95.916	
+coasm_bin_01.926	1412	947	1340	21	Bacillota	Bacilli	Lactobacillales	Streptococcaceae	Streptococcus	Streptococcus suis_AA	named_species	False	MQ	62.92	3.07	1210446	0.028	1166.512	67.068	94.901	
+coasm_bin_01.693	2038	1133	1930	28	Bacteroidota	Bacteroidia	Chitinophagales	JADIYW01	JADJSS01		novel_species(r226 unlisted)	True	HQ	94.73	4.19	2331006	0.035	874.301	55.594	94.701	
+coasm_bin_01.968	3103	1754	2960	40	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA668	UBA668 sp947463235	named_species	False	HQ	95.77	4.02	3560712	0.052	871.455	56.526	95.392	
+coasm_bin_01.653	1764	1059	1669	36	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium		novel_species(r226 unlisted)	True	MQ	73.93	1.72	2046620	0.058	861.909	60.034	94.615	
+07SB_single_01_bin_01.50	5138	2109	4511	35	Cyanobacteriota	Cyanobacteriia	Pseudanabaenales	Pseudanabaenaceae	Pseudanabaena	Pseudanabaena sp023336205	named_species	False	HQ	95.16	3.18	5815109	0.209	883.56	41.047	87.797	
+coasm_bin_01.340	2747	1755	2668	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	JALHMQ01	JALHMQ01 sp020248865	named_species	False	MQ	67.52	2.12	2625437	0.061	1046.302	63.888	97.124	
+coasm_bin_01.697	2741	1900	2616	25	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Cypionkella	Cypionkella sp027490955	named_species	False	MQ	82.68	2.47	2563489	0.052	1069.246	69.318	95.44	
+coasm_bin_01.616	1672	1005	1606	36	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium	Sediminibacterium sp947372105	named_species	False	MQ	68.39	4.65	1676621	0.084	997.244	60.108	96.053	
+06CP_single_01_bin_01.8	2726	1533	2547	44	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	Tous-C4FEB	Tous-C4FEB sp903938935	named_species	False	HQ	91.78	2.74	3170250	0.228	859.869	56.236	93.434	
+coasm_bin_01.302	2552	1195	2368	25	Planctomycetota	Planctomycetia	Gemmatales	Gemmataceae	REEB421		novel_species(r226 unlisted)	True	MQ	65.04	3.59	2985736	0.021	854.731	46.826	92.79	
+10SB_single_01_bin_01.92	1996	1095	1882	20	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp003569245	named_species	False	MQ	78.93	4.77	2340083	1.459	852.961	54.86	94.289	
+coasm_bin_01.344	2545	1598	2468	32	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	CAIOHZ01		novel_species(r226 unlisted)	True	MQ	69.11	4.34	2544885	0.035	1000.045	62.79	96.974	
+coasm_bin_01.303	1908	1107	1808	29	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	HQ	97.04	1.88	2221365	0.024	858.931	58.019	94.759	
+coasm_bin_01.619	1569	1077	1480	13	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax_C		novel_species(r226 unlisted)	True	MQ	50.46	2.19	1281183	0.045	1224.649	68.642	94.328	
+coasm_bin_01.387	2159	1154	2019	31	Bacteroidota	Bacteroidia	NS11-12g	UBA955	VMCP01	VMCP01 sp947450405	named_species	False	MQ	87.67	6.5	2591153	0.048	833.22	53.451	93.516	
+coasm_bin_01.3331	2143	1137	1996	28	Bacteroidota	Bacteroidia	Flavobacteriales	GCA-002722245	JBEEPA01		novel_species(r226 unlisted)	True	MQ	85.21	2.51	2416322	0.054	886.885	53.056	93.14	
+10SB_single_01_bin_01.54	3318	1696	3022	39	Cyanobacteriota	Cyanobacteriia	CACIAM-69d	CACIAM-69d	CACIAM-69d	CACIAM-69d sp001698445	named_species	False	HQ	95.2	1.77	4244410	0.273	781.734	51.115	91.079	
+coasm_bin_01.3332	891	671	870	7	Chloroflexota	Limnocylindria	Limnocylindrales	Limnocylindraceae	Limnocylindrus		novel_species(r226 unlisted)	True	MQ	55.28	4.04	844883	0.089	1054.584	75.309	97.643	
+coasm_bin_01.348	1168	915	1137	13	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	UBA2645	UBA2645 sp945865745	named_species	False	MQ	82.58	1.35	1276543	0.032	914.971	78.339	97.346	
+coasm_bin_01.349	2648	1498	2582	12	Pseudomonadota	Alphaproteobacteria	Acetobacterales	Acetobacteraceae	Neoroseomonas	Neoroseomonas sp039797035	named_species	False	MQ	51.05	3.51	2245980	0.04	1178.995	56.571	97.508	
+coasm_bin_01.3376	3318	1854	3186	48	Planctomycetota	UBA1135	UBA2386	UBA2386	BJHM01		novel_species(r226 unlisted)	True	MQ	88.98	7.59	4850502	0.071	684.053	55.877	96.022	
+coasm_bin_01.3020	1858	1044	1760	23	Bacteroidota	Bacteroidia	Chitinophagales	CAIODY01	JAHEYX01		novel_species(r226 unlisted)	True	MQ	83.07	6.18	2011928	0.029	923.492	56.189	94.726	
+coasm_bin_01.3062	1344	1010	1312	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Methylophilaceae	Methylopumilus_A	Methylopumilus_A turicensis	named_species	False	MQ	60.83	7.92	1163146	0.041	1155.487	75.149	97.619	
+coasm_bin_01.3378	2289	1272	2166	32	Bacteroidota	Bacteroidia	AKYH767-A	2013-40CM-41-45	CAINVI01		novel_species(r226 unlisted)	True	MQ	93.93	5.24	2528779	0.022	905.18	55.57	94.626	
+coasm_bin_01.3022	3311	2192	3173	22	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rhodoferax		novel_species(r226 unlisted)	True	HQ	94.34	4.55	3385440	0.091	978.012	66.204	95.832	
+coasm_bin_01.3379	1134	783	1107	9	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	UBA3006		novel_species(r226 unlisted)	True	MQ	64.89	5.33	964393	0.105	1175.869	69.048	97.619	
+05UA_single_01_bin_01.24	3270	1935	3110	42	Pseudomonadota	Alphaproteobacteria	Caulobacterales	TH1-2	Aquidulcibacter		novel_species(r226 unlisted)	True	MQ	96.11	5.89	3519066	0.047	929.224	59.174	95.107	
+05UA_single_01_bin_01.26	1113	791	1067	21	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp903840235	named_species	False	MQ	69.09	2.42	1028208	0.1	1082.466	71.069	95.867	
+10UA_single_01_bin_01.45	1773	1339	1730	16	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter	Polynucleobacter sp009928245	named_species	False	MQ	72.83	2.41	1504440	0.36	1178.512	75.522	97.575	
+coasm_bin_01.3029	3297	1779	2966	42	Gemmatimonadota	Gemmatimonadetes	Gemmatimonadales	Gemmatimonadaceae	Gemmatimonas		novel_species(r226 unlisted)	True	MQ	69.31	1.72	3568026	0.037	924.04	53.958	89.961	
+05UA_single_01_bin_01.28	4528	2637	4340	42	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rubrivivax		novel_species(r226 unlisted)	True	HQ	96.24	2.5	5026984	0.17	900.739	58.238	95.848	
+09CP_single_01_bin_01.52	2255	1315	2010	27	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Vulcanococcus	Vulcanococcus sp903934375	named_species	False	MQ	79.57	3.26	1950496	0.492	1156.116	58.315	89.135	
+09CP_single_01_bin_01.96	2159	1466	2085	19	Pseudomonadota	Gammaproteobacteria	Steroidobacterales	Steroidobacteraceae	UBA964	UBA964 sp010031985	named_species	False	HQ	91.31	1.0	2435164	0.194	886.593	67.902	96.572	
+09CP_single_01_bin_01.16	3125	1494	2911	31	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46	ER46 sp041184765	named_species	False	MQ	77.67	2.05	3847658	0.362	812.182	47.808	93.152	
+09CP_single_01_bin_01.18	1764	1110	1688	38	Bacteroidota_A	Kapaibacteriia	Kapaibacteriales	UBA961	UBA961	UBA961 sp005788035	named_species	False	HQ	95.36	1.09	2332772	0.106	756.182	62.925	95.692	
+08P2_single_01_bin_01.83	1707	1049	1644	38	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter	Pollutibacter sp041183265	named_species	False	MQ	70.13	5.14	1503200	0.07	1135.577	61.453	96.309	
+04UA_single_01_bin_01.123	2350	1310	2090	29	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Cyanobium_A	Cyanobium_A usitatum	named_species	False	HQ	94.29	1.96	2245631	0.143	1046.476	55.745	88.936	
+coasm_bin_01.1910	2095	1178	1959	30	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	HQ	91.01	3.64	2414292	0.054	867.749	56.229	93.508	
+coasm_bin_01.1995	1913	967	1795	29	Bacteroidota	Bacteroidia	Flavobacteriales	Sanyastnellaceae	CAMCTV01	CAMCTV01 sp039798325	named_species	False	MQ	64.88	4.84	2031032	0.039	941.886	50.549	93.832	
+coasm_bin_01.1997	3378	2225	3304	18	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA4615		novel_species(r226 unlisted)	True	MQ	93.31	5.04	3602864	0.051	937.587	65.867	97.809	
+coasm_bin_01.1956	1265	956	1224	11	Pseudomonadota	Alphaproteobacteria	Rickettsiales	UBA1997	UBA2645	UBA2645 sp945906835	named_species	False	MQ	84.95	2.75	1382487	0.072	915.018	75.573	96.759	
+04SB_single_01_bin_01.61	752	599	732	3	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Methylophilaceae	Methylopumilus	Methylopumilus sp903914945	named_species	False	MQ	55.12	0.92	695917	0.41	1080.589	79.654	97.34	
+coasm_bin_01.2760	2587	1383	2417	29	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	M0103		novel_species(r226 unlisted)	True	MQ	85.42	9.25	2760994	0.044	936.981	53.46	93.429	
+coasm_bin_01.1957	2760	1372	2609	52	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa		novel_species(r226 unlisted)	True	MQ	88.04	8.38	2952726	0.101	934.729	49.71	94.529	
+coasm_bin_01.1958	1473	1061	1432	34	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	54.56	9.65	1221033	0.026	1206.356	72.03	97.217	
+coasm_bin_01.1917	2270	1137	2068	21	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium		novel_species(r226 unlisted)	True	HQ	94.63	3.78	2529948	0.117	897.252	50.088	91.101	
+coasm_bin_01.1602	849	614	825	8	Pseudomonadota	Alphaproteobacteria	Rickettsiales	Rickettsiaceae	Megaera	Megaera sp903828265	named_species	False	MQ	53.1	3.45	853681	0.109	994.517	72.32	97.173	
+coasm_bin_01.1685	2060	1158	1946	44	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	UBA1930	UBA1930 sp947456805	named_species	False	MQ	73.73	6.57	2106435	0.054	977.956	56.214	94.466	
+coasm_bin_01.1644	2839	1505	2704	61	Bacteroidota	Bacteroidia	Chitinophagales	Saprospiraceae	JADJPL01		novel_species(r226 unlisted)	True	MQ	76.84	3.82	3117701	0.022	910.607	53.012	95.245	
+coasm_bin_01.1330	617	451	562	5	Babelota	Babeliae	Babelales	CAIQNR01	CAIQNR01		novel_species(r226 unlisted)	True	MQ	51.56	2.64	916457	0.04	673.245	73.096	91.086	
+coasm_bin_01.2723	2097	1168	1977	30	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	OLB11	OLB11 sp040375635	named_species	False	HQ	96.28	1.82	2528642	0.03	829.299	55.699	94.278	
+coasm_bin_01.2490	2405	1081	2180	31	Verrucomicrobiota	Verrucomicrobiia	Verrucomicrobiales	Akkermansiaceae	UBA956		novel_species(r226 unlisted)	True	HQ	99.91	2.04	3239102	0.032	742.49	44.948	90.644	
+coasm_bin_01.1372	2184	1289	2080	39	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	85.75	7.09	2216470	0.046	985.351	59.02	95.238	
+coasm_bin_01.2766	2079	1242	1928	41	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	Terrimicrobiaceae	UBA967		novel_species(r226 unlisted)	True	HQ	90.41	4.04	2106069	0.062	987.147	59.74	92.737	
+coasm_bin_01.60	1769	924	1658	19	Bacteroidota	Bacteroidia	UBA4408	UBA4408	CAIKXD01	CAIKXD01 sp023262495	named_species	False	MQ	64.87	4.21	1992548	0.031	887.808	52.233	93.725	
+coasm_bin_01.2768	2705	1905	2612	18	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Hydrogenophaga	Hydrogenophaga sp040383055	named_species	False	MQ	77.91	4.58	2610153	0.105	1036.338	70.425	96.562	
+coasm_bin_01.1061	1796	1230	1741	26	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	F1-60-MAGs027		novel_species(r226 unlisted)	True	HQ	92.31	3.7	1783704	0.034	1006.894	68.486	96.938	
+coasm_bin_01.1020	1463	919	1407	27	Bacteroidota_A	Kapaibacteriia	Kapaibacteriales	Kapaibacteriaceae	UBA10438		novel_species(r226 unlisted)	True	MQ	61.47	1.72	1666835	0.018	877.711	62.816	96.172	
+coasm_bin_01.1335	2074	1179	1957	22	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	JAHWJX01		novel_species(r226 unlisted)	True	MQ	61.08	2.98	1815373	0.032	1142.465	56.847	94.359	
+coasm_bin_01.61	2969	1465	2799	53	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Pollutibacter		novel_species(r226 unlisted)	True	MQ	90.19	5.86	3291342	0.062	902.064	49.343	94.274	
+coasm_bin_01.2180	2289	1404	2142	13	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Sphingorhabdus_B		novel_species(r226 unlisted)	True	HQ	94.1	2.93	2338989	0.091	978.628	61.337	93.578	
+coasm_bin_01.1021	2377	1118	2235	30	Verrucomicrobiota	Verrucomicrobiia	Chthoniobacterales	Chthoniobacteraceae	Chth-196		novel_species(r226 unlisted)	True	MQ	55.84	8.77	2805718	0.108	847.198	47.034	94.026	
+coasm_bin_01.1377	2074	1127	1915	23	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp030727405	named_species	False	HQ	94.32	3.78	2460530	0.045	842.908	54.339	92.334	
+coasm_bin_01.1063	1376	986	1343	29	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	61.78	5.75	1325870	0.098	1037.809	71.657	97.602	
+11CP_single_01_bin_01.105	2266	1415	2033	15	Pseudomonadota	Gammaproteobacteria	Pseudomonadales	Moraxellaceae	Acinetobacter	Acinetobacter bouvetii	named_species	False	MQ	57.93	5.17	1894121	0.13	1196.333	62.445	89.718	
+coasm_bin_01.65	3828	2450	3726	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polaromonas	Polaromonas sp947460065	named_species	False	HQ	90.88	2.66	3703058	0.074	1033.74	64.002	97.335	
+coasm_bin_01.66	1039	770	1013	7	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Nanopelagicus		novel_species(r226 unlisted)	True	MQ	62.93	3.45	967052	0.148	1074.399	74.11	97.498	
+coasm_bin_01.2459	1182	862	1137	28	Bacillota	Bacilli	Lactobacillales	Streptococcaceae	Lactococcus_A	Lactococcus_A raffinolactis	named_species	False	MQ	54.26	3.04	1010355	0.028	1169.886	72.927	96.193	
+coasm_bin_01.2418	3104	1765	2992	57	Planctomycetota	UBA1135	UBA1135	GCA-002686595	F1-120-MAGs118		novel_species(r226 unlisted)	True	MQ	94.8	5.77	4200431	0.088	738.972	56.862	96.392	
+coasm_bin_01.2185	1897	1134	1809	31	Myxococcota	Bradymonadia	REDH01	REDH01	CAIWGR01		novel_species(r226 unlisted)	True	MQ	54.55	1.75	2485592	0.036	763.198	59.779	95.361	
+coasm_bin_01.2186	4418	2737	4271	44	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Rubrivivax		novel_species(r226 unlisted)	True	MQ	91.17	7.54	4700955	0.082	939.809	61.951	96.673	
+coasm_bin_01.1068	2935	2048	2866	13	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	JBDLRH01		novel_species(r226 unlisted)	True	MQ	87.02	5.49	2707238	0.107	1084.131	69.779	97.649	
+coasm_bin_01.2187	1084	793	1064	9	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	55.56	0.0	926167	0.075	1170.415	73.155	98.155	
+coasm_bin_01.69	2571	1735	2467	18	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	DAOTEJ01	DAOTEJ01 sp035454085	named_species	False	MQ	71.73	9.31	2250414	0.064	1142.456	67.483	95.955	
+coasm_bin_01.2189	2347	1196	2157	35	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp903901805	named_species	False	MQ	78.92	2.49	2691287	0.059	872.073	50.959	91.905	
+coasm_bin_01.2109	2405	1411	2298	33	Actinomycetota	Acidimicrobiia	IMCC26256	IMCC26256	IMCC26256		novel_species(r226 unlisted)	True	HQ	97.91	4.44	2530374	0.049	950.452	58.669	95.551	
+coasm_bin_01.775	1494	906	1434	12	Pseudomonadota	Alphaproteobacteria	Caulobacterales	Caulobacteraceae	Phenylobacterium	Phenylobacterium parvum	named_species	False	MQ	50.17	1.41	1312987	0.064	1137.864	60.643	95.984	
+06CP_single_01_bin_01.65	2157	1146	2016	29	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp947500875	named_species	False	HQ	90.09	2.97	2496680	0.171	863.947	53.129	93.463	
+11CP_single_01_bin_01.43	2265	1326	2040	27	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Synechococcus_D		novel_species(r226 unlisted)	True	HQ	99.32	0.41	2242200	0.32	1010.169	58.543	90.066	
+06CP_single_01_bin_01.66	1875	1042	1759	31	Verrucomicrobiota	Verrucomicrobiia	Opitutales	UBA953	UBA953	UBA953 sp943330755	named_species	False	HQ	90.64	2.36	2262732	0.239	828.644	55.573	93.813	
+08CP_single_01_bin_01.88	910	748	895	6	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Methylophilaceae	Methylopumilus	Methylopumilus sp041180025	named_species	False	MQ	65.14	2.77	760416	0.502	1196.713	82.198	98.352	
+06CP_single_01_bin_01.26	1805	1097	1736	24	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008	JJ008 sp002378975	named_species	False	MQ	88.87	1.66	1874431	0.06	962.959	60.776	96.177	
+coasm_bin_01.737	1856	1316	1760	22	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Polynucleobacter		novel_species(r226 unlisted)	True	MQ	65.24	3.92	1690799	0.227	1097.706	70.905	94.828	
+coasm_bin_01.3450	837	656	822	7	Chloroflexota	Limnocylindria	Limnocylindrales	Limnocylindraceae	Limnocylindrus		novel_species(r226 unlisted)	True	MQ	57.86	3.29	823942	0.064	1015.848	78.375	98.208	
+coasm_bin_01.191	2117	1261	2021	30	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01		novel_species(r226 unlisted)	True	MQ	58.95	3.98	2973544	0.109	711.945	59.565	95.465	
+coasm_bin_01.3492	4111	1844	3874	50	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	SXTU01	SXTU01		novel_species(r226 unlisted)	True	MQ	81.16	5.47	5010421	0.039	820.49	44.855	94.235	
+coasm_bin_01.110	1864	1112	1774	32	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Sediminibacterium		novel_species(r226 unlisted)	True	MQ	70.33	3.45	2021161	0.06	922.242	59.657	95.172	
+coasm_bin_01.3411	1161	798	1119	16	Actinomycetota	Actinomycetes	Actinomycetales	Microbacteriaceae	Rhodoluna		novel_species(r226 unlisted)	True	MQ	56.14	8.77	979249	0.033	1185.602	68.734	96.382	
+09GJ_single_01_bin_01.61	1936	1385	1849	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Rhodocyclaceae	Fluviibacter		novel_species(r226 unlisted)	True	HQ	93.62	1.78	1978551	0.098	978.494	71.539	95.506	
+coasm_bin_01.428	1714	1108	1646	8	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	GCA-2737595	GCA-2737595 sp009917815	named_species	False	MQ	80.03	3.6	1720094	0.032	996.457	64.644	96.033	
+05P2_single_01_bin_01.92	1744	989	1624	22	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium		novel_species(r226 unlisted)	True	MQ	54.31	0.86	1691717	0.11	1030.905	56.709	93.119	
+coasm_bin_01.114	2902	1934	2826	24	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA3064	UBA3064 sp023258775	named_species	False	MQ	89.51	1.89	3106716	0.039	934.105	66.644	97.381	
+coasm_bin_01.156	2101	1240	1992	25	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	QWPT01	QWPT01 sp903918555	named_species	False	MQ	58.99	2.84	2708703	0.047	775.648	59.02	94.812	
+09GJ_single_01_bin_01.23	1537	855	1425	20	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952		novel_species(r226 unlisted)	True	MQ	71.72	0.0	1783202	0.506	861.933	55.628	92.713	
+coasm_bin_01.3101	2990	1668	2747	46	Actinomycetota	Actinomycetes	Mycobacteriales	Mycobacteriaceae	Mycobacterium	Mycobacterium sp005789055	named_species	False	HQ	91.9	2.38	3037280	0.046	984.433	55.786	91.873	
+04SB_single_01_bin_01.130	2068	1134	1932	32	Bacteroidota	Bacteroidia	Flavobacteriales	Crocinitomicaceae	UBA952	UBA952 sp943328715	named_species	False	MQ	80.99	4.16	2008732	0.258	1029.505	54.836	93.424	
+09GJ_single_01_bin_01.24	1753	970	1657	41	Bacteroidota	Bacteroidia	Cytophagales	Spirosomataceae	Aquirufa		novel_species(r226 unlisted)	True	MQ	64.93	6.58	1654802	0.239	1059.341	55.334	94.524	
+coasm_bin_01.6	1373	861	1321	21	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008		novel_species(r226 unlisted)	True	MQ	66.93	0.99	1352776	0.019	1014.95	62.709	96.213	
+coasm_bin_01.3417	2268	1562	2205	21	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	RFTU01		novel_species(r226 unlisted)	True	MQ	67.79	6.03	2147875	0.037	1055.927	68.871	97.222	
+coasm_bin_01.3143	3666	1798	3409	50	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46		novel_species(r226 unlisted)	True	MQ	88.36	3.22	4471280	0.058	819.899	49.045	92.99	
+10P2_single_01_bin_01.74	2792	1881	2721	13	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	UBA3064	UBA3064 sp005787245	named_species	False	HQ	97.53	0.34	3033292	0.301	920.452	67.371	97.457	
+10P2_single_01_bin_01.75	4346	2039	4052	57	Verrucomicrobiota	Verrucomicrobiia	Opitutales	Opitutaceae	ER46		novel_species(r226 unlisted)	True	HQ	97.6	3.42	6058429	0.221	717.348	46.917	93.235	
+05P2_single_01_bin_01.57	3790	1777	3492	51	Planctomycetota	Planctomycetia	Pirellulales	UBA1268	QWOP01	QWOP01 sp903949225	named_species	False	MQ	89.39	0.1	4849779	0.08	781.479	46.887	92.137	
+09GJ_single_01_bin_01.27	2244	1378	2102	19	Actinomycetota	Actinomycetes	Actinomycetales	Micrococcaceae	Micrococcus	Micrococcus sp023147585	named_species	False	HQ	93.5	0.82	2484176	0.195	903.318	61.408	93.672	
+coasm_bin_01.3146	2031	1191	1906	25	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	Ferruginibacter		novel_species(r226 unlisted)	True	MQ	70.67	1.72	2108125	0.041	963.415	58.641	93.845	
+10P2_single_01_bin_01.36	2462	1484	2364	21	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	Casp-actino8	Casp-actino8 sp030833305	named_species	False	MQ	89.74	4.99	2392941	0.155	1028.859	60.276	96.019	
+coasm_bin_01.3148	2619	1777	2536	17	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	Limnohabitans		novel_species(r226 unlisted)	True	MQ	65.82	9.87	2316382	0.209	1130.643	67.85	96.831	
+coasm_bin_01.3108	2903	1581	2675	24	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Erythrobacter		novel_species(r226 unlisted)	True	MQ	88.54	3.73	2880223	0.078	1007.908	54.461	92.146	
+10P2_single_01_bin_01.79	1762	1088	1711	25	Planctomycetota	GCA-002687715	GCA-002687715	CAIWVZ01	CAIWVZ01	CAIWVZ01 sp903916245	named_species	False	MQ	58.53	1.24	1958131	0.038	899.838	61.748	97.106	
+08P2_single_01_bin_01.116	1120	863	1097	17	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	Planktophila		novel_species(r226 unlisted)	True	MQ	56.09	9.25	945284	0.563	1184.829	77.054	97.946	
+04UA_single_01_bin_01.1	2150	1391	2034	9	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	PBB1		novel_species(r226 unlisted)	True	MQ	51.43	8.86	1817614	0.128	1182.869	64.698	94.605	
+coasm_bin_01.1760	1476	1034	1419	14	Actinomycetota	Actinomycetes	Nanopelagicales	Nanopelagicaceae	UBA7398		novel_species(r226 unlisted)	True	MQ	77.52	5.08	1580162	0.075	934.081	70.054	96.138	
+05CP_single_01_bin_01.95	2003	1103	1850	23	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp026390995	named_species	False	HQ	93.01	4.21	2051251	0.097	976.477	55.067	92.361	
+coasm_bin_01.1720	2016	1214	1922	16	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	Casp-actino8	Casp-actino8 sp009704425	named_species	False	MQ	74.92	3.85	1914208	0.089	1053.177	60.218	95.337	
+coasm_bin_01.2841	1889	998	1780	36	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	SXXZ01	SXXZ01 sp005805505	named_species	False	MQ	50.34	2.36	2144249	0.113	880.961	52.832	94.23	
+coasm_bin_01.1723	2144	1067	1915	25	Bacteroidota	Bacteroidia	Flavobacteriales	Flavobacteriaceae	Flavobacterium	Flavobacterium sp004293045	named_species	False	MQ	57.76	3.45	2077269	0.158	1032.124	49.767	89.319	
+10SB_single_01_bin_01.5	1784	1294	1725	20	Pseudomonadota	Gammaproteobacteria	Burkholderiales	Burkholderiaceae	SYFN01	SYFN01 sp903846425	named_species	False	MQ	57.81	1.04	1587799	0.26	1123.568	72.534	96.693	
+04CP_single_01_bin_01.103	1034	659	982	18	Bacteroidota	Bacteroidia	Sphingobacteriales	Sphingobacteriaceae	JAIPAN01		novel_species(r226 unlisted)	True	MQ	52.59	5.17	857559	0.136	1205.748	63.733	94.971	
+coasm_bin_01.1450	2670	1352	2547	38	Verrucomicrobiota	Verrucomicrobiia	Limisphaerales	UBA9464	SXXZ01	SXXZ01 sp039796015	named_species	False	MQ	65.08	6.08	3173938	0.156	841.226	50.637	95.393	
+coasm_bin_01.2885	1957	1145	1853	31	Bacteroidota	Bacteroidia	Chitinophagales	Chitinophagaceae	JJ008		novel_species(r226 unlisted)	True	HQ	93.22	3.45	2247016	0.028	870.933	58.508	94.686	
+coasm_bin_01.1726	1763	1224	1667	11	Campylobacterota	Campylobacteria	Campylobacterales	Arcobacteraceae	Aliarcobacter	Aliarcobacter cryaerophilus_A	named_species	False	HQ	92.24	1.02	1578741	0.103	1116.713	69.427	94.555	
+10CP_single_01_bin_01.38	1453	1023	1401	28	Planctomycetota	Phycisphaerae	Phycisphaerales	SM1A02	SYAC01	SYAC01 sp903898755	named_species	False	MQ	69.48	1.61	1682956	0.29	863.362	70.406	96.421	
+coasm_bin_01.1411	2971	1824	2850	23	Pseudomonadota	Alphaproteobacteria	Rhizobiales	Beijerinckiaceae	28-YEA-48	28-YEA-48 sp903916165	named_species	False	MQ	65.36	2.69	2736584	0.034	1085.66	61.393	95.927	
+coasm_bin_01.1727	3140	1691	2969	27	Pseudomonadota	Alphaproteobacteria	Sphingomonadales	Sphingomonadaceae	Novosphingobium		novel_species(r226 unlisted)	True	MQ	77.65	3.79	2977466	0.096	1054.588	53.854	94.554	
+coasm_bin_01.1412	1904	1140	1824	24	Actinomycetota	Acidimicrobiia	Acidimicrobiales	Ilumatobacteraceae	Casp-actino8		novel_species(r226 unlisted)	True	MQ	60.74	1.72	1819520	0.126	1046.43	59.874	95.798	
+coasm_bin_01.1180	2559	1815	2475	26	Pseudomonadota	Alphaproteobacteria	Rhodobacterales	Rhodobacteraceae	Stagnihabitans	Stagnihabitans antarcticus_A	named_species	False	MQ	74.38	6.23	2216221	0.077	1154.668	70.926	96.717	
+06P2_single_01_bin_01.64	3062	1658	2668	47	Cyanobacteriota	Cyanobacteriia	PCC-6307	Cyanobiaceae	Vulcanococcus		novel_species(r226 unlisted)	True	MQ	82.66	7.43	2528929	0.352	1210.789	54.148	87.133	
+coasm_bin_01.1456	1752	1226	1681	20	Bdellovibrionota	UBA1018	UBA1018	UBA1018			novel_genus+	True	MQ	73.62	0.3	2192227	0.027	799.187	69.977	95.947	

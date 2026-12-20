@@ -4,7 +4,7 @@
 
 [← README로 돌아가기](../README.md)
 
-범위는 2023년 북한강 5지점 × 4–11월 shotgun metagenome 40시료와 dRep `-sa 0.95` 대표 MAG 848개이다. 지점은 GJ(공지천), UA(의암댐), CP(청평댐), SB(삼봉리), P2(팔당댐)이다. 종명은 GTDB-Tk r226을 따른다. 종까지 지정되지 않은 MAG는 r226 미등록 종 후보로 적는다. `mib` 또는 `geoA`를 가진 MAG는 생산자 후보(candidate producer)이다. 발현과 배양으로 생산이 확인된 결과는 이 그림에 없다. 지점 간 p값은 탐색적 참고치이다. 인과 주장은 하지 않는다.
+범위는 2023년 북한강 5지점 × 4–11월 shotgun metagenome 40시료와 dRep `-sa 0.95` 대표 MAG 848개이다. 지점은 GJ(공지천)와 북한강 본류 4지점이다. 본류 4지점은 댐호 3지점(UA·CP·P2) + 상류 전이구간 SB이다. 영어로는 mainstem sites라고 적는다. 종명은 GTDB-Tk r226을 따른다. 종까지 지정되지 않은 MAG는 r226 미등록 종 후보로 적는다. `mib` 또는 `geoA`를 가진 MAG는 생산자 후보(candidate producer)이다. 발현과 배양으로 생산이 확인된 결과는 이 그림에 없다. 지점 간 p값은 탐색적 참고치이다. 인과 주장은 하지 않는다.
 
 그림의 영어 제목은 파일에 인쇄된 그대로이다. 이 문서가 한국어 해설이다.
 
@@ -105,7 +105,7 @@ Pseudomonadota 구간은 GJ에서 가장 두껍다. 같은 CoverM 조성에서 �
 
 [PDF](../figures/2023_hanriver/Fig2_GJ_vs_Reservoirs_Env.pdf) · [SVG](../figures/2023_hanriver/Fig2_GJ_vs_Reservoirs_Env.svg)
 
-파일 이름은 `Fig2_GJ_vs_Reservoirs_Env`이다. 그림이 호소 쪽이라고 부르는 비교는 GJ를 뺀 네 지점(UA, CP, SB, P2)의 평균이다. SB는 삼봉리이다.
+파일 이름은 `Fig2_GJ_vs_Reservoirs_Env`이다. 비교 대상은 지류 공지천(GJ)과 북한강 본류 4지점이다. 본류 4지점은 댐호 3지점(UA·CP·P2) + 상류 전이구간 SB이다. 파일명의 `Reservoirs`는 mainstem 4 sites와 같다.
 
 ## a. 수질 8항목
 
@@ -129,7 +129,7 @@ Kruskal–Wallis p = 0.012는 패널에 `(ref.)`로 인쇄된 탐색적 참고�
 
 ## c. 8개월 일관 차등 MAG의 log2FC
 
-제목은 `Consistent Differential MAGs: Top 12 GJ-Enriched (of 28) vs Top 12 Reservoir-Enriched (of 39)`이다.
+제목은 `Consistent Differential MAGs: Top 12 GJ-Enriched (of 28) vs Top 12 Reservoir-Enriched (of 39)`이다. 그림에 인쇄된 `Reservoir`는 북한강 본류 4지점(mainstem sites)이다. 이 28 vs 39는 평균 상대풍부도 ≥ 0.1% 기준이며, eggNOG 문서의 73 vs 52와 기준이 다르다.
 
 대상은 평균 상대풍부도 ≥ 0.1%이고 8개월 모두 같은 방향인 종 수준 대표 MAG이다. GJ 평균이 네 지점 평균보다 높은 MAG가 28개, 반대가 39개이다. 각 방향에서 평균 상대풍부도가 큰 12개만 그렸다. 고른 기준은 평균 풍부도이고, 막대 순서는 log2FC이다.
 
@@ -219,7 +219,7 @@ UBA953은 01.69, 01.92, 01.13 세 bin이다. Limnohabitans는 GJ 우세 두 bin�
 
 제목은 `Candidate geoA+ AQU-03 vs Geosmin (n = 40)`이다. x축은 Chloroflexota AQU-03 MAG `coasm_bin_01.1949`의 closed %이다. 이 MAG는 HQ이고 completeness 91.4%, contamination 1.8%이며, GTDB r226 분류는 `s__AQU-03 sp018969115`이다. `geoA`–`cnb`를 가진 생산자 후보이다. 848 MAG에서 남세균 `geoA`는 검출되지 않았다. y축은 Geosmin 원표 값이다.
 
-Spearman ρ = 0.21은 패널에 `(ref.)`로 인쇄된 참고치이다. 라벨이 붙은 시료는 04GJ, 05GJ, 10GJ, 10UA, 11CP이다. 그림 주석은 4–5월 GJ Geosmin 피크와 10–11월 호소 AQU-03 피크가 어긋난다고 적는다. 04GJ와 05GJ는 그 4–5월 Geosmin 쪽이다. 10UA와 11CP는 AQU-03이 높은 쪽이다. 10GJ는 Geosmin이 높은 쪽으로 따로 라벨되어 있다. 두 피크가 한 시료에서 같이 높은 배치는 이 패널에 없다. 생산은 미확인이다.
+Spearman ρ = 0.21은 패널에 `(ref.)`로 인쇄된 참고치이다. 라벨이 붙은 시료는 04GJ, 05GJ, 10GJ, 10UA, 11CP이다. 그림 주석은 4–5월 GJ Geosmin 피크와 10–11월 북한강 본류 4지점 AQU-03 피크가 어긋난다고 적는다. 04GJ와 05GJ는 그 4–5월 Geosmin 쪽이다. 10UA와 11CP는 AQU-03이 높은 쪽이다. 10GJ는 Geosmin이 높은 쪽으로 따로 라벨되어 있다. 두 피크가 한 시료에서 같이 높은 배치는 이 패널에 없다. 생산은 미확인이다.
 
 # Figure 4. AMR 4층과 MGE
 
@@ -291,7 +291,7 @@ SB와 P2도 11월에 올라간다. 주석이 퍼센트를 붙인 지점은 GJ, U
 
 비닝 후보 세 줄의 길이와 분류는 [AMR·MGE](05_amr_mge.md)의 표와 같다. 11UA.72 두 contig는 *Pseudomonas_E parakoreensis*이고, 11CP.129는 *A. johnsonii*이다. 05에 적힌 score는 0.9905, 0.9358, 0.7884이고, 그림은 이를 0.991, 0.936, 0.788로 인쇄한다.
 
-`coasm` AMR contig 119개는 plasmid도 virus도 0이다. 위 비닝 후보 3건은 `single` 출신이다. 비닝되지 않은 6건의 40시료 CoverM 정량은 진행 중이라 이 패널에 풍부도가 없다. 패널 d는 score·길이·hallmark 비교이다.
+`coasm` AMR contig 119개는 plasmid도 virus도 0이다. 위 비닝 후보 3건은 `single` 출신이다. 비닝되지 않은 6건의 40시료 풍부도는 [plasmid CoverM](07_plasmid6_coverm.md)에 True Library RPKM과 breadth로 있다. 패널 d는 score·길이·hallmark 비교이다.
 
 ## 그림 사이의 한계
 

@@ -1,6 +1,6 @@
 > **목적:** 질문, 시료 설계, 선행 분석, 가설, 재현 환경, 한강 연구 범위를 한 문서에 둔다.  
 > **현재 상태:** 배경 서술은 2026-12-12 한강(북한강 수계) 범위에 맞추어 있다. 분석 완료 여부는 README 현황 표를 따른다.  
-> **핵심 결과:** 한강 2023은 지점 5개 × 8개월 = 40개 시료(분석 완료, sa95 대표 MAG 848). AMR·MGE MAG 스크리닝은 2026-12-12에 검증했다. 파지·황/질소 대사는 예정.
+> **핵심 결과:** 한강 2023은 지점 5개 × 8개월 = 40개 시료(분석 완료, sa95 대표 MAG 848). AMR·MGE MAG 스크리닝은 2026-12-12에 검증했다. plasmid 6 contig CoverM과 848 MAG eggNOG 프로필은 2026-12-20에 반영했다. 파지와 read 수준 황/질소 대사는 예정.
 
 [← README로 돌아가기](../README.md)
 
@@ -8,7 +8,7 @@
 
 # 한강(북한강) 수계 Freshwater Metagenomics Project
 
-> 한강(북한강 수계)의 담수 메타지놈을 분석한다. 2023년 북한강 40시료에서는 미생물 군집, 대표 유전체(MAG), 환경인자, Geosmin·2-MIB, AMR·MGE를 분석했다. 파지와 황·질소 대사는 예정이다.
+> 한강(북한강 수계)의 담수 메타지놈을 분석한다. 2023년 북한강 40시료에서는 미생물 군집, 대표 유전체(MAG), 환경인자, Geosmin·2-MIB, AMR·MGE, MAG 기능 프로필을 분석했다. 파지와 read 수준 황·질소 대사는 예정이다.
 
 ---
 
@@ -271,19 +271,20 @@ flowchart TD
 - dRep 95% 종 대표 848, 99% 균주 대표 1,075. GTDB-Tk r226 분류(종 436, r226 미등록 종 후보 401, 새 속 후보 11). [MAG·dRep](02_mag_drep.md)
 - CoverM 848 × 40. [MAG 풍부도](03_mag_abundance.md)
 - 2-MIB: *Pseudanabaena* 대표 MAG의 완전 `mib` operon. 생산자 후보이며 발현·배양은 미확인이다. Geosmin: 848 MAG에서 남세균 `geoA`는 검출되지 않았다. Chloroflexota AQU-03의 `geoA`–`cnb`는 생산이 확인되지 않았다. [냄새 유전자](04_odor_genes.md)
-- AMR·MGE: AMRFinderPlus로 848 MAG 단백질을 검색하고 geNomad로 MGE를 분류했다(2026-12-12). [AMR·MGE](05_amr_mge.md)
+- AMR·MGE: AMRFinderPlus로 848 MAG 단백질을 검색하고 geNomad로 MGE를 분류했다(2026-12-12). 비닝되지 않은 plasmid 6 contig의 40시료 True Library RPKM은 [plasmid CoverM](07_plasmid6_coverm.md)에 있다. [AMR·MGE](05_amr_mge.md)
+- eggNOG-mapper: sa95 848 MAG 기능 프로필. [eggNOG](08_eggnog_848.md)
 
 ---
 
 ## 3.3 향후 분석 계획
 
-대상 자료는 한강 2023이다. 북한강 5지점 × 8개월, 40시료이고 기본분석은 완료되었다. sa95 대표 MAG는 848개이다. 지점은 공지천(GJ), 의암댐(UA), 청평댐(CP), 삼봉리(SB), 팔당댐(P2)이다.
+대상 자료는 한강 2023이다. 북한강 5지점 × 8개월, 40시료이고 기본분석은 완료되었다. sa95 대표 MAG는 848개이다. 지점은 공지천(GJ)과 북한강 본류 4지점이다. 본류 4지점은 댐호 3지점(UA·CP·P2) + 상류 전이구간 SB이다.
 
 기능 주제는 네 가지이며, 한강 2023 자료를 대상으로 한다. 지점 간 p값은 참고용이다. 인과 주장은 하지 않는다.
 
 ### Priority 1. AMR (Antimicrobial Resistance)
 
-한강 2023 sa95 대표 MAG 848개의 예측 단백질 2,263,632개를 AMRFinderPlus 4.2.7(DB `2026-10-29.1`, `--plus`)로 검색했다. geNomad v1.11.0으로 AMR contig와 비닝되지 않은 co-assembly plasmid를 분류했다. 수는 [AMR·MGE](05_amr_mge.md)에 있다. 지점 간 p값은 참고용이다. 인과 주장은 하지 않는다. 비닝되지 않은 plasmid 6개의 40시료 CoverM 정량은 진행 중이다.
+한강 2023 sa95 대표 MAG 848개의 예측 단백질 2,263,632개를 AMRFinderPlus 4.2.7(DB `2026-10-29.1`, `--plus`)로 검색했다. geNomad v1.11.0으로 AMR contig와 비닝되지 않은 co-assembly plasmid를 분류했다. 수는 [AMR·MGE](05_amr_mge.md)에 있다. 지점 간 p값은 참고용이다. 인과 주장은 하지 않는다. 비닝되지 않은 plasmid 6개의 40시료 CoverM은 True Library RPKM으로 정리했다. [plasmid CoverM](07_plasmid6_coverm.md)
 
 ### 2. Geosmin과 2-MIB (휘발성 냄새 물질)
 
@@ -295,7 +296,7 @@ flowchart TD
 
 ### 4. 황·질소 대사 (Sulfur / Nitrogen metabolism)
 
-예정. 한강 2023 MAG와 read에서 시작한다.
+848 MAG의 eggNOG 마커는 [eggNOG](08_eggnog_848.md)에 있다. 암모니아 산화균, 메탄생성균, 황산염 환원균 마커는 848 대표 MAG 안에서 검출되지 않았다. 저풍부·비닝되지 않은 분획은 이 결과에 포함되지 않는다. read 수준 대사 경로는 예정이다.
 
 ### 군집 교차검증
 

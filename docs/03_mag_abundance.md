@@ -92,7 +92,7 @@ Species 대표 848개에 40개 시료의 read를 올려 CoverM relative abundanc
 
 CoverM 상대 풍부도를 MAG 분류와 합친 문 조성(매핑된 리드 기준 재정규화, 지점 평균): GJ는 Pseudomonadota 51.5%, Bacteroidota 25.5%, Verrucomicrobiota 4.7%이다. 타 지점은 Pseudomonadota 30.6–36.0%, Verrucomicrobiota 12.4–18.6%이다. r226 미등록 종 후보 MAG의 풍부도 비율(지점 중앙값)은 GJ 53.3%, 타 지점 39.9–42.2%이다. 지점 간 p값(Kruskal–Wallis 등)은 참고용이다(반복측정, 지점별 n=8, 대조 n=2).
 
-(a) "GJ는 저수지와 군집이 다르고 r226 미등록 Limnohabitans 계열이 우점한다"와 (b) "GJ 리드는 0402_01 공동조립에 덜 매핑된다"는 따로 적고 잇지 않는다. GJ의 sa95 MAG 매핑이 오히려 최고인 사실(위 중앙값)을 함께 둔다.
+(a) "GJ는 북한강 본류 4지점과 군집이 다르고 r226 미등록 Limnohabitans 계열이 우점한다"와 (b) "GJ 리드는 0402_01 공동조립에 덜 매핑된다"는 따로 적고 잇지 않는다. GJ의 sa95 MAG 매핑이 오히려 최고인 사실(위 중앙값)을 함께 둔다.
 
 ## 한계 (2026-11-29 확정, 매핑률 조사 종료)
 

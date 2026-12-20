@@ -4,13 +4,21 @@
 
 최신 항목이 위에 있다. 2026-11-08까지의 날짜 항목은 README에 있던 22절 원문이다.
 
+## 2026-12-20 plasmid CoverM · eggNOG 848 MAG
+
+2023년 북한강 40시료 범위에서 두 결과를 추가했다. 지점 간 p값은 참고용이며, 인과 주장은 하지 않는다.
+
+- 비닝되지 않은 plasmid 6 contig의 CoverM을 [plasmid CoverM](docs/07_plasmid6_coverm.md)에 수록했다. CoverM 기본 RPKM은 6 contig 참조에 매핑된 read만 분모로 쓰므로, 시료별 전체 library read 수로 나눈 True Library RPKM과 covered fraction을 보고한다. 848 MAG와의 contig 겹침은 0이다. 6월 GJ에서 `dfrA14`는 breadth 100%, 34.0×, True RPKM 9.17이다. 11월 `aadA27`은 다섯 지점 모두 breadth 100%이다. 5 core AMR True RPKM 합의 GJ 중앙값은 4.91, 북한강 본류 4지점은 1.51–1.72이다(Friedman p = 0.0083, 탐색용).
+- sa95 848 MAG의 eggNOG-mapper 기능 프로필을 [eggNOG](docs/08_eggnog_848.md)에 수록했다. `nifH`(K02588)는 74 MAG에 있고, 그중 67 MAG는 `bchL`/`bchX` 오주석이며, 완전 질소고정 MAG는 5개이다. 비층화 Fisher 73 vs 52에서 q < 0.05인 KO 1,252개는 문 층화 뒤 75개가 되고, 생지화학 마커는 0개가 된다. Figure 2의 28 vs 39와는 기준이 다르다. K00370은 `narG`와 `nxrA`를 구분하지 않는다. CAIQIA01의 K10187만으로 geosmin 유전자를 확인했다고 두지 않는다. 암모니아 산화·메탄생성·황산염 환원 마커는 848 대표 MAG 안에서 검출되지 않았다.
+- 산문에서 UA/CP/SB/P2는 북한강 본류 4지점(mainstem sites)으로 적는다. README Figure 2 행은 「지류 공지천(GJ)과 북한강 본류 4지점 비교」이다. 파일명·열 이름의 `reservoir`는 바꾸지 않았고, 필요하면 reservoir = mainstem 4 sites로 주를 달았다.
+
 ## 2026-12-12 Main Figures
 
 2023년 북한강 5지점 × 4–11월 40시료의 Main Figure 1–4(PNG, PDF, SVG)를 [`figures/2023_hanriver/`](figures/2023_hanriver/)에 넣었다. 패널 해설은 [06 Figures](docs/06_figures.md)이다. 지점 간 p값은 탐색적 참고치이며, 인과 주장은 하지 않는다. 종까지 지정되지 않은 MAG는 r226 미등록 종 후보로 적는다. 냄새 유전자를 가진 MAG는 생산자 후보이다.
 
 - Figure 1 (`Fig1_MAG_Community_Overview`): sa95 848 MAG CheckM 품질(HQ 174, MQ 674; 기준선 90%/5%). GTDB r226 문별 합계는 Pseudomonadota 269, Bacteroidota 221, Actinomycetota 105. Bray–Curtis PCoA는 PCoA1 31.0%, PCoA2 27.1%. PERMANOVA 참고치는 Site R² = 0.291, Month R² = 0.486이다. 패널 d는 8개월 평균 지점별 문 상대풍부도(closed %)이다.
 - Figure 2 (`Fig2_GJ_vs_Reservoirs_Env`): 주요 수질 8항목(TN, TP, NH3-N, NO3-N, PO4-P, EC, TOC, Chl-a)의 지점별 8개월 중앙값과 열 방향 Z-score. HQ r226 미등록 종 후보 66개의 지점별 합계 상대풍부도(Kruskal–Wallis p = 0.012, 참고치). 8개월 모두 같은 방향이고 평균 ≥ 0.1%인 MAG 가운데 GJ 우세 28개 중 12개, 나머지 네 지점 우세 39개 중 12개의 log2FC.
-- Figure 3 (`Fig3_Odor_2MIB_Geosmin`): 2-MIB 지점×월 히트맵과 *Pseudanabaena* `10GJ_single_01_bin_01.3`(`mib` operon, 생산자 후보) 상대풍부도. Site·Month 보정 partial Spearman ρ = 0.696. Contig `k141_1098217`의 `cnbA`–GPPMT–MIBS–`cnbB` 아미노산 동일성은 99.5–100%이다. Chloroflexota AQU-03 `coasm_bin_01.1949`(`geoA`+, 생산자 후보)와 Geosmin의 Spearman ρ = 0.21(참고치). 4–5월 GJ Geosmin 피크와 10–11월 호소 AQU-03 피크는 비동조이다.
+- Figure 3 (`Fig3_Odor_2MIB_Geosmin`): 2-MIB 지점×월 히트맵과 *Pseudanabaena* `10GJ_single_01_bin_01.3`(`mib` operon, 생산자 후보) 상대풍부도. Site·Month 보정 partial Spearman ρ = 0.696. Contig `k141_1098217`의 `cnbA`–GPPMT–MIBS–`cnbB` 아미노산 동일성은 99.5–100%이다. Chloroflexota AQU-03 `coasm_bin_01.1949`(`geoA`+, 생산자 후보)와 Geosmin의 Spearman ρ = 0.21(참고치). 4–5월 GJ Geosmin 피크와 10–11월 북한강 본류 4지점 AQU-03 피크는 비동조이다.
 - Figure 4 (`Fig4_AMR_4Layer_MGE`): AMR 4층 QC의 지점별 중앙값·IQR. 월-블록 Friedman 참고치는 `core` acquired 8 MAG p = 3.6×10⁻⁵, `core` intrinsic 3 MAG p = 0.095, `core PARTIALP` 4 MAG p = 0.0012, `plus` 2 MAG p = 0.0012이다. 고신뢰 서열 수준 AMR 13 MAG의 6월 GJ는 2.50%이고, 11월은 GJ 6.73%, UA 4.30%, CP 4.34%이다. 비닝된 MAG의 plasmid 후보 3건은 `n_hallmarks` = 0이다. 비닝되지 않은 co-assembly plasmid 6건은 `n_hallmarks` ≥ 1, score 0.967–0.996이고, `core` AMR 5건(`aadA27`, `str`, `floR`, `dfrA14`, `mrmA`)과 `core` BIOCIDE `qac` 1건이다.
 
 ## 2026-12-12 AMR·MGE
