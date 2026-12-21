@@ -1,0 +1,34 @@
+gene	n_MAGs	n_novel	pct_MAGs_novel	abund_share_from_novel_pct
+nifH	74	35	47.3	37.44
+amoA/pmoA(K10944)	5	2	40.0	16.32
+amoB/pmoB	6	3	50.0	23.77
+hao	5	2	40.0	22.9
+narG/nxrA	38	17	44.74	36.78
+narH/nxrB	39	16	41.03	41.05
+napA	21	6	28.57	22.35
+nirK	123	54	43.9	45.31
+nirS	9	3	33.33	30.86
+norB	22	6	27.27	25.8
+nosZ	25	13	52.0	42.69
+nrfA	14	11	78.57	73.49
+ureC	175	88	50.29	46.7
+mmoX	1	0	0.0	0.0
+mxaF	2	1	50.0	52.52
+aprA	2	0	0.0	0.0
+soxB	106	54	50.94	41.32
+sqr	213	94	44.13	37.76
+phoD	440	209	47.5	43.27
+phoX	257	121	47.08	38.61
+pstS	701	334	47.65	40.97
+phnJ(C-P lyase)	62	28	45.16	54.4
+psbA	42	20	47.62	38.86
+pufL	116	61	52.59	29.72
+pufM	124	65	52.42	30.84
+rbcL	112	55	49.11	41.27
+geosmin synthase(cyc2 K10187)	2	0	0.0	0.0
+mibs(2-MIB synthase)	1	1	100.0	100.0
+gppmt	2	1	50.0	83.32
+mcyA	3	0	0.0	0.0
+mcyD	6	1	16.67	9.13
+mcyE	4	1	25.0	54.18
+mcyG	3	1	33.33	10.25

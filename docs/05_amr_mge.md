@@ -1,10 +1,10 @@
 > **목적:** 한강 2023 40시료의 sa95 대표 MAG 848개에서 항생제 내성(AMR)과 이동성 유전요소(MGE)를 스크리닝한다.  
-> **현재 상태:** ✅ 2026-12-12 검증. AMRFinderPlus로 848 MAG 단백질을 검색했고, geNomad로 AMR contig와 비닝되지 않은 co-assembly plasmid를 분류했다. 비닝되지 않은 plasmid 6개의 40시료 CoverM 정량은 진행 중이다.  
-> **핵심 결과:** 243 hit, 161 MAG. AMR 160 hit(114 MAG, 13.4%). 고신뢰 서열 hit 23개(13 MAG)와 HMM-only 137개. 고신뢰 13 MAG의 CoverM 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%(Friedman χ² = 24.40, p = 6.6×10⁻⁵, 참고용). coasm AMR contig 119개는 plasmid·virus 0. 비닝되지 않은 plasmid에서 `core` AMR 5와 BIOCIDE 1.
+> **현재 상태:** ✅ 2026-12-12 MAG 스크리닝 검증. 비닝되지 않은 plasmid 6개의 40시료 CoverM은 2026-12-20에 True Library RPKM으로 반영했다. paired-end 숙주 확인은 2026-12-20–21에 반영했다.  
+> **핵심 결과:** 243 hit, 161 MAG. AMR 160 hit(114 MAG, 13.4%). 고신뢰 서열 hit 23개(13 MAG)와 HMM-only 137개. 고신뢰 13 MAG의 CoverM 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%(Friedman χ² = 24.40, p = 6.6×10⁻⁵, 참고용). coasm AMR contig 119개는 plasmid·virus 0. 비닝되지 않은 plasmid에서 `core` AMR 5와 BIOCIDE 1. paired-end로 co-assembly MAG에 이어진 pair는 4쌍이며, 숙주는 확인되지 않았다.
 
 [← README로 돌아가기](../README.md)
 
-대상은 2023년 북한강 5지점 × 8개월(4–11월) shotgun metagenome 40시료이다. 지점은 GJ(공지천), UA(의암댐), CP(청평댐), SB(삼봉리), P2(팔당댐)이다. 유전체는 dRep `-sa 0.95` 대표 MAG 848개이다. 종명은 GTDB-Tk r226을 따른다. 종까지 지정되지 않은 MAG는 r226 미등록 종 후보로 적는다. 지점 간 p값은 참고용이다. 인과 주장은 하지 않는다.
+대상은 2023년 북한강 5지점 × 8개월(4–11월) shotgun metagenome 40시료이다. 지점은 GJ(공지천)와 북한강 본류 4지점이다. 본류 4지점은 댐호 3지점(UA·CP·P2) + 상류 전이구간 SB이다. 유전체는 dRep `-sa 0.95` 대표 MAG 848개이다. 종명은 GTDB-Tk r226을 따른다. 종까지 지정되지 않은 MAG는 r226 미등록 종 후보로 적는다. 지점 간 p값은 참고용이다. 인과 주장은 하지 않는다.
 
 # 2026-12-12 AMR·MGE 스크리닝
 
@@ -124,7 +124,9 @@ co-assembly geNomad 결과 `genomad_out_01`은 plasmid 5,426개, 단백질 16,70
 
 DTR은 직접말단반복이다. `MOBP1`과 `MOBV`는 그 contig에서 보고된 geNomad hallmark이다. 구조 칸의 —는 DTR이나 hallmark 이름을 이 표에 고정하지 않는다는 뜻이다. 그 세 contig도 `n_hallmarks` ≥ 1이다. DTR로 적은 contig는 위 세 개뿐이다.
 
-이 6개 contig의 40시료 CoverM 정량은 진행 중이다. 풍부도는 이 문서에 없다.
+이 6개 contig의 40시료 CoverM은 [plasmid CoverM](07_plasmid6_coverm.md)에 있다. CoverM 기본 RPKM은 쓰지 않고, 시료별 전체 library read 수로 나눈 True Library RPKM과 covered fraction을 적었다. 848 MAG와의 contig 겹침은 0이다.
+
+같은 문서에 paired-end 숙주 확인이 있다. mates 409쌍 가운데 co-assembly MAG에 이어진 pair는 4쌍이다. 숙주는 확인되지 않았다. 시료별 MAG 229개는 contig 이름이 `k141`이라, co-assembly `k121`에 매핑된 mate와 이름으로는 연결되지 않는다. 848 대표 MAG 밖 contig는 848 대표 MAG에 배정되지 않은 contig이며, 분류학적으로 미분류라는 뜻이 아니다.
 
 ## 한계
 
@@ -133,7 +135,8 @@ DTR은 직접말단반복이다. `MOBP1`과 `MOBV`는 그 contig에서 보고된
 - 내재 β-lactamase 층의 GJ 중앙값은 다른 지점 범위 안이다. 고신뢰 13 MAG 합계의 지점 패턴과 바꾸어 읽지 않는다.
 - Metal-stress 64 MAG에서는 GJ가 더 높지 않다.
 - 비닝된 plasmid 후보 3개는 `n_hallmarks` = 0이다.
-- 비닝되지 않은 plasmid 6개의 시료별 풍부도는 아직 없다.
+- 비닝되지 않은 plasmid 6개의 시료별 풍부도는 [plasmid CoverM](07_plasmid6_coverm.md)의 True Library RPKM이다.
+- 같은 6 contig의 paired-end 연결은 숙주를 확정하지 않는다. co-assembly MAG 연결은 4쌍이다.
 
 관련 문서: [배경](00_project_background.md), [MAG·dRep](02_mag_drep.md), [MAG 풍부도](03_mag_abundance.md)
 

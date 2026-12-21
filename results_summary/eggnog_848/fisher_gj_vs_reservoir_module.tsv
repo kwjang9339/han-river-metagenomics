@@ -1,0 +1,159 @@
+feature	n_GJhigh	pct_GJhigh	n_GJlow	pct_GJlow	odds	p	q_BH	direction	name
+M00118	39	53.42466	5	9.61538	10.78235	0.0	3e-05	GJ-enriched	Glutathione biosynthesis, glutamate => glutathione
+M00151	44	60.27397	8	15.38462	8.34483	0.0	3e-05	GJ-enriched	Cytochrome bc1 complex respiratory unit
+M00012	41	56.16438	8	15.38462	7.04688	0.0	0.00012	GJ-enriched	Glyoxylate cycle
+M00996	41	56.16438	8	15.38462	7.04688	0.0	0.00012	GJ-enriched	UDP-MurNAc biosynthesis, anhMurNAc => UDP-MurNAc
+M00958	33	45.20548	5	9.61538	7.755	1e-05	0.0004	GJ-enriched	Adenine ribonucleotide degradation, AMP => Urate
+M00121	51	69.86301	16	30.76923	5.21591	2e-05	0.00061	GJ-enriched	Heme biosynthesis, plants and bacteria, glutamate => heme
+M00959	30	41.09589	4	7.69231	8.37209	3e-05	0.00064	GJ-enriched	Guanine ribonucleotide degradation, GMP => Urate
+M00378	0	0.0	11	21.15385	0.0	3e-05	0.00064	reservoir-enriched	F420 biosynthesis, archaea
+M00025	39	53.42466	9	17.30769	5.48039	4e-05	0.00068	GJ-enriched	Tyrosine biosynthesis, chorismate => HPP => tyrosine
+M00020	37	50.68493	8	15.38462	5.65278	6e-05	0.00091	GJ-enriched	Serine biosynthesis, glycerate-3P => serine
+M00044	23	31.50685	2	3.84615	11.5	8e-05	0.00114	GJ-enriched	Tyrosine degradation, tyrosine => homogentisate
+M00024	37	50.68493	9	17.30769	4.91049	0.00015	0.00173	GJ-enriched	Phenylalanine biosynthesis, chorismate => phenylpyruvate => phenylalanine
+M00048	66	90.41096	32	61.53846	5.89286	0.00015	0.00173	GJ-enriched	De novo purine biosynthesis, PRPP + glutamine => IMP
+M00552	16	21.91781	0	0.0	inf	0.00016	0.00173	GJ-enriched	Galactonate degradation, De Ley-Doudoroff pathway, galactonate => glycerate-3P
+M00533	16	21.91781	0	0.0	inf	0.00016	0.00173	GJ-enriched	Homoprotocatechuate degradation, homoprotocatechuate => 2-oxohept-3-enedioate
+M01016	10	13.69863	23	44.23077	0.20014	0.00019	0.00185	reservoir-enriched	GDP-L-Fuc biosynthesis, GDP-Man => GDP-L-Fuc
+M00938	49	67.12329	17	32.69231	4.20343	0.00024	0.00226	GJ-enriched	Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+M00990	18	24.65753	1	1.92308	16.69091	0.00028	0.00242	GJ-enriched	Dimethylsulfoniopropionate (DMSP) degradation, demethylation pathway, DMSP => methanethiol
+M00036	21	28.76712	2	3.84615	10.09615	0.0003	0.00254	GJ-enriched	Leucine degradation, leucine => acetoacetate + acetyl-CoA
+M00165	32	43.83562	7	13.46154	5.01742	0.00036	0.00283	GJ-enriched	Reductive pentose phosphate cycle (Calvin cycle)
+M00156	27	36.9863	5	9.61538	5.51739	0.00071	0.00536	GJ-enriched	Cytochrome c oxidase, cbb3-type
+M00572	26	35.61644	5	9.61538	5.2	0.00079	0.00567	GJ-enriched	Pimeloyl-ACP biosynthesis, BioC-BioH pathway, malonyl-ACP => pimeloyl-ACP
+M00868	37	50.68493	11	21.15385	3.83081	0.00084	0.0058	GJ-enriched	Heme biosynthesis, animals and fungi, glycine => heme
+M00916	9	12.32877	20	38.46154	0.225	0.00106	0.00695	reservoir-enriched	Pyridoxal phosphate biosynthesis, R5P + glyceraldehyde-3P + glutamine => pyridoxal-P
+M00060	47	64.38356	18	34.61538	3.41453	0.00117	0.00739	GJ-enriched	KDO2-lipid A biosynthesis, Raetz pathway, LpxL-LpxM type
+M00881	54	73.9726	23	44.23077	3.58352	0.00138	0.00823	GJ-enriched	Lipoic acid biosynthesis, plants and bacteria, octanoyl-ACP => dihydrolipoyl-E2/H
+M00595	25	34.24658	5	9.61538	4.89583	0.00141	0.00823	GJ-enriched	Sulfur oxidation, SOX system, thiosulfate => sulfate
+M00126	53	72.60274	23	44.23077	3.3413	0.00166	0.00937	GJ-enriched	Tetrahydrofolate biosynthesis, GTP => THF
+M00122	15	20.54795	1	1.92308	13.18966	0.00201	0.01096	GJ-enriched	Cobalamin biosynthesis, cobyrinate a,c-diamide => cobalamin
+M00579	18	24.65753	2	3.84615	8.18182	0.00226	0.0119	GJ-enriched	Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate
+M00615	30	41.09589	8	15.38462	3.83721	0.00283	0.01444	GJ-enriched	Nitrate assimilation
+M00021	45	61.64384	18	34.61538	3.03571	0.00369	0.01768	GJ-enriched	Cysteine biosynthesis, serine => cysteine
+M00909	45	61.64384	18	34.61538	3.03571	0.00369	0.01768	GJ-enriched	UDP-GlcNAc biosynthesis, prokaryotes, Fru-6P => UDP-GlcNAc
+M00878	14	19.17808	1	1.92308	12.10169	0.0039	0.01811	GJ-enriched	Phenylacetate degradation, phenylaxetate => acetyl-CoA/succinyl-CoA
+M00616	32	43.83562	10	19.23077	3.27805	0.00428	0.01934	GJ-enriched	Sulfate-sulfur assimilation
+M00063	52	71.23288	24	46.15385	2.88889	0.00558	0.02447	GJ-enriched	CMP-KDO biosynthesis, ribulose-5P => CMP-KDO
+M00970	41	56.16438	16	30.76923	2.88281	0.00629	0.02686	GJ-enriched	Proline degradation, proline => glutamate
+M00016	60	82.19178	31	59.61538	3.12655	0.00767	0.03188	GJ-enriched	Lysine biosynthesis, succinyl-DAP pathway, aspartate => lysine
+M00086	66	90.41096	37	71.15385	3.82239	0.00804	0.03256	GJ-enriched	beta-Oxidation, acyl-CoA synthesis
+M00995	53	72.60274	25	48.07692	2.862	0.00839	0.03315	GJ-enriched	UDP-MurNAc biosynthesis, Fru-6P => UDP-MurNAc
+M00931	2	2.73973	8	15.38462	0.15493	0.01626	0.06265	reservoir-enriched	Menaquinone biosynthesis, modified futalosine pathway
+M00127	1	1.36986	6	11.53846	0.10648	0.02032	0.07381	reservoir-enriched	Thiamine biosynthesis, prokaryotes, AIR (+ DXP/tyrosine) => TMP/TPP
+M00530	8	10.9589	0	0.0	inf	0.02037	0.07381	GJ-enriched	Dissimilatory nitrate reduction, nitrate => ammonia
+M01006	18	24.65753	24	46.15385	0.38182	0.02055	0.07381	reservoir-enriched	GDP-D-Rha4N biosynthesis, Fru-6P => GDP-D-Rha4N
+M00638	10	13.69863	1	1.92308	8.09524	0.02521	0.08852	GJ-enriched	Salicylate degradation, salicylate => gentisate
+M00087	37	50.68493	16	30.76923	2.3125	0.02918	0.10024	GJ-enriched	beta-Oxidation
+M00015	56	76.71233	30	57.69231	2.41569	0.03124	0.10502	GJ-enriched	Proline biosynthesis, glutamate => proline
+M01014	2	2.73973	7	13.46154	0.18109	0.03318	0.10921	reservoir-enriched	UDP-ManNAcA biosynthesis, UDP-GlcNAc => UDP-ManNAcA
+M01004	6	8.21918	12	23.07692	0.29851	0.03629	0.11702	reservoir-enriched	UDP-Galf biosynthesis, UDP-Glc => UDP-Galf
+M00153	7	9.58904	0	0.0	inf	0.04075	0.12624	GJ-enriched	Cytochrome bd ubiquinol oxidase
+M00899	7	9.58904	0	0.0	inf	0.04075	0.12624	GJ-enriched	Thiamine salvage pathway, HMP/HET => TMP
+M00866	48	65.75342	24	46.15385	2.24	0.04295	0.13049	GJ-enriched	KDO2-lipid A biosynthesis, Raetz pathway, non-LpxL-LpxM type
+M00144	37	50.68493	36	69.23077	0.45679	0.04422	0.13183	reservoir-enriched	NADH:quinone oxidoreductase, prokaryotes
+M00116	11	15.06849	16	30.76923	0.39919	0.04716	0.138	reservoir-enriched	Menaquinone biosynthesis, chorismate (+ polyprenyl-PP) => menaquinol
+M00741	8	10.9589	13	25.0	0.36923	0.05198	0.14933	reservoir-enriched	Propanoyl-CoA metabolism, propanoyl-CoA => succinyl-CoA
+M00555	30	41.09589	12	23.07692	2.32558	0.05404	0.14981	GJ-enriched	Betaine biosynthesis, choline => betaine
+M00176	30	41.09589	12	23.07692	2.32558	0.05404	0.14981	GJ-enriched	Assimilatory sulfate reduction, sulfate => H2S
+M00038	2	2.73973	6	11.53846	0.21596	0.06586	0.17637	reservoir-enriched	Tryptophan metabolism, tryptophan => kynurenine => 2-aminomuconate
+M00930	2	2.73973	6	11.53846	0.21596	0.06586	0.17637	reservoir-enriched	Menaquinone biosynthesis, futalosine pathway
+M01019	5	6.84932	0	0.0	inf	0.07513	0.19035	GJ-enriched	GDP-6-deoxy-Tal biosynthesis, GDP-Man => GDP-6-deoxy-Tal
+M00172	5	6.84932	0	0.0	inf	0.07513	0.19035	GJ-enriched	C4-dicarboxylic acid cycle, NADP - malic enzyme type
+M00082	62	84.93151	37	71.15385	2.28501	0.07526	0.19035	GJ-enriched	Fatty acid biosynthesis, initiation
+M00155	46	63.0137	41	78.84615	0.45709	0.0759	0.19035	reservoir-enriched	Cytochrome c oxidase, prokaryotes
+M00017	55	75.34247	31	59.61538	2.06989	0.07839	0.19177	GJ-enriched	Methionine biosynthesis, aspartate => homoserine => methionine
+M00061	8	10.9589	1	1.92308	6.27692	0.07889	0.19177	GJ-enriched	Glucuronate degradation, glucuronate => pyruvate + glyceraldehyde-3P
+M00531	1	1.36986	5	9.61538	0.13056	0.08108	0.1941	reservoir-enriched	Assimilatory nitrate reduction, nitrate => ammonia
+M00926	34	46.57534	16	30.76923	1.96154	0.09597	0.22632	GJ-enriched	Heme biosynthesis, bacteria, glutamyl-tRNA => coproporphyrin III => heme
+M00026	44	60.27397	23	44.23077	1.91304	0.10148	0.22988	GJ-enriched	Histidine biosynthesis, PRPP => histidine
+M00570	44	60.27397	23	44.23077	1.91304	0.10148	0.22988	GJ-enriched	Isoleucine biosynthesis, threonine => 2-oxobutanoate => isoleucine
+M01025	6	8.21918	10	19.23077	0.37612	0.10185	0.22988	reservoir-enriched	dTDP-D-Fuc4NAc biosynthesis, Glc-1P => dTDP-D-Fuc4NAc
+M00096	47	64.38356	41	78.84615	0.48499	0.11147	0.24806	reservoir-enriched	C5 isoprenoid biosynthesis, non-mevalonate pathway
+M00018	55	75.34247	32	61.53846	1.90972	0.11647	0.25276	GJ-enriched	Threonine biosynthesis, aspartate => homoserine => threonine
+M00133	19	26.0274	7	13.46154	2.2619	0.11783	0.25276	GJ-enriched	Polyamine biosynthesis, arginine => agmatine => putrescine => spermidine
+M00029	9	12.32877	2	3.84615	3.51562	0.11988	0.25276	GJ-enriched	Urea cycle
+M00117	13	17.80822	4	7.69231	2.6	0.11998	0.25276	GJ-enriched	Ubiquinone biosynthesis, prokaryotes, chorismate (+ polyprenyl-PP) => ubiquinol
+M01039	2	2.73973	5	9.61538	0.26479	0.1264	0.26278	reservoir-enriched	Spirilloxanthin biosynthesis, bacteria, lycopene => spirilloxanthin
+M00115	32	43.83562	30	57.69231	0.57236	0.14852	0.30475	reservoir-enriched	NAD biosynthesis, aspartate => quinolinate => NAD
+M01036	11	15.06849	3	5.76923	2.89785	0.15078	0.30543	GJ-enriched	UDP-GalNAcA biosynthesis, UDP-GlcNAc => UDP-GalNAcA
+M00010	57	78.08219	34	65.38462	1.88603	0.15346	0.30691	GJ-enriched	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate
+M00631	1	1.36986	4	7.69231	0.16667	0.15939	0.3148	reservoir-enriched	Galacturonate degradation, bacteria, galacturonate => pyruvate + glyceraldehyde-3P
+M00028	54	73.9726	32	61.53846	1.77632	0.17145	0.33443	GJ-enriched	Ornithine biosynthesis, glutamate => ornithine
+M00007	62	84.93151	39	75.0	1.87879	0.17566	0.33847	GJ-enriched	Pentose phosphate pathway, non-oxidative phase, fructose-6P => ribose-5P
+M00307	50	68.49315	29	55.76923	1.72414	0.18805	0.35797	GJ-enriched	Pyruvate oxidation, pyruvate => acetyl-CoA
+M00125	43	58.90411	24	46.15385	1.67222	0.20309	0.38175	GJ-enriched	Riboflavin biosynthesis, plants and bacteria, GTP => riboflavin/FMN/FAD
+M00049	65	89.0411	42	80.76923	1.93452	0.20779	0.38175	GJ-enriched	Adenine ribonucleotide biosynthesis, IMP => ADP,ATP
+M00140	8	10.9589	10	19.23077	0.51692	0.20779	0.38175	reservoir-enriched	C1-unit interconversion, prokaryotes
+M00001	47	64.38356	39	75.0	0.60256	0.24288	0.4411	reservoir-enriched	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+M00011	57	78.08219	45	86.53846	0.55417	0.25217	0.45277	reservoir-enriched	Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate
+M00064	30	41.09589	16	30.76923	1.56977	0.26363	0.46803	GJ-enriched	ADP-LDmanHep biosynthesis, sedoheptulose-7P => ADP-LDmanHep
+M00846	48	65.75342	29	55.76923	1.52276	0.26979	0.46909	GJ-enriched	Siroheme biosynthesis, glutamyl-tRNA => siroheme
+M00597	11	15.06849	4	7.69231	2.12903	0.27017	0.46909	GJ-enriched	Anoxygenic photosystem II
+M00880	37	50.68493	21	40.38462	1.5172	0.27942	0.47987	GJ-enriched	Molybdenum cofactor biosynthesis, GTP => molybdenum cofactor
+M00975	7	9.58904	2	3.84615	2.65152	0.303	0.51478	GJ-enriched	Betaine degradation, bacteria, betaine => pyruvate
+M00008	26	35.61644	14	26.92308	1.50152	0.33611	0.56494	GJ-enriched	Entner-Doudoroff pathway, glucose-6P => glyceraldehyde-3P + pyruvate
+M00006	26	35.61644	23	44.23077	0.6975	0.35738	0.5929	reservoir-enriched	Pentose phosphate pathway, oxidative phase, glucose-6P => ribulose-5P
+M01000	38	52.05479	32	61.53846	0.67857	0.36136	0.5929	reservoir-enriched	GDP-Man biosynthesis, Fru-6P => GDP-Man
+M00157	35	47.94521	30	57.69231	0.67544	0.36399	0.5929	reservoir-enriched	F-type ATPase, prokaryotes and chloroplasts
+M00168	37	50.68493	22	42.30769	1.40152	0.37021	0.59687	GJ-enriched	CAM (Crassulacean acid metabolism), dark
+M00346	5	6.84932	1	1.92308	3.75	0.39927	0.62072	GJ-enriched	Formaldehyde assimilation, serine pathway
+M00989	5	6.84932	1	1.92308	3.75	0.39927	0.62072	GJ-enriched	Ubiquinone biosynthesis, O2-independent, prokaryotes, chorismate (+ polyprenyl-PP) => ubiquinol
+M00849	4	5.47945	1	1.92308	2.95652	0.40072	0.62072	GJ-enriched	C5 isoprenoid biosynthesis, mevalonate pathway, archaea
+M00580	4	5.47945	1	1.92308	2.95652	0.40072	0.62072	GJ-enriched	Pentose phosphate pathway, archaea, fructose-6P => ribose-5P
+M00097	17	23.28767	16	30.76923	0.68304	0.41207	0.62602	reservoir-enriched	Lycopene biosynthesis, geranylgeranyl-PP => lycopene
+M00051	56	76.71233	36	69.23077	1.46405	0.41207	0.62602	GJ-enriched	De novo pyrimidine biosynthesis, glutamine (+ PRPP) => UMP
+M00045	26	35.61644	15	28.84615	1.36454	0.44709	0.66863	GJ-enriched	Histidine degradation, histidine => N-formiminoglutamate => glutamate
+M00845	3	4.10959	4	7.69231	0.51429	0.44857	0.66863	reservoir-enriched	Arginine biosynthesis, glutamate => acetylcitrulline => arginine
+M00040	6	8.21918	2	3.84615	2.23881	0.46724	0.68289	GJ-enriched	Tyrosine biosynthesis, chorismate => arogenate => tyrosine
+M00526	39	53.42466	24	46.15385	1.33824	0.47056	0.68289	GJ-enriched	Lysine biosynthesis, DAP dehydrogenase pathway, aspartate => lysine
+M00978	36	49.31507	22	42.30769	1.32678	0.47111	0.68289	GJ-enriched	Ornithine-ammonia cycle
+M00950	20	27.39726	11	21.15385	1.40652	0.52963	0.75658	GJ-enriched	Biotin biosynthesis, BioU pathway, pimeloyl-ACP/CoA => biotin
+M00855	16	21.91781	14	26.92308	0.7619	0.53152	0.75658	reservoir-enriched	Glycogen degradation, glycogen => glucose-6P
+M00003	52	71.23288	40	76.92308	0.74286	0.5405	0.76249	reservoir-enriched	Gluconeogenesis, oxaloacetate => fructose-6P
+M00120	53	72.60274	35	67.30769	1.28714	0.55538	0.77656	GJ-enriched	Coenzyme A biosynthesis, pantothenate => CoA
+M00854	28	38.35616	23	44.23077	0.78454	0.58096	0.8052	reservoir-enriched	Glycogen biosynthesis, glucose-1P => glycogen/starch
+M00093	42	57.53425	27	51.92308	1.25448	0.58641	0.80568	GJ-enriched	Phosphatidylethanolamine (PE) biosynthesis, PA => PS => PE
+M00050	61	83.56164	46	88.46154	0.66304	0.60641	0.82597	reservoir-enriched	Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+M00083	61	83.56164	41	78.84615	1.36382	0.64023	0.85726	GJ-enriched	Fatty acid biosynthesis, elongation
+M00009	61	83.56164	41	78.84615	1.36382	0.64023	0.85726	GJ-enriched	Citrate cycle (TCA cycle, Krebs cycle)
+M00365	2	2.73973	3	5.76923	0.46009	0.64835	0.86084	reservoir-enriched	C10-C20 isoprenoid biosynthesis, archaea
+M00632	17	23.28767	14	26.92308	0.82398	0.67813	0.86681	reservoir-enriched	Galactose degradation, Leloir pathway, galactose => alpha-D-glucose-1P
+M00123	21	28.76712	13	25.0	1.21154	0.68756	0.86681	GJ-enriched	Biotin biosynthesis, pimeloyl-ACP/CoA => biotin
+M00034	3	4.10959	3	5.76923	0.7	0.69231	0.86681	reservoir-enriched	Methionine salvage pathway
+M00046	3	4.10959	3	5.76923	0.7	0.69231	0.86681	reservoir-enriched	Pyrimidine degradation, uracil => beta-alanine, thymine => 3-aminoisobutanoate
+M00988	21	28.76712	17	32.69231	0.83145	0.69523	0.86681	reservoir-enriched	PreQ1 biosynthesis, GTP => 7-Aminomethyl-7-deazaguanine
+M00432	45	61.64384	30	57.69231	1.17857	0.7128	0.86681	GJ-enriched	Leucine biosynthesis, 2-oxoisovalerate => 2-oxoisocaproate
+M00019	44	60.27397	29	55.76923	1.20333	0.71322	0.86681	GJ-enriched	Valine/isoleucine biosynthesis, pyruvate => valine / 2-oxobutanoate => isoleucine
+M00621	40	54.79452	31	59.61538	0.82111	0.71436	0.86681	reservoir-enriched	Glycine cleavage system
+M01022	32	43.83562	21	40.38462	1.15215	0.7176	0.86681	GJ-enriched	dTDP-6-deoxy-L-Tal biosynthesis, Glc-1P => dTDP-6-deoxy-L-Tal
+M00948	4	5.47945	4	7.69231	0.69565	0.71777	0.86681	reservoir-enriched	Hydroxyproline degradation, trans-4-hydroxy-L-proline => 2-oxoglutarate
+M00844	38	52.05479	25	48.07692	1.17257	0.71834	0.86681	GJ-enriched	Arginine biosynthesis, ornithine => arginine
+M00004	38	52.05479	29	55.76923	0.86108	0.71868	0.86681	reservoir-enriched	Pentose phosphate pathway (Pentose phosphate cycle)
+M01026	6	8.21918	3	5.76923	1.46269	0.73405	0.87864	GJ-enriched	dTDP-Qui4NAc biosynthesis, Glc-1P => dTDP-Qui4NAc
+M01028	5	6.84932	5	9.61538	0.69118	0.74017	0.8793	reservoir-enriched	GDP-DDmanHep biosynthesis, sedoheptulose-7P => GDP-DDmanHep
+M00169	7	9.58904	6	11.53846	0.81313	0.77184	0.91009	reservoir-enriched	CAM (Crassulacean acid metabolism), light
+M00002	58	79.45205	43	82.69231	0.8093	0.8183	0.94548	reservoir-enriched	Glycolysis, core module involving three-carbon compounds
+M00364	15	20.54795	9	17.30769	1.23563	0.8183	0.94548	GJ-enriched	C10-C20 isoprenoid biosynthesis, bacteria
+M00896	14	19.17808	9	17.30769	1.13371	0.81982	0.94548	GJ-enriched	Thiamine biosynthesis, archaea, AIR (+ NAD+) => TMP/TPP
+M00577	17	23.28767	11	21.15385	1.13149	0.83052	0.94894	GJ-enriched	Biotin biosynthesis, BioW pathway, pimelate => pimeloyl-CoA => biotin
+M00149	56	76.71233	39	75.0	1.09804	0.83482	0.94894	GJ-enriched	Succinate dehydrogenase, prokaryotes
+M00023	52	71.23288	36	69.23077	1.10053	0.84419	0.94904	GJ-enriched	Tryptophan biosynthesis, chorismate => tryptophan
+M00053	50	68.49315	34	65.38462	1.1509	0.84693	0.94904	GJ-enriched	Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+M00527	37	50.68493	25	48.07692	1.11	0.85651	0.95302	GJ-enriched	Lysine biosynthesis, DAP aminotransferase pathway, aspartate => lysine
+M00052	45	61.64384	32	61.53846	1.00446	1.0	1.0	GJ-enriched	Pyrimidine ribonucleotide biosynthesis, UMP => UDP/UTP,CDP/CTP
+M00005	64	87.67123	46	88.46154	0.92754	1.0	1.0	reservoir-enriched	PRPP biosynthesis, ribose-5P => PRPP
+M00913	7	9.58904	5	9.61538	0.99697	1.0	1.0	reservoir-enriched	Pantothenate biosynthesis, 2-oxoisovalerate/spermine => pantothenate
+M00912	10	13.69863	7	13.46154	1.02041	1.0	1.0	GJ-enriched	NAD biosynthesis, tryptophan => quinolinate => NAD
+M00793	36	49.31507	26	50.0	0.97297	1.0	1.0	reservoir-enriched	dTDP-L-Rha biosynthesis, Glc-1P => dTDP-L-Rha
+M00554	14	19.17808	10	19.23077	0.99661	1.0	1.0	reservoir-enriched	UDP-Gal biosynthesis, Gal => UDP-Gal
+M00338	13	17.80822	10	19.23077	0.91	1.0	1.0	reservoir-enriched	Cysteine biosynthesis, homocysteine + serine => cysteine
+M00308	13	17.80822	10	19.23077	0.91	1.0	1.0	reservoir-enriched	Semi-phosphorylative Entner-Doudoroff pathway, gluconate => glycerate-3P
+M00549	25	34.24658	18	34.61538	0.9838	1.0	1.0	reservoir-enriched	UDP-Glc biosynthesis, Glc => UDP-Glc
+M00119	27	36.9863	19	36.53846	1.01945	1.0	1.0	GJ-enriched	Pantothenate biosynthesis, valine/L-aspartate => pantothenate
+M00035	19	26.0274	14	26.92308	0.95503	1.0	1.0	reservoir-enriched	Methionine degradation
+M00022	62	84.93151	44	84.61538	1.02479	1.0	1.0	GJ-enriched	Shikimate pathway, phosphoenolpyruvate + erythrose-4P => chorismate
+M00999	15	20.54795	10	19.23077	1.08621	1.0	1.0	GJ-enriched	UDP-GlcA/GalA biosynthesis, UDP-Glc => UDP-GlcA => UDP-GalA
+M00982	6	8.21918	4	7.69231	1.07463	1.0	1.0	GJ-enriched	Methylcitrate cycle
+M01018	4	5.47945	2	3.84615	1.44928	1.0	1.0	GJ-enriched	GDP-D-Rha biosynthesis, GDP-Man => GDP-D-Rha
+M01045	7	9.58904	5	9.61538	0.99697	1.0	1.0	reservoir-enriched	Zeaxanthin biosynthesis, lycopene => beta-carotene => zeaxanthin

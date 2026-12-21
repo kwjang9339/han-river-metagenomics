@@ -152,7 +152,7 @@ Geosmin, 2-MIB, PO4-P의 단위와 LOQ, 0 처리는 [SingleM 문서](01_singlem_
 
 848 MAG에서 남세균 `geoA`는 검출되지 않았다. *Dolichospermum*을 포함한다. 이 결과는 대표 MAG 검색의 범위이다.
 
-Chloroflexota AQU-03 MAG `coasm_bin_01.1949`은 HQ이고 completeness 91.4%, contamination 1.8%이다. GTDB r226 분류는 `s__AQU-03 sp018969115`이고, GCA_018969115.1과의 ANI는 99.69%이다. 이 MAG에서 `geoA`–`cnb` gene island가 확인되었다. Geosmin synthase는 두 contig 조각에 나뉘어 있으며 합계 815 aa이다. GCA_018969115.1 대비 아미노산 동일성은 `geoA` 99.6%(718 aa), C-말단 136 aa에서 100%, `cnb` 99.4%(462 aa)이다. Paired-end link가 bin 배정을 지지한다.
+Chloroflexota AQU-03 MAG `coasm_bin_01.1949`은 HQ이고 completeness 91.4%, contamination 1.8%이다. GTDB r226 분류는 `s__AQU-03 sp018969115`이고, GCA_018969115.1과의 ANI는 99.69%이다. 이 MAG에서 `geoA`–`cnb` gene island가 확인되었다. Geosmin synthase는 두 contig 조각에 나뉘어 있으며 합계 815 aa이다. GCA_018969115.1 대비 아미노산 동일성은 `geoA` 99.6%(718 aa), C-말단 136 aa에서 100%, `cnb` 99.4%(462 aa)이다. Paired-end link가 bin 배정을 지지한다. 두 도메인이 온전한 geosmin synthase 구조는 이 AQU-03 MAG에서만 확인되었다. eggNOG KO K10187은 CAIQIA01 `coasm_bin_01.1184`에도 있으나, KO 주석만으로 그 MAG를 확인된 geosmin 유전자로 두지 않는다. 상세는 [eggNOG](08_eggnog_848.md)에 있다.
 
 Geosmin 생산은 확인되지 않았다. 이 MAG와 geosmin의 ρ = 0.21이다.
 

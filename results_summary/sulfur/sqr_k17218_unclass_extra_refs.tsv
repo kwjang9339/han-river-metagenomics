@@ -1,0 +1,91 @@
+gene	old_best	old_sqr_pid	old_sqr_qcov	old_fccB_pid	old_fccB_qcov	extra_sqr	extra_sqr_pid	extra_sqr_qcov	extra_sqr_bits	extra_fccB	extra_fccB_pid	extra_fccB_qcov	extra_fccB_bits	call
+04GJ_single_01_bin_01.30__k141_427094_8	sqr	27.4	52.1			sqr|A0A554W8L7	58.6	80.4	328					sqr_supported_extra
+04P2_single_01_bin_01.104__k141_2522218_2	fccB	30.3	34.4	24.5	56.1	sqr|A0AA86GFM0	52.1	99.0	307	fccB|A0A6H2HBE9	58.8	63.4	257	sqr_supported_extra
+04P2_single_01_bin_01.61__k141_180083_3	fccB	22.3	68.7	22.9	73.9					fccB|A0A518IDJ7	49.6	89.2	402	fccB_extra
+04P2_single_01_bin_01.77__k141_289935_4	sqr	27.1	73.2			sqr|A0A554W8L7	47.1	95.5	399					sqr_supported_extra
+04SB_single_01_bin_01.72__k141_364744_1	fccB	26.0	73.9	23.9	86.0					fccB|A0A517LZM6	53.3	96.6	421	fccB_extra
+04SB_single_01_bin_01.90__k141_1192486_5	sqr	26.7	79.3			sqr|A0A6V8LPA5	43.4	93.3	345					sqr_supported_extra
+04UA_single_01_bin_01.103__k141_1571614_1	sqr	23.7	56.5			sqr|A0AA86GFM0	64.8	99.8	684	fccB|A0A4P1KE59	65.2	76.3	518	sqr_supported_extra
+04UA_single_01_bin_01.123__k141_230220_34	fccB	26.9	74.2	26.4	89.3					fccB|A0A518CC17	51.6	96.6	408	fccB_extra
+04UA_single_01_bin_01.13__k141_838216_4	fccB			22.2	68.3	sqr|Q0BTT7	54.6	99.1	585	fccB|A0A6H2HBE9	73.0	78.6	659	fccB_extra
+05CP_single_01_bin_01.67__k141_816578_1	fccB	24.3	86.2	20.2	90.7					fccB|A0A916JDW9	59.5	99.2	493	fccB_extra
+05GJ_single_01_bin_01.32__k141_1663587_9	fccB	23.9	82.2	22.6	82.0					fccB|A0A916JDW9	59.7	98.0	496	fccB_extra
+05GJ_single_01_bin_01.39__k141_996445_3	fccB	24.5	75.7	23.4	87.5					fccB|A0A517YE76	57.1	99.2	475	fccB_extra
+05GJ_single_01_bin_01.60__k141_348593_10	fccB	25.0	69.8	25.1	82.8	sqr|A0A1Y0ECE4	75.3	99.6	659	fccB|A0A3P5WYC0	75.9	98.2	670	fccB_extra
+05GJ_single_01_bin_01.82__k141_653291_10	sqr	21.7	74.0	21.0	87.9	sqr|A0A554W8L7	50.9	97.5	431					sqr_supported_extra
+06GJ_single_01_bin_01.27__k141_1607780_5	sqr	21.9	73.1			sqr|A0A554W8L7	49.7	96.0	418					sqr_supported_extra
+06P2_single_01_bin_01.64__k141_1201644_1	fccB	23.6	73.2	26.6	86.8					fccB|A0A517U4V0	54.9	96.1	427	fccB_extra
+06UA_single_01_bin_01.74__k141_852862_1	fccB	31.3	30.8	23.7	49.7	sqr|A0AA86GFM0	50.7	98.1	345	fccB|A0A1G9ZG18	62.3	63.8	314	sqr_supported_extra
+07P2_single_01_bin_01.63__k141_2317191_2	fccB	25.2	73.2	26.2	86.8					fccB|A0A517Q4A3	52.7	96.1	425	fccB_extra
+08GJ_single_01_bin_01.80__k141_478462_30	fccB	24.3	73.5	29.1	94.3					fccB|A0A8B4S8A4	58.9	97.3	516	fccB_extra
+09CP_single_01_bin_01.52__k141_272816_8	fccB	24.5	74.5	25.5	86.3					fccB|A0A518JUS0	53.5	96.6	420	fccB_extra
+09GJ_single_01_bin_01.23__k141_2200343_2	fccB	22.3	81.2	22.3	88.7					fccB|A0A916JDW9	56.7	99.7	478	fccB_extra
+09GJ_single_01_bin_01.24__k141_688424_6	fccB	22.3	80.8	24.9	81.0					fccB|A0A916JDW9	58.5	98.5	491	fccB_extra
+10CP_single_01_bin_01.14__k141_1958543_2	fccB			22.1	66.8	sqr|Q0BTT7	52.2	99.6	443	fccB|A0A6H2HBE9	73.1	73.3	486	fccB_extra
+11CP_single_01_bin_01.27__k141_1521265_2	sqr	33.3	11.1			sqr|A0A563VNR8	31.3	25.3	51.2					still_unclass
+11CP_single_01_bin_01.27__k141_2696487_1	fccB	26.8	20.0	21.2	68.3	sqr|Q0BTT7	54.6	99.1	589	fccB|A0A6H2HBE9	73.5	78.6	660	fccB_extra
+11CP_single_01_bin_01.43__k141_323575_36	sqr	26.4	76.7	24.3	87.3					fccB|A0A517ZK25	52.0	94.0	420	fccB_extra
+11P2_single_01_bin_01.8__k141_1562552_9	sqr	25.6	58.6			sqr|Q0BTT7	53.7	98.4	578	fccB|A0A4P1KE59	64.4	73.3	555	sqr_supported_extra
+11SB_single_01_bin_01.24__k141_1673214_8	fccB	22.3	81.1	23.8	82.6					fccB|A0A916JDW9	60.3	99.2	504	fccB_extra
+11UA_single_01_bin_01.72__k141_1273070_6	sqr	24.7	95.5			sqr|A0A6S7EM98	80.3	99.7	646					sqr_supported_extra
+11UA_single_01_bin_01.72__k141_1536186_2	fccB	28.3	34.2	24.6	77.6	sqr|A0ABW8MQA5	65.7	99.0	575	fccB|A0A1G9ZG18	80.4	99.8	707	fccB_extra
+coasm_bin_01.1032__k121_51663816_9	sqr	25.0	71.8			sqr|A0ABW8MQA5	63.0	97.6	533	fccB|A0A446C2H1	62.0	98.3	533	fccB_extra
+coasm_bin_01.1034__k121_56565160_4	sqr	39.0	11.1			sqr|A0A2U3B6F9	30.6	28.0	45.8	fccB|A0A4R3LDI9	26.4	72.5	54.3	still_unclass
+coasm_bin_01.1055__k121_40542963_3	sqr	23.8	74.7							fccB|A0A517YE76	54.5	92.0	459	fccB_extra
+coasm_bin_01.1156__k121_858299_1	sqr	29.2	93.8			sqr|A0A498QJS0	66.5	99.5	535					sqr_supported_extra
+coasm_bin_01.1168__k121_21353984_18	sqr	22.7	55.6			sqr|A0AA86GFM0	53.4	97.8	539	fccB|A0A446C2H1	62.8	74.8	535	sqr_supported_extra
+coasm_bin_01.1175__k121_30764665_2	fccB	21.6	86.0	22.9	80.5					fccB|A0A518GTF7	71.4	99.7	595	fccB_extra
+coasm_bin_01.1184__k121_22231295_5	fccB	26.4	71.8	24.9	91.3					fccB|A0A518AU12	52.2	94.2	400	fccB_extra
+coasm_bin_01.1190__k121_4261559_3	fccB	22.2	57.2	23.0	68.3	sqr|Q0BTT7	55.4	98.2	589	fccB|A0A6H2HBE9	76.7	77.3	687	fccB_extra
+coasm_bin_01.1257__k121_47796211_3	fccB	22.0	92.4	24.8	95.6					fccB|A0A517YE76	56.4	96.8	366	fccB_extra
+coasm_bin_01.126__k121_35155243_6	sqr	24.9	91.3	23.1	77.2					fccB|A0A3M2RLT8	51.2	96.6	433	fccB_extra
+coasm_bin_01.1281__k121_46575227_4	fccB	26.1	85.2	24.2	98.0					fccB|A0A517U4V0	53.5	98.9	349	fccB_extra
+coasm_bin_01.1396__k121_42422895_2	sqr	24.0	80.7	21.4	80.7					fccB|A0A518GTF7	81.7	99.7	691	fccB_extra
+coasm_bin_01.1439__k121_24670930_6	fccB	24.2	55.3	26.2	61.8	sqr|A0AA86GFM0	65.7	99.8	706	fccB|A0A4P1KE59	66.4	76.8	551	sqr_supported_extra
+coasm_bin_01.1644__k121_36622197_3	sqr	24.7	81.1	20.9	86.2					fccB|A0ABZ2EM03	55.8	98.6	489	fccB_extra
+coasm_bin_01.1726__k121_28514143_3	sqr	24.1	74.5	21.2	74.5	sqr|A0A1Y0HNB9	56.3	99.8	532	fccB|A0ABX2YBC5	73.7	99.8	742	fccB_extra
+coasm_bin_01.1776__k121_43737819_1	fccB			21.6	58.5	sqr|Q0BTT7	54.1	99.8	525	fccB|A0A6H2HBE9	73.9	77.0	580	fccB_extra
+coasm_bin_01.1810__k121_23397544_3	fccB	22.3	81.5	23.5	96.5					fccB|A0A518GTF7	75.6	99.5	632	fccB_extra
+coasm_bin_01.1822__k121_52584210_3	sqr	23.4	63.4			sqr|A0AA86GFM0	63.5	99.6	609	fccB|A0A4P1KE59	62.3	88.2	531	sqr_supported_extra
+coasm_bin_01.1852__k121_23385406_27	fccB	23.1	90.2	24.4	88.7					fccB|A0A517YE76	57.0	98.8	489	fccB_extra
+coasm_bin_01.1906__k121_30754469_3	fccB	24.6	76.8	29.8	84.7					fccB|A0A7M4DRA8	61.2	99.2	455	fccB_extra
+coasm_bin_01.2040__k121_37649362_3	fccB	19.1	80.9	22.6	84.2					fccB|A0A916JDW9	56.7	99.5	506	fccB_extra
+coasm_bin_01.2069__k121_9237327_4	fccB	25.1	73.9	25.9	87.7					fccB|A0A517ZK25	53.9	96.1	429	fccB_extra
+coasm_bin_01.2153__k121_46992718_2	fccB	24.0	77.3	22.6	81.8					fccB|A0A916JDW9	56.4	99.2	461	fccB_extra
+coasm_bin_01.2244__k121_42585339_12	fccB	24.7	73.3	26.7	87.5					fccB|A0A518CC17	52.6	95.4	423	fccB_extra
+coasm_bin_01.2256__k121_50645965_1	sqr	41.2	27.0			sqr|A0ABW2KXU3	31.1	94.4	48.1					sqr_supported_extra
+coasm_bin_01.2284__k121_18279609_17	sqr	21.8	70.5			sqr|A0ABW8MQA5	65.9	98.5	458	fccB|A0A446C2H1	65.9	99.4	466	fccB_extra
+coasm_bin_01.2527__k121_37744332_5	fccB	22.9	80.8	26.0	94.2					fccB|A0A518CC17	53.7	96.6	439	fccB_extra
+coasm_bin_01.2534__k121_28720625_1	sqr	22.3	74.2							fccB|A0ABZ2EM03	69.1	99.4	474	fccB_extra
+coasm_bin_01.2548__k121_27095066_4	fccB	25.7	73.1	25.4	79.3					fccB|A0A9X1V6G3	53.8	96.3	448	fccB_extra
+coasm_bin_01.2582__k121_4868285_3	sqr	24.2	88.4			sqr|Q0BTT7	60.1	96.7	390	fccB|A0A4P1KE59	62.6	96.7	412	fccB_extra
+coasm_bin_01.262__k121_48503153_9	fccB	24.4	86.7	21.0	81.7					fccB|A0A916JDW9	55.9	98.2	462	fccB_extra
+coasm_bin_01.2678__k121_39114527_1	fccB	22.2	77.6	21.6	89.7					fccB|A0A916JDW9	58.3	100	468	fccB_extra
+coasm_bin_01.2692__k121_35263518_4	sqr	28.0	97.1			sqr|A0A1Y0HPU9	61.6	99.8	644					sqr_supported_extra
+coasm_bin_01.2897__k121_29812740_5	sqr	23.1	86.0	21.5	87.9					fccB|K1LT69	62.7	99.5	541	fccB_extra
+coasm_bin_01.2903__k121_36866583_3	fccB	25.2	65.3	24.0	72.2	sqr|A0A1Y0ECE4	76.0	93.1	657	fccB|A0A3P5WYC0	75.2	91.8	659	fccB_extra
+coasm_bin_01.2913__k121_47599696_1	sqr	24.4	82.1	21.1	62.3					fccB|A0A916JDW9	53.5	100	285	fccB_extra
+coasm_bin_01.3022__k121_19401151_22	sqr	27.5	28.0			sqr|A0ABU9CIR7	34.1	32.5	70.5					still_unclass
+coasm_bin_01.3076__k121_4827190_1	fccB	23.1	71.1	23.8	61.0	sqr|A0ABW8MQA5	63.5	77.4	545	fccB|A0A1G9ZG18	63.7	74.8	534	sqr_supported_extra
+coasm_bin_01.3158__k121_45291429_3	fccB	23.6	72.9	24.3	80.0					fccB|A0A518IDJ7	53.7	95.6	450	fccB_extra
+coasm_bin_01.3361__k121_15431399_111	sqr	25.6	72.0			sqr|A0A6V8LPA5	50.6	99.3	434					sqr_supported_extra
+coasm_bin_01.3433__k121_35069660_6	sqr	39.0	11.1			sqr|A0A2U3B6F9	30.6	28.0	45.4	fccB|A0A4R3LDI9	26.0	67.1	50.1	still_unclass
+coasm_bin_01.3466__k121_13415533_2	fccB			21.3	67.6	sqr|Q0BTT7	54.8	99.1	601	fccB|A0A6H2HBE9	72.5	77.2	651	fccB_extra
+coasm_bin_01.3472__k121_20316441_2	fccB	21.8	83.0	24.3	90.4					fccB|A0A517YE76	59.2	99.0	488	fccB_extra
+coasm_bin_01.419__k121_50972079_6	sqr	21.6	83.0							fccB|A0A9X1V6G3	56.9	99.2	471	fccB_extra
+coasm_bin_01.433__k121_6595020_5	fccB			22.0	67.4	sqr|Q0BTT7	53.9	99.1	583	fccB|A0A6H2HBE9	73.6	78.4	657	fccB_extra
+coasm_bin_01.495__k121_4913248_2	sqr	26.0	81.8			sqr|A0A6V8LPA5	48.3	99.0	392					sqr_supported_extra
+coasm_bin_01.531__k121_10430585_4	sqr	22.1	82.4			sqr|A0A1D8KBF8	22.8	97.6	65.5					still_unclass
+coasm_bin_01.619__k121_54986052_3	sqr	26.4	30.5			sqr|A0A1G6BBM7	28.9	34.9	50.1					still_unclass
+coasm_bin_01.61__k121_17957973_2	fccB	21.8	87.7	20.6	81.5					fccB|A0A916JDW9	60.5	99.2	493	fccB_extra
+coasm_bin_01.632__k121_51600831_4	fccB	21.0	72.7	23.0	79.5					fccB|A0A5C5XG22	56.9	95.4	446	fccB_extra
+coasm_bin_01.632__k121_59072600_8	fccB	22.5	72.9	22.6	79.2					fccB|A0A9X1V6G3	53.7	94.9	446	fccB_extra
+coasm_bin_01.742__k121_51478090_6	fccB	26.2	72.8	25.1	85.0					fccB|A0A517U4V0	54.7	95.6	414	fccB_extra
+coasm_bin_01.748__k121_4539495_44	fccB	22.4	80.6	23.1	86.0					fccB|K1LT69	61.7	98.3	537	fccB_extra
+coasm_bin_01.801__k121_42340796_10	fccB	26.0	73.0	25.0	86.6					fccB|A0A517ZK25	53.3	94.9	420	fccB_extra
+coasm_bin_01.826__k121_10707902_3	sqr	24.6	80.7							fccB|A0A518GTF7	82.4	99.7	692	fccB_extra
+coasm_bin_01.852__k121_33069080_1	fccB	23.2	76.3	25.3	78.7					fccB|A0A916JDW9	57.5	99.1	394	fccB_extra
+coasm_bin_01.862__k121_54632755_2	fccB	20.7	62.9	26.5	56.0	sqr|Q0BTT7	49.1	98.4	517	fccB|A0A4P1KE59	60.8	71.5	500	sqr_supported_extra
+coasm_bin_01.911__k121_7019864_1	fccB	30.4	22.9	22.5	61.4	sqr|Q0BTT7	53.5	100	488	fccB|A0A6H2HBE9	71.9	75.8	524	fccB_extra
+coasm_bin_01.968__k121_33133033_15	sqr	28.4	80.6			sqr|A0A6V8LPA5	44.6	98.1	347					sqr_supported_extra
+coasm_bin_01.971__k121_2402031_5	fccB	24.1	73.7	24.7	88.6					fccB|A0A518CC17	54.4	95.9	432	fccB_extra
