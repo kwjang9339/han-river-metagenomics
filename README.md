@@ -22,7 +22,7 @@
 | **MAG · dRep · GTDB-Tk** | ✅ 완료 | `sa95` 848 MAG(HQ 174). `r226` 분류: 기지 종 436, **r226 미등록 종 후보** 401, 새 속 후보 11 | [02 MAG·dRep](docs/02_mag_drep.md) |
 | **MAG 풍부도 (CoverM)** | ✅ 완료 | 848 MAG × 40시료. 매핑률 44.2–70.1%(평균 55.5%). GJ 중앙값 59.4%, 다른 지점 53.0–56.3% | [03 CoverM](docs/03_mag_abundance.md) |
 | **이취미 (2-MIB · Geosmin)** | ✅ 핵심 완료 | 2-MIB: *Pseudanabaena* `10GJ_single_01_bin_01.3`의 완전 operon(생산자 후보). Geosmin: 남세균 `geoA` 0건. AQU-03의 `geoA`–`cnb`는 생산 미확인 | [04 Odor Genes](docs/04_odor_genes.md) |
-| **AMR · MGE 스크리닝** | ✅ 완료 | AMR 160 hit(114 MAG, 13.4%). `high-confidence AMR MAG` 13개의 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%. unbinned plasmid 6개의 40시료 True Library RPKM을 반영했다. 848 MAG와 겹침 0. paired-end로 co-assembly MAG에 이어진 pair는 4쌍이며, 숙주는 확인되지 않았다 | [05 AMR·MGE](docs/05_amr_mge.md) · [07 plasmid CoverM](docs/07_plasmid6_coverm.md) |
+| **AMR · MGE 스크리닝** | ✅ 완료 | AMR 160 hit(114 MAG, 13.4%). `sequence-matched AMR MAG` 13개의 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%. unbinned plasmid 6개의 40시료 True Library RPKM을 반영했다. 848 MAG와 겹침 0. paired-end로 co-assembly MAG에 이어진 pair는 4쌍이며, 숙주는 확인되지 않았다 | [05 AMR·MGE](docs/05_amr_mge.md) · [07 plasmid CoverM](docs/07_plasmid6_coverm.md) |
 | **MAG 기능 프로필 (eggNOG)** | ✅ 완료 | 848 MAG eggNOG-mapper. `nifH` 74 MAG 중 67은 `bchL`/`bchX` 오주석, 완전 질소고정 5 MAG. 문 층화 뒤 KO 차이 1,252 → 75 | [08 eggNOG](docs/08_eggnog_848.md) |
 | **rRNA 교차검증** | 🔄 Metaxa2 SSU 완료 / ⏳ 교차검증 예정 | 2023년 40시료 Metaxa2 SSU 분류는 끝났다. 분류된 SSU read는 시료당 18,230–49,883이다. PacBio 16S · SingleM · MAG와의 교차검증은 예정이다 | [05 rRNA](docs/05_rRNA_crossval.md) |
 | **Phage (Virome)** | ⏳ 예정 | AMR contig의 plasmid·virus 분류는 끝났고([05](docs/05_amr_mge.md)), 전체 Virome 분석은 예정이다 | [00 Background](docs/00_project_background.md) |
@@ -99,7 +99,7 @@ flowchart TD
 
 전체 **243 hit (161 MAG)**이다. AMR **160 hit (114 MAG, 13.4%)**, STRESS **83 hit** (METAL 81, HEAT 1, BIOCIDE 1).
 
-`high-confidence sequence hit`는 **23 hit**이다(13 MAG: `EXACTP` 5, `BLASTP` 14, `PARTIALP` 4). `HMM`-only는 **137 hit**이고, 그중 β-lactamase homolog가 102개(74.5%)이다.
+`sequence-matched hit`는 **23 hit**이다(13 MAG: `EXACTP` 5, `BLASTP` 14, `PARTIALP` 4). `HMM`-only는 **137 hit**이고, 그중 β-lactamase homolog가 102개(74.5%)이다.
 
 #### 4층 QC 상대풍부도
 
@@ -107,7 +107,7 @@ flowchart TD
 
 | 층 | MAG / hit | GJ 중앙값 | 다른 지점 중앙값 범위 | Friedman (월 block) | 비고 |
 |---|---|---|---|---|---|
-| **high-confidence 전체** | **13 MAG** / 23 hit | **0.764%** | 0.193–0.364% | χ² = 24.40, *p* = 6.6×10⁻⁵ | 층별 MAG 합(17) ≠ 고유 MAG(13) |
+| **sequence-matched 전체** | **13 MAG** / 23 hit | **0.764%** | 0.193–0.364% | χ² = 24.40, *p* = 6.6×10⁻⁵ | 층별 MAG 합(17) ≠ 고유 MAG(13) |
 | **Layer 1: `core` 획득 후보** | 8 MAG / 10 hit | **0.426%** | 0.098–0.152% (UA 0.152, P2 0.122, SB 0.104, CP 0.098) | χ² = 25.70, *p* = 3.6×10⁻⁵ | 다른 지점보다 **2.8–4.3배** |
 | **Layer 2: 내재 β-lactamase** | 3 MAG / 6 hit | **0.073%** | 0.069–0.149% | χ² = 7.90, *p* = 0.095 | *Elizabethkingia ursingii* `blaB/GOB/CME`, `blaMMD`, `blaASDC` |
 | **Layer 3: `core PARTIALP`** | 4 MAG / 4 hit | **0.215%** | 0.041–0.050% | χ² = 18.10, *p* = 0.0012 | *Acinetobacter johnsonii* · *A. bouvetii* `blaOXA`, `mef(C)`, `aph(3')-Ia` |

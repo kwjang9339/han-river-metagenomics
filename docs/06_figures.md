@@ -229,7 +229,7 @@ Spearman ρ = 0.21은 패널에 `(ref.)`로 인쇄된 참고치이다. 라벨이
 
 파일 이름은 `Fig4_AMR_4Layer_MGE`이다. 검색은 AMRFinderPlus 4.2.7(DB `2026-10-29.1`, `--plus`)이고, plasmid 분류는 geNomad v1.11.0이다. 풍부도는 raw CoverM %이다. hit 목록과 층 정의는 [AMR·MGE](05_amr_mge.md)에 있다.
 
-고신뢰 서열 hit는 23개(`EXACTP` 5, `BLASTP` 14, `PARTIALP` 4)이고 13 MAG에 있다. 층별 MAG 수 8 + 3 + 4 + 2 = 17이고 고유 MAG는 13개이므로, 한 MAG가 둘 이상 층에 들어갈 수 있다. 층 중앙값을 더해 13 MAG 합계로 만들지 않는다.
+서열 일치로 검출된 hit는 23개(`EXACTP` 5, `BLASTP` 14, `PARTIALP` 4)이고 13 MAG에 있다. 층별 MAG 수 8 + 3 + 4 + 2 = 17이고 고유 MAG는 13개이므로, 한 MAG가 둘 이상 층에 들어갈 수 있다. 층 중앙값을 더해 13 MAG 합계로 만들지 않는다.
 
 ## a. 4층 지점별 중앙값과 IQR
 
@@ -246,7 +246,7 @@ p는 월을 block으로 한 Friedman 검정의 탐색적 참고치이다. BH 보
 
 `core` acquired에서 GJ 0.426%는 다른 지점 중앙값의 2.8–4.3배이다. 배수는 중앙값의 비이다. intrinsic 6 hit는 *Elizabethkingia ursingii*의 `blaB/GOB/CME`, `blaMMD`, `blaASDC`이고, GJ 0.073%는 다른 지점 범위 안에 있다. 그림은 이 층을 n.s.로 표시한다. `PARTIALP` 4 hit는 *Acinetobacter johnsonii*·*A. bouvetii*의 `blaOXA`, `mef(C)`, `aph(3')-Ia`이다. `plus` 3 hit는 *Moraxella_A*의 `icr-Mo`, *Pseudomonas_E*의 `emhB/C`이다.
 
-## b. 고신뢰 13 MAG의 월별 추이
+## b. 서열 일치 hit가 있는 13 MAG의 월별 추이
 
 제목은 `Dual Temporal Peaks in 13 Sequence-Level AMR MAGs`이다. 선은 13 MAG의 raw CoverM 합이다. 8개월 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%이다(Friedman χ² = 24.40, p = 6.6×10⁻⁵, 참고치). 이 중앙값과 아래의 한 달 값은 다른 통계량이다.
 

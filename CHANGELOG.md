@@ -31,15 +31,15 @@
 - Figure 1 (`Fig1_MAG_Community_Overview`): sa95 848 MAG CheckM 품질(HQ 174, MQ 674; 기준선 90%/5%). GTDB r226 문별 합계는 Pseudomonadota 269, Bacteroidota 221, Actinomycetota 105. Bray–Curtis PCoA는 PCoA1 31.0%, PCoA2 27.1%. PERMANOVA 참고치는 Site R² = 0.291, Month R² = 0.486이다. 패널 d는 8개월 평균 지점별 문 상대풍부도(closed %)이다.
 - Figure 2 (`Fig2_GJ_vs_Reservoirs_Env`): 주요 수질 8항목(TN, TP, NH3-N, NO3-N, PO4-P, EC, TOC, Chl-a)의 지점별 8개월 중앙값과 열 방향 Z-score. HQ r226 미등록 종 후보 66개의 지점별 합계 상대풍부도(Kruskal–Wallis p = 0.012, 참고치). 8개월 모두 같은 방향이고 평균 ≥ 0.1%인 MAG 가운데 GJ 우세 28개 중 12개, 나머지 네 지점 우세 39개 중 12개의 log2FC.
 - Figure 3 (`Fig3_Odor_2MIB_Geosmin`): 2-MIB 지점×월 히트맵과 *Pseudanabaena* `10GJ_single_01_bin_01.3`(`mib` operon, 생산자 후보) 상대풍부도. Site·Month 보정 partial Spearman ρ = 0.696. Contig `k141_1098217`의 `cnbA`–GPPMT–MIBS–`cnbB` 아미노산 동일성은 99.5–100%이다. Chloroflexota AQU-03 `coasm_bin_01.1949`(`geoA`+, 생산자 후보)와 Geosmin의 Spearman ρ = 0.21(참고치). 4–5월 GJ Geosmin 피크와 10–11월 북한강 본류 4지점 AQU-03 피크는 비동조이다.
-- Figure 4 (`Fig4_AMR_4Layer_MGE`): AMR 4층 QC의 지점별 중앙값·IQR. 월-블록 Friedman 참고치는 `core` acquired 8 MAG p = 3.6×10⁻⁵, `core` intrinsic 3 MAG p = 0.095, `core PARTIALP` 4 MAG p = 0.0012, `plus` 2 MAG p = 0.0012이다. 고신뢰 서열 수준 AMR 13 MAG의 6월 GJ는 2.50%이고, 11월은 GJ 6.73%, UA 4.30%, CP 4.34%이다. 비닝된 MAG의 plasmid 후보 3건은 `n_hallmarks` = 0이다. 비닝되지 않은 co-assembly plasmid 6건은 `n_hallmarks` ≥ 1, score 0.967–0.996이고, `core` AMR 5건(`aadA27`, `str`, `floR`, `dfrA14`, `mrmA`)과 `core` BIOCIDE `qac` 1건이다.
+- Figure 4 (`Fig4_AMR_4Layer_MGE`): AMR 4층 QC의 지점별 중앙값·IQR. 월-블록 Friedman 참고치는 `core` acquired 8 MAG p = 3.6×10⁻⁵, `core` intrinsic 3 MAG p = 0.095, `core PARTIALP` 4 MAG p = 0.0012, `plus` 2 MAG p = 0.0012이다. 서열 일치 hit가 있는 AMR 13 MAG의 6월 GJ는 2.50%이고, 11월은 GJ 6.73%, UA 4.30%, CP 4.34%이다. 비닝된 MAG의 plasmid 후보 3건은 `n_hallmarks` = 0이다. 비닝되지 않은 co-assembly plasmid 6건은 `n_hallmarks` ≥ 1, score 0.967–0.996이고, `core` AMR 5건(`aadA27`, `str`, `floR`, `dfrA14`, `mrmA`)과 `core` BIOCIDE `qac` 1건이다.
 
 ## 2026-12-12 AMR·MGE
 
 한강 2023 sa95 848 MAG의 AMR·MGE 스크리닝을 [AMR·MGE](docs/05_amr_mge.md)에 수록했다. 지점 간 p값은 참고용이며, 인과 주장은 하지 않는다. 종까지 지정되지 않은 MAG는 r226 미등록 종 후보로 적는다.
 
 - AMRFinderPlus 4.2.7(DB `2026-10-29.1`, `--plus`)로 단백질 2,263,632개를 검색했다. 243 hit, 161 MAG. AMR 160 hit(114 MAG, 13.4%). STRESS 83 hit(METAL 81, HEAT 1, BIOCIDE 1).
-- 고신뢰 서열 hit 23개(`EXACTP` 5, `BLASTP` 14, `PARTIALP` 4, 13 MAG). `HMM`-only 137개 중 β-lactamase homolog 102/137(74.5%).
-- 고신뢰 13 MAG의 CoverM 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%(월-block Friedman χ² = 24.40, p = 6.6×10⁻⁵). `core` 획득 후보 8 MAG는 GJ 0.426%이고, 다른 지점은 UA 0.152%, P2 0.122%, SB 0.104%, CP 0.098%이다(GJ가 2.8–4.3배). 내재 β-lactamase 3 MAG는 GJ가 다른 지점 범위 안이다(p = 0.095). Metal-stress 64 MAG는 GJ가 높지 않다(3.99% vs 4.34–5.02%).
+- 서열 일치로 검출된 hit 23개(`EXACTP` 5, `BLASTP` 14, `PARTIALP` 4, 13 MAG). `HMM`-only 137개 중 β-lactamase homolog 102/137(74.5%).
+- 서열 일치 hit가 있는 13 MAG의 CoverM 중앙값은 GJ 0.764%, 다른 지점 0.193–0.364%(월-block Friedman χ² = 24.40, p = 6.6×10⁻⁵). `core` 획득 후보 8 MAG는 GJ 0.426%이고, 다른 지점은 UA 0.152%, P2 0.122%, SB 0.104%, CP 0.098%이다(GJ가 2.8–4.3배). 내재 β-lactamase 3 MAG는 GJ가 다른 지점 범위 안이다(p = 0.095). Metal-stress 64 MAG는 GJ가 높지 않다(3.99% vs 4.34–5.02%).
 - 6월 GJ 2.50%와 11월(GJ 6.73%, UA 4.30%, CP 4.34%)은 구성이 다르다. 11월은 *Acinetobacter johnsonii* `blaOXA`(`PARTIALP`)가 주를 이루고, 저수온기와 겹친다. 수온을 원인으로 두지 않는다.
 - geNomad v1.11.0: `coasm` AMR contig 119개는 plasmid·virus 0. `single` 40개 중 짧은 plasmid 후보 3개(`n_hallmarks` = 0). 비닝되지 않은 plasmid(`genomad_out_01`, 5,426개, 단백질 16,700개, 848 MAG와 겹침 0)에서 `core` AMR 5와 `core` BIOCIDE 1. 이 6개 contig의 CoverM 정량은 진행 중이다.
 
