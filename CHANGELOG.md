@@ -4,6 +4,18 @@
 
 최신 항목이 위에 있다. 2026-11-08까지의 날짜 항목은 README에 있던 22절 원문이다.
 
+## 2026-12-21 황 확인 · plasmid paired-end · Metaxa2 SSU
+
+2023년 북한강 40시료 범위에서 이미 끝난 확인을 추가했다. 지점 간 비교는 경향 확인용이며, 인과 주장은 하지 않는다. 산문에서 UA/CP/SB/P2는 북한강 본류 4지점(mainstem sites)으로 적는다.
+
+- 황 DIAMOND v2, Cys116, `sqr` 추가 참조를 [황 확인](docs/09_sulfur_checks.md)에 수록했다. 대상 유전자는 1,597개이다. eggNOG MAG 수는 MAG–KO 쌍이며 유전자 수와 같지 않다. `megL`(K01761, 274유전자)은 후보 161유전자 / 150 MAG, borderline 66+2, cystathionine family 41, no hit 4이다. `sqr`(K17218, 296유전자)은 `sqr_supported` 39유전자 / 36 MAG, `sqr` 문턱은 넘었으나 `fccB`가 더 높은 유전자 8, `fccB_hit` 104, unclass 90, no_hit 55이다. unclass 90은 「판정 불가」이며 「`sqr`가 아님」이 아니다. 8개월 평균 raw relative abundance는 `megL` 후보 150 MAG에서 GJ 6.30, 본류 4지점 7.56(GJ가 더 높은 달 0/8), `sqr_supported` 36 MAG에서 GJ 4.21, 본류 4지점 1.41(8/8)이다. VSC는 측정하지 않았다. 125-set와 67-set 비교는 순환이므로 GJ와 본류 4지점의 근거로 쓰지 않는다.
+- Cys116: `call=cys116` 16유전자 가운데 `megL_candidate` 5, `cys_family` 11이다. Cys116은 `megL`을 단독으로 가리지 않는다.
+- `sqr` 추가 참조: unclass 90유전자에서 `sqr_supported_extra` 21, `fccB_extra` 63, `still_unclass` 6이다. 21과 63은 판정 수이며 확정 배정이 아니다. `sqr_supported_extra` 21개 중 14개는 추가 `sqr` identity가 60% 아래이고, 그중 하나(`coasm_bin_01.2256__k121_50645965_1`)는 pident 31.1, qcov 94.4, bitscore 48.1로 약하다. 20개나 21개를 확정 `sqr`로 적지 않는다. `fccB_extra` 63개 중 38개는 `fccB` identity가 60% 아래이다.
+- 이미 확인한 풍부도: SOX 완전(`soxX`+`A`+`Y`+`Z`+`B`) 79 MAG는 GJ 13.97%, 본류 4지점 7.71%, GJ가 더 높은 달 7/8이다. 10월은 GJ 5.05%, 본류 4지점 6.18%이다. `dmdA` 20 MAG는 GJ 1.21% vs 2.04%, 0/8. `mddA` 21 MAG는 0.30% vs 0.60%, 0/8. `mtoX` 14 MAG는 0.28% vs 0.41%, 1/8. 이 값은 eggNOG 문서의 MAG-mapped share와 다른 통계량이다. 유전자 잠재력으로만 읽는다. 황은 네 기능 주제 가운데 하나이며 현재 최우선 과제가 아니다.
+- plasmid 6 contig의 paired-end 숙주 확인을 [plasmid CoverM](docs/07_plasmid6_coverm.md)에 수록했다. 표 합 7,488 = 같은 plasmid 7,079 + mates 409이다. mates 409쌍은 848 대표 MAG 밖 contig 343, assembly 미매핑 62, 848 대표 MAG 비닝 4이다. 「848 대표 MAG 밖」은 848 대표 MAG에 배정되지 않은 contig이며, 분류학적으로 미분류가 아니다. co-assembly MAG 연결은 `dfrA14`–*Erythrobacter ramosus* 1쌍(06GJ), `str`–*Trichococcus flocculiformis* 2쌍(06GJ), `mrmA`–*Streptococcus suis_AA* 1쌍(07GJ)이다. `aadA27`, `qac`, `floR`는 0이다. 숙주는 확인되지 않았다. 시료별 MAG 229개는 contig 이름이 `k141`이고 mate는 co-assembly `k121`에 매핑되어, 이름으로는 연결되지 않는다. *Moraxella_A* `06GJ_single_01_bin_01.52`와 *Acinetobacter bouvetii* `11CP_single_01_bin_01.105`는 시료별 MAG이므로 연결이 없다는 이유로 제외하지 않는다. co-assembly MAG에 한해 *Acinetobacter* 연결은 없다. zero alignment 경고는 header 없는 SAM 집계 오류이며 매핑 실패가 아니다. bowtie2에서 409쌍 중 136쌍(33.25%)은 두 번 이상 정렬되었다.
+- 2023년 40시료 Metaxa2 SSU 분류를 [rRNA 교차검증](docs/05_rRNA_crossval.md)에 수록했다. 분류된 SSU read는 시료당 18,230–49,883이다. 분류된 SSU 안의 닫힌 비율 8개월 평균은 GJ bacteria 70.39%, eukaryote 16.56%, chloroplast 9.83%, mitochondria 0.57%, archaea 0.09%이고, 본류 4지점 평균은 bacteria 56.45%, eukaryote 22.04%, chloroplast 16.96%, mitochondria 0.88%, archaea 0.03%이다. 6–9월 GJ bacteria는 83.1–93.6%, 본류 월평균은 50.4–60.1%이다. 10월 GJ는 bacteria 33.4%, eukaryote 42.7%, chloroplast 20.3%이다. 기술 통계이며 지점당 월 1시료이다. PacBio 16S · SingleM · MAG와의 교차검증은 예정이다.
+- README plasmid CoverM 항목 끝의 남은 「 |」를 지웠다.
+
 ## 2026-12-20 plasmid CoverM · eggNOG 848 MAG
 
 2023년 북한강 40시료 범위에서 두 결과를 추가했다. 지점 간 p값은 참고용이며, 인과 주장은 하지 않는다.

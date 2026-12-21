@@ -65,8 +65,8 @@ Figure 2 패널 c와 이 문서의 Fisher 비교는 **기준이 다르다**.
 | `mcrA` K00399 | 0 | — | — | 메탄생성 마커는 848 MAG 안에서 검출되지 않았다 |
 | `dsrA`/`dsrB` | 0 | — | — | 이화적 황산염 환원 마커는 848 MAG 안에서 검출되지 않았다 |
 | `ureC` | 175 | 35.72 | 23.88 | |
-| `soxB` / SOX M00595 완전 | 106 / 79 | 26.74 / 23.28 | 16.37 / 14.11 | |
-| `sqr` | 213 | 47.12 | 23.93 | |
+| `soxB` / SOX M00595 완전 | 106 / 79 | 26.74 / 23.28 | 16.37 / 14.11 | 여기 share는 MAG-mapped read를 다시 닫은 값이다. SOX 완전 79 MAG의 다른 풍부도 확인(GJ 13.97%, 본류 4지점 7.71%)은 [황 확인](09_sulfur_checks.md)에 있으며 같은 통계량이 아니다 |
+| `sqr` | 213 | 47.12 | 23.93 | MAG 수는 MAG–KO 쌍이다. DIAMOND v2의 `sqr_supported` 39유전자 / 36 MAG와 다른 집계이다. [황 확인](09_sulfur_checks.md) |
 
 암모니아 산화균, 메탄생성균, 황산염 환원균은 **848 대표 MAG 안에서 검출되지 않았다**. 이 문장은 저풍부 분류군과 비닝되지 않은 분획을 포함하지 않는다. 생태계에 없다고 읽지 않는다. MQ 674개가 있으므로 유전자 부재도 단정하지 않는다.
 
@@ -124,4 +124,4 @@ MAG별 KO·모듈·CAZy·COG 표는 [`mag_ko.tsv.gz`](../results_summary/eggnog_
 - 풍부도 share는 MAG-mapped 재정규화 기준이다. 같은 MAG가 여러 마커에 중복된다.
 - Wilcoxon p(n = 8쌍)는 참고용이다.
 
-관련 문서: [MAG·dRep](02_mag_drep.md), [MAG 풍부도](03_mag_abundance.md), [냄새 유전자](04_odor_genes.md), [Figure](06_figures.md)
+관련 문서: [MAG·dRep](02_mag_drep.md), [MAG 풍부도](03_mag_abundance.md), [냄새 유전자](04_odor_genes.md), [Figure](06_figures.md), [황 확인](09_sulfur_checks.md)
