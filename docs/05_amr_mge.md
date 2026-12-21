@@ -111,7 +111,7 @@ geNomad v1.11.0으로 AMR contig가 plasmid 또는 virus로 분류되는지를 �
 
 co-assembly geNomad 결과 `genomad_out_01`은 plasmid 5,426개, 단백질 16,700개이다. 848 MAG와의 contig 겹침은 0이다.
 
-이 plasmid에서 고신뢰 `core` AMR hit 5개와 `core` BIOCIDE(`HMM`) hit 1개가 확인되었다. 여섯 contig 모두 `n_hallmarks` ≥ 1이고, plasmid score는 0.967–0.996이다.
+이 plasmid에서 서열 일치로 검출된 `core` AMR hit 5개와 `core` BIOCIDE(`HMM`) hit 1개가 확인되었다. 여섯 contig 모두 `n_hallmarks` ≥ 1이고, plasmid score는 0.967–0.996이다.
 
 | contig | 길이 | 구조·hallmark | 유전자 | identity | 구분 |
 |---|---|---|---|---|---|
